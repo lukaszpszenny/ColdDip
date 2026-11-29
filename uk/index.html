@@ -66,7 +66,7 @@
   <link rel="alternate" hreflang="it" href="https://lukaszpszenny.github.io/ColdDip/it/">
   <link rel="alternate" hreflang="lt" href="https://lukaszpszenny.github.io/ColdDip/lt/">
   <link rel="alternate" hreflang="x-default" href="https://lukaszpszenny.github.io/ColdDip/">
-  <link rel="stylesheet" href="../assets/css/style.css?v=20261129t">
+  <link rel="stylesheet" href="../assets/css/style.css?v=20261129u">
   <script>
   (function () {
     var LANGS = ["en","pl","de","cs","sk","fi","nb","sv","es","ru","uk","da","fr","nl","hu","it","lt"];
@@ -237,6 +237,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Оплата йде через KiezelPay. Коли захочеш залишити Pro, на годиннику з’явиться 6-значний код. Введи його на kzl.io/cold-dip-pro (для платних циферблатів: kzl.io/code) і заплати один раз. Тримай телефон поруч із Garmin Connect і ввімкненим Bluetooth — годинник розблоковується через це з’єднання, зазвичай протягом 5 хвилин."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Як купити Pro?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Відкрийте Cold Dip на годиннику й виберіть профіль Pro або пункт Pro в меню. На годиннику з’явиться 6-значний код. Введіть його на kzl.io/cold-dip-pro і сплатіть карткою або через PayPal — одноразовий платіж 4,99 USD (плюс ПДВ, якщо застосовується). Тримайте телефон поряд, із Garmin Connect і Bluetooth: Pro розблокується через це з’єднання, зазвичай за кілька хвилин. Спочатку можна 7 днів безкоштовно спробувати Pro."
       }
     },
     {
@@ -487,6 +495,10 @@
             <p class="answer">Оплата йде через KiezelPay. Коли захочеш залишити Pro, на годиннику з’явиться 6-значний код. Введи його на <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (для платних циферблатів: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) і заплати один раз. Тримай телефон поруч із Garmin Connect і ввімкненим Bluetooth — годинник розблоковується через це з’єднання, зазвичай протягом 5 хвилин.</p>
           </details>
           <details>
+            <summary><h3>Як купити Pro?</h3></summary>
+            <p class="answer">Відкрийте Cold Dip на годиннику й виберіть профіль Pro або пункт Pro в меню. На годиннику з’явиться 6-значний код. Введіть його на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> і сплатіть карткою або через PayPal — одноразовий платіж 4,99 USD (плюс ПДВ, якщо застосовується). Тримайте телефон поряд, із Garmin Connect і Bluetooth: Pro розблокується через це з’єднання, зазвичай за кілька хвилин. Спочатку можна 7 днів безкоштовно спробувати Pro.</p>
+          </details>
+          <details>
             <summary><h3>Які годинники підтримуються?</h3></summary>
             <p class="answer">Понад 130 годинників Garmin із Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover та інші. Для Pro потрібен Connect IQ 4 або новіший. Дуже старі моделі, як-от Forerunner 920XT, не підтримуються. <a href="#watches">Перевір свою модель</a>.</p>
           </details>
@@ -642,6 +654,16 @@
             <a class="btn" data-pro-store hidden href="#">Оновити в Connect IQ</a>
           </p>
         </div>
+        <div class="pro-unlock" id="pro-unlock">
+          <h3>Як купити Pro</h3>
+          <p class="pro-buy-lead">Спочатку можна 7 днів безкоштовно спробувати Pro. Щоб залишити його назавжди, покупка робиться на годиннику через KiezelPay.</p>
+          <ol class="face-steps">
+            <li>Відкрийте Cold Dip на годиннику й виберіть профіль Pro або пункт Pro в меню.</li>
+            <li>На годиннику з’явиться 6-значний код.</li>
+            <li>Введіть його на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> і сплатіть карткою або через PayPal — одноразовий платіж 4,99 USD (плюс ПДВ, якщо застосовується). Оплату приймає KiezelPay.</li>
+            <li>Тримайте телефон поряд, із запущеним Garmin Connect і ввімкненим Bluetooth. Pro розблокується через це з’єднання, зазвичай за кілька хвилин. Якщо ви вже заплатили, а годинник не розблокувався, перезапустіть годинник.</li>
+          </ol>
+        </div>
         <div class="pro-features">
           <article class="card">
             <h3>Сауна, контраст і нові режими <span class="pro-star">⭐ PRO</span></h3>
@@ -780,14 +802,6 @@
             </tr>
             </tbody>
           </table>
-        </div>
-        <div class="pro-unlock" id="pro-unlock">
-          <h3>Як розблокувати</h3>
-          <ol class="face-steps">
-            <li>Оновіть Cold Dip до 1.2.0. Застосунок покаже новини й почне 7-денну безкоштовну спробу Pro.</li>
-            <li>Коли захочете залишити Pro, на годиннику з’явиться 6-значний код. Введіть його на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> — одноразовий платіж 4,99 USD через KiezelPay.</li>
-            <li>Тримайте телефон поряд, із запущеним Garmin Connect і ввімкненим Bluetooth. Годиннику потрібне це з’єднання, зазвичай протягом 5 хвилин.</li>
-          </ol>
         </div>
                 <div class="pro-compat">
           <h3>На яких годинниках працює Pro?</h3>
