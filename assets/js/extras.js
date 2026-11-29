@@ -250,5 +250,93 @@
       }).then(function () { btn.disabled = false; });
     });
   });
+
+  // Phones: Pro, watch faces and changelog are long — show a preview with a button; any link into them opens them.
+  (function collapseLongSections() {
+    if (!(window.matchMedia && window.matchMedia("(max-width: 599px)").matches)) return;
+    var secs = [];
+    ["pro", "faces", "changelog"].forEach(function (id) {
+      var sec = document.getElementById(id);
+      if (!sec || sec.hidden) return;
+      var nav = document.querySelector('.nav a[href="#' + id + '"]');
+      var label = "";
+      if (nav) {
+        for (var n = nav.firstChild; n; n = n.nextSibling) if (n.nodeType === 3) label += n.textContent;
+        label = label.trim();
+      }
+      if (!label) { var h = sec.querySelector("h2, .morslevel-kicker"); label = h ? h.textContent.trim() : id; }
+      var wrap = document.createElement("div");
+      wrap.className = "wrap msec-more";
+      var btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "btn btn-ghost msec-btn";
+      btn.setAttribute("aria-expanded", "false");
+      btn.textContent = label + " ▾";
+      wrap.appendChild(btn);
+      sec.classList.add("msec-collapsed");
+      sec.parentNode.insertBefore(wrap, sec.nextSibling);
+      btn.addEventListener("click", function () { openSec(sec); });
+      sec._msec = wrap;
+      secs.push(sec);
+    });
+    if (!secs.length) return;
+    function openSec(sec) {
+      if (!sec.classList.contains("msec-collapsed")) return;
+      sec.classList.remove("msec-collapsed");
+      if (sec._msec && sec._msec.parentNode) sec._msec.parentNode.removeChild(sec._msec);
+    }
+    function openFor(id) {
+      var t = id && document.getElementById(id);
+      if (!t) return;
+      secs.forEach(function (sec) { if (sec === t || sec.contains(t)) openSec(sec); });
+    }
+    document.addEventListener("click", function (ev) {
+      var a = ev.target.closest && ev.target.closest('a[href^="#"]');
+      if (a) openFor(a.getAttribute("href").slice(1));
+    }, true);
+    window.addEventListener("hashchange", function () { openFor(location.hash.slice(1)); var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); });
+    if (location.hash) { openFor(location.hash.slice(1)); var t0 = document.getElementById(location.hash.slice(1)); if (t0) { setTimeout(function () { t0.scrollIntoView(); }, 0); window.addEventListener("load", function () { t0.scrollIntoView(); }); } }
+  })();
+
+  // Garmin store links in the page language (static HTML already has it; this covers links set from config.js).
+  var STORE_LOC = { en: "en-US", pl: "pl-PL", de: "de-DE", cs: "cs-CZ", sk: "sk-SK", fi: "fi-FI", nb: "nb-NO", sv: "sv-SE", es: "es-ES", ru: "ru-RU", uk: "en-US", da: "da-DK", fr: "fr-FR", nl: "nl-NL", hu: "hu-HU", it: "it-IT", lt: "en-US" };
+  function localizeStoreLinks() {
+    var loc = STORE_LOC[LANG] || "en-US";
+    document.querySelectorAll('a[href*="apps.garmin.com/"]').forEach(function (a) {
+      var h = a.getAttribute("href") || "";
+      var n = h.replace(/apps\.garmin\.com\/(?:[a-z]{2}-[A-Z]{2}\/)?apps\//, "apps.garmin.com/" + loc + "/apps/");
+      if (n !== h) a.setAttribute("href", n);
+    });
+  }
+  localizeStoreLinks();
+  window.addEventListener("load", localizeStoreLinks);
+
+  // Phones: sticky download bar once the main hero button has scrolled out of view.
+  (function mobileCtaBar() {
+    var hero = document.querySelector(".hero .cta-row a.btn-xl[href*='b386c269']");
+    if (!hero || !("IntersectionObserver" in window)) return;
+    var label = hero.querySelector(".btn-main");
+    var bar = document.createElement("aside");
+    bar.className = "mobile-cta-bar";
+    bar.setAttribute("aria-label", (label ? label.textContent : hero.textContent).trim());
+    var a = document.createElement("a");
+    a.href = hero.getAttribute("href");
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.textContent = (label ? label.textContent : hero.textContent).trim();
+    a.tabIndex = -1;
+    bar.appendChild(a);
+    document.body.appendChild(bar);
+    document.body.classList.add("has-mobile-cta");
+    var heroSeen = true;
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { heroSeen = e.isIntersecting || e.boundingClientRect.top > 0; });
+      var on = !heroSeen;
+      bar.classList.toggle("is-on", on);
+      a.tabIndex = on ? 0 : -1;
+      bar.setAttribute("aria-hidden", on ? "false" : "true");
+    }, { threshold: 0 });
+    io.observe(hero);
+  })();
 })();
 

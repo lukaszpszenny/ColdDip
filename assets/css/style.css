@@ -2179,3 +2179,72 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 @media (max-width: 419px) {
   .faces-ranks-solo .faces-ranks-media { width: min(68vw, 220px); }
 }
+
+/* Mobile UX 2026-11-29: tap targets >= 44px */
+.hero-proof a,
+.howto-link a { display: inline-flex; align-items: center; min-height: 44px; }
+.lang-panel a { min-height: 44px; }
+.lang summary { min-height: 44px; }
+.brand { min-height: 44px; min-width: 44px; }
+@media (max-width: 799px) {
+  .nav a.nav-pro,
+  .nav a.nav-faces { min-height: 44px; }
+}
+
+/* Mobile UX 2026-11-29: sticky download bar on phones after the hero button scrolls away */
+.mobile-cta-bar { display: none; }
+@media (max-width: 799px) {
+  .mobile-cta-bar {
+    display: block;
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 999;
+    padding: 10px 16px calc(10px + env(safe-area-inset-bottom, 0px));
+    background: rgba(7, 17, 28, 0.94);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-top: 1px solid var(--line);
+    transform: translateY(110%);
+    transition: transform 0.25s ease;
+  }
+  .mobile-cta-bar.is-on { transform: none; }
+  .mobile-cta-bar a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 50px;
+    border-radius: 999px;
+    background: var(--cta-bg);
+    color: var(--cta-text) !important;
+    font-weight: 800;
+    font-size: 1.05rem;
+    text-decoration: none;
+  }
+  body.has-mobile-cta { padding-bottom: calc(72px + env(safe-area-inset-bottom, 0px)); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mobile-cta-bar { transition: none; }
+}
+
+/* Mobile UX 2026-11-29: long sections (Pro, faces, changelog) start as a preview on phones */
+@media (max-width: 599px) {
+  section.msec-collapsed {
+    max-height: 520px;
+    overflow: hidden;
+    position: relative;
+  }
+  section.msec-collapsed::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(7, 17, 28, 0), var(--bg, #07111c));
+    pointer-events: none;
+  }
+  .msec-more { display: flex; justify-content: center; padding: 8px 0 32px; }
+  .msec-more .msec-btn { min-height: 48px; }
+}
