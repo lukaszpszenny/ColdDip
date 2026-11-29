@@ -37,9 +37,9 @@
   <main id="main" class="nf">
     <div class="wrap">
       <h1>Cold Dip</h1>
-      <p class="tagline">This page does not exist.</p>
+      <p class="tagline" id="nf-msg">This page does not exist.</p>
       <div class="cta-row">
-        <a class="btn" href="/ColdDip/">Back to Cold Dip</a>
+        <a class="btn" id="nf-back" href="/ColdDip/">Back to Cold Dip</a>
         <a class="btn btn-ghost" href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Connect IQ Store · Garmin</a>
       </div>
       <ul class="lang-panel" aria-label="Language"><li><a href="/ColdDip/" hreflang="en" lang="en"><img class="lang-flag" src="/ColdDip/assets/flags/gb.png?v=20261127l" alt="" width="18" height="13">English</a></li><li><a href="/ColdDip/pl/" hreflang="pl" lang="pl"><img class="lang-flag" src="/ColdDip/assets/flags/pl.png?v=20261127l" alt="" width="18" height="13">Polski</a></li><li><a href="/ColdDip/de/" hreflang="de" lang="de"><img class="lang-flag" src="/ColdDip/assets/flags/de.png?v=20261127l" alt="" width="18" height="13">Deutsch</a></li><li><a href="/ColdDip/cs/" hreflang="cs" lang="cs"><img class="lang-flag" src="/ColdDip/assets/flags/cz.png?v=20261127l" alt="" width="18" height="13">Čeština</a></li><li><a href="/ColdDip/sk/" hreflang="sk" lang="sk"><img class="lang-flag" src="/ColdDip/assets/flags/sk.png?v=20261127l" alt="" width="18" height="13">Slovenčina</a></li><li><a href="/ColdDip/fi/" hreflang="fi" lang="fi"><img class="lang-flag" src="/ColdDip/assets/flags/fi.png?v=20261127l" alt="" width="18" height="13">Suomi</a></li><li><a href="/ColdDip/nb/" hreflang="nb" lang="nb"><img class="lang-flag" src="/ColdDip/assets/flags/no.png?v=20261127l" alt="" width="18" height="13">Norsk</a></li><li><a href="/ColdDip/sv/" hreflang="sv" lang="sv"><img class="lang-flag" src="/ColdDip/assets/flags/se.png?v=20261127l" alt="" width="18" height="13">Svenska</a></li><li><a href="/ColdDip/es/" hreflang="es" lang="es"><img class="lang-flag" src="/ColdDip/assets/flags/es.png?v=20261127l" alt="" width="18" height="13">Español</a></li><li><a href="/ColdDip/ru/" hreflang="ru" lang="ru"><img class="lang-flag" src="/ColdDip/assets/flags/ru.png?v=20261127l" alt="" width="18" height="13">Русский</a></li><li><a href="/ColdDip/uk/" hreflang="uk" lang="uk"><img class="lang-flag" src="/ColdDip/assets/flags/ua.png?v=20261127l" alt="" width="18" height="13">Українська</a></li><li><a href="/ColdDip/da/" hreflang="da" lang="da"><img class="lang-flag" src="/ColdDip/assets/flags/dk.png?v=20261127l" alt="" width="18" height="13">Dansk</a></li><li><a href="/ColdDip/fr/" hreflang="fr" lang="fr"><img class="lang-flag" src="/ColdDip/assets/flags/fr.png?v=20261127l" alt="" width="18" height="13">Français</a></li><li><a href="/ColdDip/nl/" hreflang="nl" lang="nl"><img class="lang-flag" src="/ColdDip/assets/flags/nl.png?v=20261127l" alt="" width="18" height="13">Nederlands</a></li><li><a href="/ColdDip/hu/" hreflang="hu" lang="hu"><img class="lang-flag" src="/ColdDip/assets/flags/hu.png?v=20261127l" alt="" width="18" height="13">Magyar</a></li><li><a href="/ColdDip/it/" hreflang="it" lang="it"><img class="lang-flag" src="/ColdDip/assets/flags/it.png?v=20261127l" alt="" width="18" height="13">Italiano</a></li><li><a href="/ColdDip/lt/" hreflang="lt" lang="lt"><img class="lang-flag" src="/ColdDip/assets/flags/lt.png?v=20261127l" alt="" width="18" height="13">Lietuvių</a></li></ul>
@@ -47,5 +47,24 @@
   </main>
   <script src="/ColdDip/assets/js/config.js?v=20261126g"></script>
   <script src="/ColdDip/assets/js/extras.js?v=20261129n"></script>
+  <script>
+  (function () {
+    // Page language from the URL (/ColdDip/<lang>/...): back link to that language and translated text where we have it.
+    var T = {
+      lt: ["Cold Dip – puslapis nerastas", "Tokio puslapio nėra.", "Grįžti į Cold Dip"],
+      pl: ["Cold Dip – nie ma takiej strony", "Ta strona nie istnieje.", "Wróć do Cold Dip"]
+    };
+    var m = location.pathname.match(/^\/ColdDip\/(pl|de|cs|sk|fi|nb|sv|es|ru|uk|da|fr|nl|hu|it|lt)(\/|$)/i);
+    if (!m) return;
+    var l = m[1].toLowerCase();
+    document.getElementById("nf-back").href = "/ColdDip/" + l + "/";
+    var t = T[l];
+    if (!t) return;
+    document.documentElement.lang = l;
+    document.title = t[0];
+    document.getElementById("nf-msg").textContent = t[1];
+    document.getElementById("nf-back").textContent = t[2];
+  })();
+  </script>
 </body>
 </html>
