@@ -2182,7 +2182,7 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 
 /* Mobile UX 2026-11-29: tap targets >= 44px */
 .hero-proof a,
-.howto-link a { display: inline-flex; align-items: center; min-height: 44px; }
+.howto-link a { display: inline-block; padding: 11px 0; line-height: 22px; }
 .lang-panel a { min-height: 44px; }
 .lang summary { min-height: 44px; }
 .brand { min-height: 44px; min-width: 44px; }
