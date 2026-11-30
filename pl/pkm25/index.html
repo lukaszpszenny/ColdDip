@@ -67,8 +67,8 @@
     }
     .badge-viz { background: #2a3a4a; color: #c9d8e2; }
     .badge-real { background: var(--ice-soft); color: var(--ice); }
-    .badge-sec h2, .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
-    .badge-sec .sec-lead, .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
+    .badge-sec h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
+    .badge-sec .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
     .badge-sec { padding: 0 0 3.2rem; }
     .badge-card {
       max-width: 36rem; margin: 1.4rem auto 0;
@@ -78,27 +78,6 @@
     .badge-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #0a1520; }
     .badge-card .body { padding: 1rem 1.2rem 1.3rem; text-align: center; }
     .badge-card .body p { margin: 0; color: #c5d5de; font-size: 0.98rem; line-height: 1.5; }
-    .devices { padding: 0 0 3.2rem; }
-    .device-grid {
-      display: grid; gap: 1.4rem; margin-top: 1.6rem;
-      grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
-    }
-    .device-card { text-align: center; }
-    .device-card .mini {
-      width: min(200px, 70vw); margin: 0 auto 0.7rem; aspect-ratio: 1;
-      position: relative;
-    }
-    .device-card .mini img {
-      width: 74%; height: 74%; object-fit: cover; border-radius: 50%;
-      position: absolute; inset: 13%;
-      box-shadow: 0 10px 24px rgba(0,0,0,.35);
-    }
-    .device-card .mini::after {
-      content: ""; position: absolute; inset: 0; border-radius: 50%;
-      background: radial-gradient(circle at 50% 50%, transparent 61%, #1a2430 61.5%, #6b7784 66%, #1a2430 70%, transparent 72%);
-      pointer-events: none;
-    }
-    .device-card figcaption { color: #9eb0bc; font-size: 0.9rem; }
     .pkm-app { padding: 0 0 3.2rem; }
     .pkm-app-box {
       max-width: 44rem; margin: 1.4rem auto 0;
@@ -157,10 +136,11 @@
             <div class="body">
               <span class="badge badge-real">Gotowa tarcza</span>
               <h2>Propozycja 3 — z logo klubu</h2>
-              <p>Wierna logo klubu: napis, morsy, motyw 25 lat, czas, data, tętno, kroki i bateria. To jedyna wersja, która jest już zbudowana i działa na zegarku — poniżej widać zrzuty z symulatora Garmina.</p>
+              <p>Wierna logo klubu: napis, morsy, motyw 25 lat, czas, data, tętno, kroki i bateria. To jedyna wersja, która jest już zbudowana i działa na zegarku.</p>
             </div>
           </article>
         </div>
+        <p class="pkm-note" style="margin: 2rem auto 0;">Możecie wybrać jedną z trzech wersji albo przysłać własny pomysł i logo — najlepiej w SVG albo w dużym PNG. Dopasujemy tarczę i dodamy animację.</p>
       </div>
     </section>
 
@@ -177,35 +157,6 @@
       </div>
     </section>
 
-    <section class="devices">
-      <div class="wrap">
-        <h2 class="sec-title">Propozycja 3 na różnych zegarkach</h2>
-        <p class="sec-lead">Zrzuty z oficjalnego symulatora Garmina. Tarcza jest przygotowana na 70 okrągłych modeli, w tym tryb zawsze włączony na AMOLED.</p>
-        <div class="device-grid">
-          <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu3_pol_1.png" alt="Propozycja 3 na Venu 3" width="454" height="454"></div>
-            <figcaption>Venu 3 · AMOLED</figcaption>
-          </figure>
-          <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_1.png" alt="Propozycja 3 na Venu 2 Plus" width="416" height="416"></div>
-            <figcaption>Venu 2 Plus · AMOLED</figcaption>
-          </figure>
-          <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_3.png" alt="Tryb zawsze włączony, propozycja 3" width="416" height="416"></div>
-            <figcaption>Tryb zawsze włączony</figcaption>
-          </figure>
-          <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/fenix7_pol_1.png" alt="Propozycja 3 na Fenix 7" width="260" height="260"></div>
-            <figcaption>Fenix 7 · MIP</figcaption>
-          </figure>
-          <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/fr255s_pol_1.png" alt="Propozycja 3 na Forerunner 255s" width="218" height="218"></div>
-            <figcaption>Forerunner 255s · mały MIP</figcaption>
-          </figure>
-        </div>
-        <p class="pkm-note" style="margin: 2rem auto 0;">Możecie wybrać jedną z trzech wersji albo przysłać własny pomysł i logo — najlepiej w SVG albo w dużym PNG. Dopasujemy tarczę i dodamy animację.</p>
-      </div>
-    </section>
 
     <section class="pkm-app" id="cold-dip">
       <div class="wrap">
