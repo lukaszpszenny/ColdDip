@@ -3,35 +3,31 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jubileuszowa tarcza na 25-lecie Podlaskiego Klubu Morsów – podgląd</title>
-  <meta name="description" content="Podgląd propozycji darmowej tarczy Garmin na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie.">
+  <title>Trzy propozycje tarczy na 25-lecie Podlaskiego Klubu Morsów</title>
+  <meta name="description" content="Trzy propozycje darmowej tarczy Garmin na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie. Klub może wybrać jedną albo zgłosić własny pomysł.">
   <meta name="author" content="Łukasz Pszenny">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#07111c">
   <meta name="color-scheme" content="dark">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cold Dip">
-  <meta property="og:title" content="Jubileuszowa tarcza na 25-lecie Podlaskiego Klubu Morsów – podgląd">
-  <meta property="og:description" content="Propozycja darmowej tarczy Garmin na zlot 16 stycznia 2027 w Wasilkowie.">
+  <meta property="og:title" content="Trzy propozycje tarczy na 25-lecie Podlaskiego Klubu Morsów">
+  <meta property="og:description" content="Prosimy o wybór jednej z trzech wersji jubileuszowej tarczy Garmin albo o własną propozycję. Zlot 16 stycznia 2027 w Wasilkowie.">
   <meta property="og:url" content="https://lukaszpszenny.github.io/ColdDip/pl/pkm25/">
-  <meta property="og:image" content="https://lukaszpszenny.github.io/ColdDip/assets/img/pkm25/poster.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="416">
-  <meta property="og:image:height" content="416">
+  <meta property="og:image" content="https://lukaszpszenny.github.io/ColdDip/assets/img/pkm25/proposal-1.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
   <meta property="og:locale" content="pl_PL">
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Jubileuszowa tarcza na 25-lecie Podlaskiego Klubu Morsów – podgląd">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Trzy propozycje tarczy na 25-lecie Podlaskiego Klubu Morsów">
   <link rel="canonical" href="https://lukaszpszenny.github.io/ColdDip/pl/pkm25/">
   <link rel="icon" href="../../assets/img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="../../assets/img/favicon-32.png" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
   <link rel="stylesheet" href="../../assets/css/style.css?v=20261129u">
   <style>
-    .pkm-hero { padding: 2.5rem 0 3rem; }
-    .pkm-hero .wrap { display: grid; gap: 2.4rem; align-items: center; }
-    @media (min-width: 860px) {
-      .pkm-hero .wrap { grid-template-columns: 1fr 1fr; }
-    }
+    .pkm-hero { padding: 2.5rem 0 1.4rem; }
     .pkm-kicker {
       display: inline-block; margin-bottom: 0.8rem;
       padding: 0.22rem 0.7rem; border-radius: 999px;
@@ -39,13 +35,43 @@
       font-size: 0.82rem; letter-spacing: 0.04em; font-weight: 600;
     }
     .pkm-hero h1 { font-size: clamp(1.7rem, 3vw, 2.4rem); line-height: 1.2; margin: 0 0 1rem; }
-    .pkm-hero .lead { font-size: 1.12rem; color: #d5e6ef; max-width: 36rem; }
+    .pkm-hero .lead { font-size: 1.12rem; color: #d5e6ef; max-width: 44rem; }
     .pkm-note {
       margin-top: 1.2rem; padding: 0.85rem 1rem; border-radius: 12px;
       background: var(--bg-card); color: #b9c9d4; font-size: 0.95rem;
+      max-width: 44rem;
     }
+    .proposals { padding: 0.5rem 0 2.4rem; }
+    .proposal-grid {
+      display: grid; gap: 1.6rem; margin-top: 1.6rem;
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 860px) {
+      .proposal-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    .proposal-card {
+      background: var(--bg-card); border-radius: 18px; overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0,0,0,.28);
+    }
+    .proposal-card img {
+      display: block; width: 100%; height: auto; aspect-ratio: 1;
+      object-fit: cover; background: #0a1520;
+    }
+    .proposal-card .body { padding: 1rem 1.1rem 1.2rem; }
+    .proposal-card h2 { font-size: 1.15rem; margin: 0 0 0.45rem; }
+    .proposal-card p { margin: 0; color: #c5d5de; font-size: 0.95rem; line-height: 1.45; }
+    .badge {
+      display: inline-block; margin-bottom: 0.55rem;
+      padding: 0.15rem 0.55rem; border-radius: 999px;
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 0.02em;
+    }
+    .badge-viz { background: #2a3a4a; color: #c9d8e2; }
+    .badge-real { background: var(--ice-soft); color: var(--ice); }
+    .anim { padding: 0 0 3rem; }
+    .anim h2, .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
+    .anim .sec-lead, .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
     .watch {
-      position: relative; width: min(420px, 88vw); margin: 0 auto;
+      position: relative; width: min(420px, 88vw); margin: 1.6rem auto 0;
       aspect-ratio: 1; filter: drop-shadow(0 18px 40px rgba(0,0,0,.45));
     }
     .watch-bezel {
@@ -66,9 +92,7 @@
       position: absolute; right: 4%; top: 42%; width: 5%; height: 16%;
       background: linear-gradient(90deg, #8a93a0, #d5dbe3); border-radius: 2px;
     }
-    .devices { padding: 0 0 3.5rem; }
-    .devices h2 { text-align: center; margin-bottom: 0.4rem; }
-    .devices .sec-lead { text-align: center; }
+    .devices { padding: 0 0 3.2rem; }
     .device-grid {
       display: grid; gap: 1.4rem; margin-top: 1.6rem;
       grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
@@ -89,7 +113,15 @@
       pointer-events: none;
     }
     .device-card figcaption { color: #9eb0bc; font-size: 0.9rem; }
-    .pkm-cta { text-align: center; padding-bottom: 3rem; }
+    .pkm-app { padding: 0 0 3.2rem; }
+    .pkm-app-box {
+      max-width: 44rem; margin: 1.4rem auto 0;
+      padding: 1.3rem 1.4rem 1.5rem; border-radius: 16px;
+      background: var(--bg-card); text-align: center;
+    }
+    .pkm-app-box p { color: #c5d5de; margin: 0 0 1rem; }
+    .pkm-app-box .cta-row { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
+    .pkm-cta { text-align: center; padding-bottom: 3rem; color: #9eb0bc; }
   </style>
 </head>
 <body>
@@ -97,34 +129,65 @@
   <a class="skip" href="#main">Przejdź do treści</a>
   <header class="header">
     <div class="wrap">
-      <a class="brand" href="../" aria-label="Cold Dip">
+      <a class="brand" href="../?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25" aria-label="Cold Dip">
         <img src="../../assets/img/logo.webp" width="36" height="36" alt="" decoding="async">
         Cold Dip
       </a>
-      <nav class="nav">
-        <a href="../#faces">Tarcze</a>
-        <a href="../#clubs">Dla klubów</a>
-        <a href="../#contact">Kontakt</a>
-      </nav>
-      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Pobierz apkę</a>
+      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25" rel="noopener" target="_blank">Pobierz apkę</a>
     </div>
   </header>
 
   <main id="main">
     <section class="pkm-hero">
       <div class="wrap">
-        <div>
-          <span class="pkm-kicker">Podgląd propozycji</span>
-          <h1>Jubileuszowa tarcza na 25-lecie Podlaskiego Klubu Morsów</h1>
-          <p class="lead">Darmowa tarcza Garmin dla uczestników zlotu 16.01.2027 w Wasilkowie. Logo klubu, motyw 25 lat, czas, data, tętno, kroki i bateria — na okrągłych zegarkach AMOLED i MIP.</p>
-          <p class="pkm-note">To jest podgląd do akceptacji Klubu, jeszcze przed publikacją w sklepie Garmin Connect IQ. Gdy tarcza zostanie wystawiona, każdy będzie mógł pobrać ją za darmo zwykłym linkiem — bez kodów.</p>
+        <span class="pkm-kicker">Propozycje do wyboru</span>
+        <h1>Jubileuszowa tarcza na 25-lecie Podlaskiego Klubu Morsów</h1>
+        <p class="lead">Przygotowaliśmy trzy wersje darmowej tarczy Garmin na zlot 16.01.2027 w Wasilkowie. Prosimy Klub o wybór jednej z nich albo o własną propozycję — na przykład inne logo albo inny motyw.</p>
+        <p class="pkm-note">Każdą wersję możemy ożywić: sekundnik, padający śnieg i zorzę. Tarcza działa na 70 modelach zegarków Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. To podgląd do akceptacji, jeszcze przed publikacją w sklepie Connect IQ. Potem każdy będzie mógł pobrać tarczę za darmo, zwykłym linkiem, bez kodów.</p>
+      </div>
+    </section>
+
+    <section class="proposals">
+      <div class="wrap">
+        <div class="proposal-grid">
+          <article class="proposal-card">
+            <img src="../../assets/img/pkm25/proposal-1.jpg" width="1024" height="1024" alt="Propozycja 1: tarcza z zorzą, wstęgą Podlaski Klub Morsów i morsami na krze." decoding="async">
+            <div class="body">
+              <span class="badge badge-viz">Wizualizacja</span>
+              <h2>Propozycja 1 — morsy na krze</h2>
+              <p>Ilustracja z zorzą, wstęgą z nazwą klubu i morsami na krze. Napis jest prosty i czytelny także na mniejszych zegarkach. Od razu widać, że to tarcza na jubileusz.</p>
+            </div>
+          </article>
+          <article class="proposal-card">
+            <img src="../../assets/img/pkm25/proposal-2.jpg" width="1024" height="1024" alt="Propozycja 2: prosta granatowa tarcza z napisem 25 lat i nazwą klubu." decoding="async">
+            <div class="body">
+              <span class="badge badge-viz">Wizualizacja</span>
+              <h2>Propozycja 2 — prosta granatowa</h2>
+              <p>Czysty, spokojny układ: „25 LAT”, nazwa klubu, godzina i dane. Bez ilustracji, żeby tarcza była maksymalnie czytelna z daleka.</p>
+            </div>
+          </article>
+          <article class="proposal-card">
+            <img src="../../assets/img/pkm25/proposal-3.jpg" width="1024" height="1024" alt="Propozycja 3: tarcza z oficjalnym logo Podlaskiego Klubu Morsów." decoding="async">
+            <div class="body">
+              <span class="badge badge-real">Gotowa tarcza</span>
+              <h2>Propozycja 3 — z logo klubu</h2>
+              <p>Wierna logo klubu: napis, morsy, motyw 25 lat, czas, data, tętno, kroki i bateria. To jedyna wersja, która jest już zbudowana i działa na zegarku — poniżej widać prawdziwą animację i zrzuty z symulatora Garmina.</p>
+            </div>
+          </article>
         </div>
-        <div class="watch" aria-label="Animowany podgląd tarczy">
+      </div>
+    </section>
+
+    <section class="anim">
+      <div class="wrap">
+        <h2 class="sec-title">Przykład animacji</h2>
+        <p class="sec-lead">Tak może wyglądać żywa tarcza. Poniżej propozycja 3: sekundnik, śnieg po uniesieniu nadgarstka i tryb zawsze włączony. Ten sam typ animacji możemy dodać do wybranej wersji.</p>
+        <div class="watch" aria-label="Animowany podgląd propozycji 3">
           <div class="watch-face">
             <video autoplay muted loop playsinline poster="../../assets/img/pkm25/poster.png">
               <source src="../../assets/img/pkm25/preview.mp4" type="video/mp4">
             </video>
-            <img src="../../assets/img/pkm25/preview.gif" alt="Animowany podgląd tarczy: sekundnik, śnieg po uniesieniu nadgarstka i tryb zawsze włączony.">
+            <img src="../../assets/img/pkm25/preview.gif" alt="Przykład animacji tarczy, propozycja 3: sekundnik, śnieg i tryb zawsze włączony.">
           </div>
           <div class="watch-bezel" aria-hidden="true"></div>
           <div class="watch-crown" aria-hidden="true"></div>
@@ -134,36 +197,46 @@
 
     <section class="devices">
       <div class="wrap">
-        <h2 class="sec-title">Na różnych zegarkach</h2>
-        <p class="sec-lead">Zrzuty z oficjalnego symulatora Garmina. Tarcza jest przygotowana na 70 okrągłych modeli.</p>
+        <h2 class="sec-title">Propozycja 3 na różnych zegarkach</h2>
+        <p class="sec-lead">Zrzuty z oficjalnego symulatora Garmina. Tarcza jest przygotowana na 70 okrągłych modeli, w tym tryb zawsze włączony na AMOLED.</p>
         <div class="device-grid">
           <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu3_pol_1.png" alt="Tarcza na Venu 3" width="454" height="454"></div>
+            <div class="mini"><img src="../../assets/img/pkm25/venu3_pol_1.png" alt="Propozycja 3 na Venu 3" width="454" height="454"></div>
             <figcaption>Venu 3 · AMOLED</figcaption>
           </figure>
           <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_1.png" alt="Tarcza na Venu 2 Plus" width="416" height="416"></div>
+            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_1.png" alt="Propozycja 3 na Venu 2 Plus" width="416" height="416"></div>
             <figcaption>Venu 2 Plus · AMOLED</figcaption>
           </figure>
           <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_3.png" alt="Tryb zawsze włączony na Venu 2 Plus" width="416" height="416"></div>
+            <div class="mini"><img src="../../assets/img/pkm25/venu2plus_pol_3.png" alt="Tryb zawsze włączony, propozycja 3" width="416" height="416"></div>
             <figcaption>Tryb zawsze włączony</figcaption>
           </figure>
           <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/fenix7_pol_1.png" alt="Tarcza na Fenix 7" width="260" height="260"></div>
+            <div class="mini"><img src="../../assets/img/pkm25/fenix7_pol_1.png" alt="Propozycja 3 na Fenix 7" width="260" height="260"></div>
             <figcaption>Fenix 7 · MIP</figcaption>
           </figure>
           <figure class="device-card">
-            <div class="mini"><img src="../../assets/img/pkm25/fr255s_pol_1.png" alt="Tarcza na Forerunner 255s" width="218" height="218"></div>
+            <div class="mini"><img src="../../assets/img/pkm25/fr255s_pol_1.png" alt="Propozycja 3 na Forerunner 255s" width="218" height="218"></div>
             <figcaption>Forerunner 255s · mały MIP</figcaption>
           </figure>
         </div>
+        <p class="pkm-note" style="margin: 2rem auto 0;">Możecie wybrać jedną z trzech wersji albo przysłać własny pomysł i logo — najlepiej w SVG albo w dużym PNG. Dopasujemy tarczę i dodamy animację.</p>
       </div>
     </section>
 
-    <div class="pkm-cta wrap">
-      <p><a href="../">Wróć do Cold Dip</a> · tarcza przygotowana przez Łukasza Pszennego, twórcę aplikacji Cold Dip.</p>
-    </div>
+    <section class="pkm-app" id="cold-dip">
+      <div class="wrap">
+        <h2 class="sec-title">Aplikacja Cold Dip</h2>
+        <div class="pkm-app-box">
+          <p>Cold Dip to darmowa aplikacja do morsowania na zegarki Garmin. Zapisuje czas w wodzie, temperaturę i serie, a na tarczy można pokazać rangę. Tarcza jubileuszowa będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na zlocie w Wasilkowie.</p>
+          <div class="cta-row">
+            <a class="btn" href="../?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25">Strona Cold Dip</a>
+            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">

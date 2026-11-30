@@ -4,5 +4,6 @@ Disallow: /preview_desktop.png
 Disallow: /preview_mobile.png
 Disallow: /_preview/
 Disallow: /pl/pkm25/
+Disallow: /assets/img/pkm25/
 
 Sitemap: https://lukaszpszenny.github.io/ColdDip/sitemap.xml
