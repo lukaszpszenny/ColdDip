@@ -67,8 +67,17 @@
     }
     .badge-viz { background: #2a3a4a; color: #c9d8e2; }
     .badge-real { background: var(--ice-soft); color: var(--ice); }
-    .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
-    .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
+    .badge-sec h2, .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
+    .badge-sec .sec-lead, .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
+    .badge-sec { padding: 0 0 3.2rem; }
+    .badge-card {
+      max-width: 36rem; margin: 1.4rem auto 0;
+      background: var(--bg-card); border-radius: 18px; overflow: hidden;
+      box-shadow: 0 12px 32px rgba(0,0,0,.28);
+    }
+    .badge-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #0a1520; }
+    .badge-card .body { padding: 1rem 1.2rem 1.3rem; text-align: center; }
+    .badge-card .body p { margin: 0; color: #c5d5de; font-size: 0.98rem; line-height: 1.5; }
     .devices { padding: 0 0 3.2rem; }
     .device-grid {
       display: grid; gap: 1.4rem; margin-top: 1.6rem;
@@ -152,6 +161,19 @@
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="badge-sec" id="odznaka">
+      <div class="wrap">
+        <h2 class="sec-title">Jubileuszowa odznaka w Cold Dip</h2>
+        <article class="badge-card">
+          <img src="../../assets/img/pkm25/badge.jpg" width="1024" height="1024" alt="Wizualizacja jubileuszowej odznaki Cold Dip: medal z morsami, napis 25 lat PKM i Byłem na zlocie." decoding="async">
+          <div class="body">
+            <span class="badge badge-viz">Wizualizacja</span>
+            <p>Każdy, kto 16.01.2027 zrobi morsowanie z Cold Dip na zlocie w Wasilkowie (lokalizacja GPS), dostanie pamiątkowy ekran „Byłem na zlocie!” z datą, miejscem, czasem w wodzie i temperaturą.</p>
+          </div>
+        </article>
       </div>
     </section>
 
