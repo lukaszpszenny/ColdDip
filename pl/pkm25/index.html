@@ -67,31 +67,8 @@
     }
     .badge-viz { background: #2a3a4a; color: #c9d8e2; }
     .badge-real { background: var(--ice-soft); color: var(--ice); }
-    .anim { padding: 0 0 3rem; }
-    .anim h2, .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
-    .anim .sec-lead, .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
-    .watch {
-      position: relative; width: min(420px, 88vw); margin: 1.6rem auto 0;
-      aspect-ratio: 1; filter: drop-shadow(0 18px 40px rgba(0,0,0,.45));
-    }
-    .watch-bezel {
-      position: absolute; inset: 0; border-radius: 50%;
-      background:
-        radial-gradient(circle at 50% 50%, transparent 61%, #1a2430 61.5%, #6b7784 66%, #1a2430 70%, #0a1016 72%);
-      pointer-events: none;
-    }
-    .watch-face {
-      position: absolute; inset: 13%; border-radius: 50%; overflow: hidden;
-      background: #071422;
-    }
-    .watch-face video, .watch-face img {
-      position: absolute; inset: 0;
-      width: 100%; height: 100%; object-fit: cover; display: block;
-    }
-    .watch-crown {
-      position: absolute; right: 4%; top: 42%; width: 5%; height: 16%;
-      background: linear-gradient(90deg, #8a93a0, #d5dbe3); border-radius: 2px;
-    }
+    .devices h2, .pkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
+    .devices .sec-lead, .pkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; }
     .devices { padding: 0 0 3.2rem; }
     .device-grid {
       display: grid; gap: 1.4rem; margin-top: 1.6rem;
@@ -171,26 +148,9 @@
             <div class="body">
               <span class="badge badge-real">Gotowa tarcza</span>
               <h2>Propozycja 3 — z logo klubu</h2>
-              <p>Wierna logo klubu: napis, morsy, motyw 25 lat, czas, data, tętno, kroki i bateria. To jedyna wersja, która jest już zbudowana i działa na zegarku — poniżej widać prawdziwą animację i zrzuty z symulatora Garmina.</p>
+              <p>Wierna logo klubu: napis, morsy, motyw 25 lat, czas, data, tętno, kroki i bateria. To jedyna wersja, która jest już zbudowana i działa na zegarku — poniżej widać zrzuty z symulatora Garmina.</p>
             </div>
           </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="anim">
-      <div class="wrap">
-        <h2 class="sec-title">Przykład animacji</h2>
-        <p class="sec-lead">Tak może wyglądać żywa tarcza. Poniżej propozycja 3: sekundnik, śnieg po uniesieniu nadgarstka i tryb zawsze włączony. Ten sam typ animacji możemy dodać do wybranej wersji.</p>
-        <div class="watch" aria-label="Animowany podgląd propozycji 3">
-          <div class="watch-face">
-            <video autoplay muted loop playsinline poster="../../assets/img/pkm25/poster.png">
-              <source src="../../assets/img/pkm25/preview.mp4" type="video/mp4">
-            </video>
-            <img src="../../assets/img/pkm25/preview.gif" alt="Przykład animacji tarczy, propozycja 3: sekundnik, śnieg i tryb zawsze włączony.">
-          </div>
-          <div class="watch-bezel" aria-hidden="true"></div>
-          <div class="watch-crown" aria-hidden="true"></div>
         </div>
       </div>
     </section>
@@ -247,15 +207,5 @@
       </div>
     </div>
   </footer>
-  <script>
-    (function () {
-      var v = document.querySelector('.watch-face video');
-      var g = document.querySelector('.watch-face img');
-      if (v && g) {
-        v.addEventListener('loadeddata', function () { g.style.display = 'none'; });
-        v.addEventListener('error', function () { v.style.display = 'none'; });
-      }
-    })();
-  </script>
 </body>
 </html>
