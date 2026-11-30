@@ -21,7 +21,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 html, body { margin: 0; padding: 0; }
 body {
   font-family: var(--sans);
@@ -1504,28 +1504,16 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
   .nav a.nav-faces { animation: none; }
 }
 
-/* Mobile: nav is otherwise hidden — keep the highlighted faces tab in the header */
-@media (max-width: 799px) {
-  .nav {
-    display: flex;
-    margin-left: auto;
-    gap: 0;
-    min-width: 0;
-  }
-  .nav a:not(.nav-faces):not(.nav-pro) { display: none; }
-  .lang { margin-left: 8px; }
-}
+/* Mobile: hamburger opens a full nav drawer (injected wrap .nav-drawer) */
+.nav-toggle { display: none; }
+.nav-backdrop { display: none; }
 @media (min-width: 800px) and (max-width: 1099px) {
   .nav a.nav-faces { padding: 5px 7px 5px 8px; gap: 5px; font-size: 0.8rem; }
   .nav a.nav-faces .badge-new { padding: 2px 5px; font-size: 0.54rem; }
 }
-@media (max-width: 419px) {
+@media (max-width: 359px) {
   .header .wrap { gap: 8px; }
   .lang summary span { display: none; }
-  .nav a.nav-faces { font-size: 0.82rem; padding: 5px 8px; }
-}
-@media (max-width: 419px) {
-  .brand { font-size: 0; gap: 0; }
 }
 
 
@@ -2349,3 +2337,209 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   .hero-title h1 { margin: 0; }
   .hero-keyword { font-size: 1rem; margin-top: 2px; }
 }
+
+/* ===== 2026-11-30 mobile audit: hamburger, table cards, tap targets, clubs ===== */
+
+/* Hamburger + drawer. On desktop the wrapper is display:contents so header layout is unchanged. */
+.nav-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  flex-shrink: 0;
+  width: 44px;
+  height: 44px;
+  margin-left: 8px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: rgba(16, 32, 51, 0.7);
+  color: var(--snow);
+  cursor: pointer;
+  align-items: center;
+  justify-content: center;
+}
+.nav-toggle svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; }
+.nav-toggle:hover { background: var(--ice-soft); }
+.nav-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1001;
+  background: rgba(3, 8, 14, 0.62);
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+}
+@media (max-width: 799px) {
+  .nav-toggle { display: inline-flex; }
+  .lang { margin-left: auto; }
+  .nav-drawer {
+    display: none;
+    position: fixed;
+    top: var(--header-h);
+    left: 0;
+    right: 0;
+    z-index: 1002;
+    max-height: calc(100dvh - var(--header-h) - env(safe-area-inset-bottom, 0px));
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    padding: 10px 16px calc(18px + env(safe-area-inset-bottom, 0px));
+  }
+  body.is-nav-open { overflow: hidden; }
+  body.is-nav-open .header { z-index: 1003; }
+
+  body.is-nav-open .nav-drawer { display: flex; flex-direction: column; gap: 4px; }
+  body.is-nav-open .nav-backdrop,
+  .nav-backdrop.is-on { display: block !important; }
+  .nav-drawer .nav {
+    display: flex;
+    flex-direction: column;
+    margin: 0;
+    gap: 2px;
+    min-width: 0;
+  }
+  .nav-drawer .nav a,
+  .nav-drawer .nav a.nav-faces,
+  .nav-drawer .nav a.nav-pro,
+  .nav-drawer .nav a.nav-clubs,
+  .nav-drawer .nav a.nav-changelog {
+    display: flex !important;
+    align-items: center;
+    width: 100%;
+    min-height: 48px;
+    padding: 12px 14px;
+    border-radius: 12px;
+    font-size: 1.02rem;
+    font-weight: 650;
+    color: var(--snow);
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    animation: none;
+    gap: 8px;
+  }
+  .nav-drawer .nav a:hover,
+  .nav-drawer .nav a:focus-visible {
+    background: var(--ice-soft);
+    color: var(--snow);
+  }
+  .nav-drawer .nav a.nav-faces {
+    color: #f8e7c0;
+    background: linear-gradient(180deg, rgba(240, 201, 135, 0.18), rgba(224, 181, 90, 0.08));
+    border: 1px solid rgba(240, 201, 135, 0.35);
+  }
+  .nav-drawer .nav a.nav-pro {
+    color: #e8d4a4;
+    background: rgba(240, 201, 135, 0.08);
+    border: 1px solid rgba(240, 201, 135, 0.28);
+  }
+  .nav-drawer .header-cta {
+    display: flex;
+    width: 100%;
+    justify-content: center;
+    margin: 10px 0 0;
+    min-height: 48px;
+    padding: 12px 16px;
+    font-size: 1.02rem;
+  }
+}
+@media (min-width: 800px) {
+  .nav-toggle, .nav-backdrop { display: none !important; }
+  .nav-drawer { display: contents; }
+}
+
+/* Comparison table: card rows on phones so the Pro column is not off-screen */
+@media (max-width: 699px) {
+  .cmp-wrap { overflow: visible; -webkit-overflow-scrolling: auto; }
+  .cmp { min-width: 0; width: 100%; }
+  .cmp thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+  .cmp, .cmp tbody { display: block; }
+  .cmp tbody tr {
+    display: block;
+    background: var(--bg-card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    margin: 0 0 10px;
+    padding: 12px 14px 8px;
+  }
+  .cmp tbody tr:hover td,
+  .cmp tbody tr:hover th { background: transparent; }
+  .cmp tbody th, .cmp tbody td {
+    display: block;
+    width: auto;
+    max-width: none;
+    white-space: normal;
+    text-align: left;
+    border-bottom: 0;
+    padding: 0;
+  }
+  .cmp tbody th { font-weight: 700; padding: 0 0 8px; }
+  .cmp tbody td {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 6px 0;
+    border-top: 1px solid var(--line);
+    text-align: right;
+  }
+  .cmp tbody td::before {
+    content: attr(data-label);
+    font-weight: 650;
+    color: var(--muted);
+    text-align: left;
+    flex: 1 1 auto;
+  }
+  .cmp tbody td.pro-col, .cmp .pro-col { color: #f4deaa; }
+}
+
+/* Club share graphics: one column on phones */
+@media (max-width: 699px) {
+  .clubs-media { grid-template-columns: 1fr; }
+  .clubs-box { padding: 16px; }
+}
+
+/* Guide tables: scroll if a long translation overflows */
+.guide-page .guide-table { display: block; width: 100%; overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+/* Hero: slightly shorter watch video so the CTA and how-to stay on screen in long languages */
+@media (max-width: 599px) {
+  .hero-title h1 { font-size: clamp(2.05rem, 9vw, 2.45rem); }
+  .hero-media video { height: min(32vh, 280px); }
+}
+
+/* Tap targets */
+.pill, a.pill { min-height: 44px; padding: 8px 12px; }
+.btn, .btn-ghost, .btn-sm, .btn-pro { min-height: 44px; }
+.mail-copy, .mail-gmail, a.nf-mail, .nf-privacy a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+}
+@media (max-width: 599px) {
+  .mail-copy, .mail-gmail { min-height: 44px; min-width: 44px; }
+  .guide-crumbs a, .guide-more a, .footer-guides a, .footer a {
+    display: inline-block;
+    padding: 8px 0;
+    min-height: 44px;
+    line-height: 1.4;
+  }
+  .answer a, .pro-compat a, .pro-unlock a, .search-note a {
+    padding: 6px 0;
+    display: inline-block;
+  }
+}
+
+/* Sticky header offset for open language panel near the top */
+.lang-panel { max-height: min(70vh, 28rem); overflow-y: auto; }
