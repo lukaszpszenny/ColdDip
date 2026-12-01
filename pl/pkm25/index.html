@@ -69,8 +69,8 @@
     }
     .badge-viz { background: #FFF324; color: #07111c; }
     .badge-real { background: var(--ice-soft); color: var(--ice); }
-    .badge-sec h2, .pkm-app h2, .ex-anim h2 { text-align: center; margin-bottom: 0.4rem; }
-    .badge-sec .sec-lead, .pkm-app .sec-lead, .ex-anim .sec-lead { text-align: center; margin-left: auto; margin-right: auto; max-width: 40rem; }
+    .badge-sec h2, .pkm-poster h2, .pkm-app h2, .ex-anim h2 { text-align: center; margin-bottom: 0.4rem; }
+    .badge-sec .sec-lead, .pkm-poster .sec-lead, .pkm-app .sec-lead, .ex-anim .sec-lead { text-align: center; margin-left: auto; margin-right: auto; max-width: 40rem; }
     .ex-anim { padding: 0 0 3.2rem; }
     .ex-anim-grid {
       display: flex; flex-wrap: wrap; justify-content: center;
@@ -92,6 +92,11 @@
     .ex-anim-card figcaption { color: #9eb0bc; font-size: 0.9rem; text-align: center; }
     @media (max-width: 420px) {
       .ex-anim-card { width: 148px; }
+    }
+    .pkm-poster { padding: 0 0 3rem; }
+    .pkm-poster img {
+      display: block; width: 100%; max-width: 28rem; height: auto; margin: 1.2rem auto 0;
+      border-radius: 14px; box-shadow: 0 12px 32px rgba(0,0,0,.28);
     }
     .badge-sec { padding: 0 0 3.2rem; }
     .badge-card {
@@ -178,6 +183,14 @@
       </div>
     </section>
 
+
+    <section class="pkm-poster" id="plakat">
+      <div class="wrap">
+        <h2 class="sec-title">Plakat z kodem QR</h2>
+        <p class="sec-lead">Gotowy plakat A4 do powieszenia na zlocie. Kod QR prowadzi na tę stronę, a po publikacji w sklepie będzie z niej można pobrać wybraną tarczę.</p>
+        <img src="../../assets/img/pkm25/plakat.jpg?v=20261201a" width="1600" height="2262" alt="Plakat A4: jubileuszowy zlot 25-lecia Podlaskiego Klubu Morsów, podgląd tarczy i kod QR do darmowej instalacji." decoding="async">
+      </div>
+    </section>
 
     <section class="pkm-app" id="cold-dip">
       <div class="wrap">
