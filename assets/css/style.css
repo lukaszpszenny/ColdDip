@@ -2243,7 +2243,53 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
     pointer-events: none;
   }
   .msec-more { display: flex; justify-content: center; padding: 8px 0 32px; }
-  .msec-more .msec-btn { min-height: 48px; }
+  .msec-more .msec-btn,
+  .msec-more .btn-ghost.msec-btn {
+    min-height: 52px;
+    min-width: 220px;
+    padding: 12px 28px;
+    font-weight: 800;
+    font-size: 1.05rem;
+    letter-spacing: 0.01em;
+    color: #0b1420;
+    background: linear-gradient(180deg, #f0d18f, #e0b55a);
+    border: 1px solid #f4deaa;
+    box-shadow: 0 0 18px rgba(224, 181, 90, 0.45), 0 8px 22px rgba(224, 181, 90, 0.28);
+  }
+  .msec-more .msec-btn:hover,
+  .msec-more .msec-btn:focus-visible,
+  .msec-more .btn-ghost.msec-btn:hover,
+  .msec-more .btn-ghost.msec-btn:focus-visible {
+    color: #0b1420;
+    background: linear-gradient(180deg, #f8e3ab, #efc36a);
+    border-color: #ffe9b8;
+    filter: none;
+    box-shadow: 0 0 24px rgba(224, 181, 90, 0.62), 0 8px 24px rgba(224, 181, 90, 0.36);
+  }
+  .msec-more .msec-btn:active,
+  .msec-more .btn-ghost.msec-btn:active {
+    color: #0b1420;
+    background: linear-gradient(180deg, #e0b55a, #c99a3e);
+    border-color: #e0b55a;
+    filter: none;
+  }
+  .msec-more .msec-btn[aria-expanded="true"],
+  .msec-more .btn-ghost.msec-btn[aria-expanded="true"] {
+    color: #f0d18f;
+    background: #0b1420;
+    border: 2px solid #e0b55a;
+    box-shadow: 0 0 16px rgba(224, 181, 90, 0.4);
+  }
+  .msec-more .msec-btn[aria-expanded="true"]:hover,
+  .msec-more .msec-btn[aria-expanded="true"]:focus-visible,
+  .msec-more .btn-ghost.msec-btn[aria-expanded="true"]:hover,
+  .msec-more .btn-ghost.msec-btn[aria-expanded="true"]:focus-visible {
+    color: #ffe9b8;
+    background: #111c2b;
+    border-color: #f0d18f;
+    filter: none;
+    box-shadow: 0 0 22px rgba(224, 181, 90, 0.55);
+  }
 }
 
 /* Faces teaser near the top: show the Mors animation without scrolling to the bottom */
