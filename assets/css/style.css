@@ -2589,3 +2589,43 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 
 /* Sticky header offset for open language panel near the top */
 .lang-panel { max-height: min(70vh, 28rem); overflow-y: auto; }
+
+/* Sister app: Heat Dip */
+.sister-band { padding: 28px 0 8px; }
+.sister-link {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 16px 18px;
+  box-shadow: var(--shadow);
+}
+.sister-link:hover { color: var(--snow); background: var(--bg-card-hover); }
+.sister-mark {
+  flex: 0 0 auto;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #1a0e08;
+  border: 1px solid rgba(240, 161, 92, 0.28);
+}
+.sister-mark img { width: 100%; height: 100%; object-fit: cover; }
+.sister-kicker {
+  margin: 0 0 4px;
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ice);
+  font-weight: 700;
+}
+.sister-line { margin: 0 0 10px; font-weight: 650; }
+.sister-link .btn { pointer-events: none; min-height: 44px; }
+@media (max-width: 640px) {
+  .sister-link { gap: 14px; padding: 14px; }
+  .sister-mark { width: 52px; height: 52px; }
+}
