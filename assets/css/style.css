@@ -1948,7 +1948,7 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   .faq summary { min-height: 48px; }
   .lang-panel a { min-height: 44px; display: flex; align-items: center; }
 }
-@media (min-width: 800px) and (max-width: 1279px) {
+@media (min-width: 800px) and (max-width: 1599px) {
   .nav a.nav-changelog { display: none; }
 }
 
@@ -1990,7 +1990,7 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 .btn-sm { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
 .club-form { margin-top: 22px; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-elev); }
 .club-form h3 { margin: 0; }
-@media (min-width: 800px) and (max-width: 1279px) { .nav a.nav-clubs { display: none; } }
+@media (min-width: 800px) and (max-width: 1599px) { .nav a.nav-clubs { display: none; } }
 
 /* 2026-11-26f: mobile-first hero */
 .hero-title { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; }
@@ -2449,7 +2449,8 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   .nav-drawer .nav a.nav-faces,
   .nav-drawer .nav a.nav-pro,
   .nav-drawer .nav a.nav-clubs,
-  .nav-drawer .nav a.nav-changelog {
+  .nav-drawer .nav a.nav-changelog,
+  .nav-drawer .nav a.nav-sister {
     display: flex !important;
     align-items: center;
     width: 100%;
@@ -2628,4 +2629,59 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 @media (max-width: 640px) {
   .sister-link { gap: 14px; padding: 14px; }
   .sister-mark { width: 52px; height: 52px; }
+}
+
+/* ===== 2026-12-02: Heat Dip tab in the header nav ===== */
+.nav a, .header-cta { white-space: nowrap; }
+.nav a.nav-sister {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: #ffd7b0;
+  font-weight: 700;
+  background: linear-gradient(180deg, rgba(240, 161, 92, 0.28), rgba(240, 161, 92, 0.10));
+  border: 1px solid rgba(240, 161, 92, 0.5);
+  padding: 5px 10px;
+}
+.nav a.nav-sister:hover,
+.nav a.nav-sister:focus-visible {
+  color: #fff4e6;
+  background: linear-gradient(180deg, rgba(240, 161, 92, 0.42), rgba(240, 161, 92, 0.18));
+  border-color: rgba(240, 161, 92, 0.75);
+}
+@media (min-width: 800px) and (max-width: 1099px) {
+  .nav a.nav-sister { padding: 5px 7px; font-size: 0.8rem; }
+}
+@media (min-width: 800px) and (max-width: 1499px) {
+  /* Room for the Heat Dip tab: How to use, Contact and Features stay in the footer / hamburger. */
+  .nav a[href$="#howto"],
+  .nav a[href$="#contact"],
+  .nav a[href$="#features"] { display: none; }
+}
+@media (min-width: 800px) and (max-width: 1699px) {
+  html[lang="nl"] .nav a[href$="#watches"],
+  html[lang="lt"] .nav a[href$="#watches"],
+  html[lang="sv"] .nav a[href$="#howto"],
+  html[lang="nl"] .nav a[href$="#howto"],
+  html[lang="lt"] .nav a[href$="#howto"],
+  html[lang="nl"] .nav a[href$="#features"],
+  html[lang="lt"] .nav a[href$="#features"] { display: none; }
+}
+@media (min-width: 800px) and (max-width: 999px) {
+  .nav a[href$="#watches"],
+  .nav a.nav-faces .badge-new { display: none; }
+}
+@media (min-width: 800px) and (max-width: 1699px) {
+  html[lang="ru"] .nav a[href$="#howto"], html[lang="ru"] .nav a[href$="#contact"],
+  html[lang="uk"] .nav a[href$="#howto"], html[lang="uk"] .nav a[href$="#contact"],
+  html[lang="de"] .nav a[href$="#howto"],
+  html[lang="fr"] .nav a[href$="#howto"] { display: none; }
+}
+@media (max-width: 799px) {
+  .nav-drawer .nav a.nav-sister {
+    display: flex !important;
+    color: #ffd7b0;
+    background: rgba(240, 161, 92, 0.10);
+    border: 1px solid rgba(240, 161, 92, 0.32);
+  }
 }
