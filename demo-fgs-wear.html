@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cold Dip for Wear OS — foreground-service demo</title>
+  <meta name="description" content="Short Wear OS demo of Cold Dip’s user-initiated foreground service (health and location) for Google Play review.">
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      background: #081421;
+      color: #e8f2fa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 20px 48px;
+    }
+    h1 { font-size: 1.4rem; font-weight: 700; margin: 0 0 8px; text-align: center; }
+    p { max-width: 40rem; line-height: 1.5; color: #b8d2e8; text-align: center; margin: 0 0 12px; }
+    .meta { font-size: 0.9rem; color: #8eb0c8; margin-bottom: 24px; }
+    video {
+      width: min(100%, 360px);
+      height: auto;
+      background: #0a1a2c;
+      border-radius: 16px;
+      box-shadow: 0 0 0 1px #1a3a58, 0 12px 40px rgba(0,0,0,.45);
+    }
+    a { color: #7ec8f0; }
+    .links { margin-top: 20px; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <h1>Cold Dip for Wear OS</h1>
+  <p>Foreground-service demo for Google Play review.<br>
+     User-initiated <code>FOREGROUND_SERVICE_HEALTH</code> and <code>FOREGROUND_SERVICE_LOCATION</code>.</p>
+  <p class="meta">25 seconds · no audio · Wear OS screens (not the Garmin how-to video)</p>
+  <video controls autoplay muted playsinline src="demo-fgs-wear.mp4" width="720" height="1280" poster="" title="Cold Dip Wear OS foreground-service demo">
+    Your browser cannot play this video. <a href="demo-fgs-wear.mp4">Download the MP4</a>.
+  </video>
+  <p class="links">
+    Direct file: <a href="demo-fgs-wear.mp4">demo-fgs-wear.mp4</a>
+    · <a href="./">Cold Dip home</a>
+  </p>
+  <p class="meta">Step 1: the user taps Start on Wear OS.<br>
+     Step 2: the foreground service runs during the session (live heart rate, timer, optional GPS).<br>
+     Step 3: the user ends the session — the service stops immediately and the summary is saved on the watch.</p>
+</body>
+</html>
