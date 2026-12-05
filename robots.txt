@@ -7,5 +7,20 @@ Disallow: /pl/pkm25/
 Disallow: /assets/img/pkm25/
 Disallow: /pl/zlot-gdansk/
 Disallow: /assets/img/zlot-gdansk/
+Disallow: /pl/kkm-spontan/
+Disallow: /assets/img/kkm-spontan/
+Disallow: /pl/zlot-suwalki/
+Disallow: /pl/zlot-ustka/
+Disallow: /pl/zlot-dolnoslaski/
+Disallow: /pl/zlot-dzierzgon/
+Disallow: /pl/gwsc-gdynia/
+Disallow: /pl/zlot-mielno/
+Disallow: /pl/zlot-skorzecin/
+Disallow: /pl/zlot-mikolajki/
+Disallow: /de/donauschwimmen/
+Disallow: /en/oradea/
+Disallow: /en/skelleftea/
+Disallow: /en/trakai/
+Disallow: /en/bagenkop/
 
 Sitemap: https://lukaszpszenny.github.io/ColdDip/sitemap.xml
