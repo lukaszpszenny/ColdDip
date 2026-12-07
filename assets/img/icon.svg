@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="4 4 100 100">
+  <!-- Cold Dip icon, from the Wear OS adaptive icon (ic_launcher_fg.xml), full-bleed square for iOS/watchOS -->
+  <rect x="4" y="4" width="100" height="100" fill="#1E9BE0"/>
+  <path fill="#0B3D91" d="M4,66 C16,58 26,58 37,66 C48,74 60,74 71,66 C82,58 92,58 104,66 L104,104 L4,104 Z"/>
+  <path stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" fill="none"
+        d="M8,72 C19,64 28,64 38,72 C49,80 60,80 70,72 C81,64 90,64 100,72"/>
+  <g transform="translate(54,38)" stroke="#FFFFFF" stroke-width="4.5" stroke-linecap="round" fill="none">
+    <path d="M0,-20 L0,20 M-17.3,-10 L17.3,10 M-17.3,10 L17.3,-10 M-6,-16 L0,-10 L6,-16 M-6,16 L0,10 L6,16 M-16.8,-2.4 L-8.7,-5 L-10.8,-13.4 M16.8,2.4 L8.7,5 L10.8,13.4 M-16.8,2.4 L-8.7,5 L-10.8,13.4 M16.8,-2.4 L8.7,-5 L10.8,-13.4"/>
+  </g>
+</svg>
