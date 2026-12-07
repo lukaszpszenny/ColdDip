@@ -2699,12 +2699,6 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   font-weight: 700;
 }
 .sister-line { margin: 0 0 10px; font-weight: 650; overflow-wrap: break-word; }
-.sister-status {
-  margin: -4px 0 10px;
-  font-size: 0.84rem;
-  color: var(--muted);
-  overflow-wrap: break-word;
-}
 .sister-link .btn {
   pointer-events: none;
   min-height: 44px;
