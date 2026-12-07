@@ -105,17 +105,23 @@
 .proposal-grid {
   display: grid;
   gap: 1.6rem;
-  margin-top: 1.4rem;
+  margin: 1.4rem auto 0;
   grid-template-columns: 1fr;
-}
-@media (min-width: 860px) {
-  .proposal-grid { grid-template-columns: repeat(3, 1fr); }
+  max-width: 28rem;
 }
 .proposal-card {
   background: var(--bg-card);
   border-radius: 18px;
   overflow: hidden;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.28);
+}
+.proposal-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  background: #0a1520;
 }
 .proposal-card .body { padding: 1rem 1.1rem 1.2rem; }
 .proposal-card h2 { font-size: 1.15rem; margin: 0 0 0.45rem; }
