@@ -1,7 +1,7 @@
 {
   "name": "Cold Dip",
   "short_name": "Cold Dip",
-  "description": "Free Garmin watch app for cold water dips and ice swimming.",
+  "description": "Cold Dip for cold-water dips and ice swimming, on Garmin, Wear OS and Apple Watch. 7-day free trial.",
   "start_url": "./",
   "scope": "./",
   "display": "browser",

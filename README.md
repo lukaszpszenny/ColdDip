@@ -65,7 +65,7 @@ Cold Dip 1.1.0 is live, so the Pro nav tab and `#pro` band include a store butto
 
 ## Platforms
 
-A slim `#platforms` band sits under the hero. Garmin is marked “available now” and links to the live Cold Dip Connect IQ listing. Amazfit (Zepp OS) is marked as already available in the Zepp App Store (open the Zepp app → App Store → search “Cold Dip”; there is no public web listing URL). Wear OS links to Google Play and Apple Watch links to the App Store (`https://apps.apple.com/app/id6842515593`), each with an official store badge, a localized NEW ribbon, and a 7-day free trial. Huawei stays “coming soon”. A short announcement bar under the header points at `#platforms`. The notify form no longer offers Wear OS or Apple Watch.
+A slim `#platforms` band sits under the hero. Garmin is marked “available now” and links to the live Cold Dip Connect IQ listing. Amazfit (Zepp OS) is marked as already available in the Zepp App Store (open the Zepp app → App Store → search “Cold Dip”; there is no public web listing URL). Wear OS links to Google Play and Apple Watch links to the App Store (`https://apps.apple.com/app/id6842515593`), each with an official store badge, a localized NEW ribbon, and a 7-day free trial. Huawei stays “coming soon”. A short announcement bar under the header points at `#platforms`. The notify form no longer offers Wear OS or Apple Watch. The same announcement bar is on every Amazfit page and on the Garmin landing pages (English, Polish, German). Every guide’s closing box keeps the Garmin download and adds the Wear OS and Apple Watch badges, with a 7-day trial.
 
 ## Watch faces
 

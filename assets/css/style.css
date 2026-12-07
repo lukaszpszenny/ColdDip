@@ -1694,6 +1694,21 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
   align-items: center;
 }
 .interest-stores .store-badge { margin-top: 0; }
+.guide-cta .also-stores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 4px 0 12px;
+}
+.guide-cta .also-stores .store-badge { margin-top: 0; }
+.guide-cta .also-line {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin: 12px 0 8px;
+}
 .platforms-item a {
   display: flex;
   flex-direction: column;
