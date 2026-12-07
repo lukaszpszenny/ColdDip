@@ -1607,7 +1607,26 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
 }
 
 
-/* Platforms ribbon: Garmin is live; Amazfit is in store review; others coming soon */
+/* Announcement: Wear OS and Apple Watch are in the stores */
+.announce {
+  border-bottom: 1px solid rgba(240, 201, 135, 0.35);
+  background: linear-gradient(90deg, rgba(240, 201, 135, 0.18), rgba(126, 214, 240, 0.1));
+}
+.announce a {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  padding: 10px 0;
+  color: var(--snow);
+  text-decoration: none;
+  font-weight: 650;
+  line-height: 1.35;
+}
+.announce a:hover { color: #c5f1ff; }
+.announce .badge-new { flex: none; }
+
+/* Platforms: Garmin, Amazfit, Wear OS and Apple Watch are live; Huawei is still coming */
 .platforms-band {
   scroll-margin-top: calc(var(--header-h) + 12px);
   padding: 22px 0 24px;
@@ -1642,6 +1661,7 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
   justify-content: space-between;
   gap: 8px;
   min-height: 100%;
+  min-width: 0;
   padding: 12px 14px;
   border-radius: var(--radius);
   background: var(--bg-card);
@@ -1652,12 +1672,35 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
   background: linear-gradient(160deg, rgba(126, 214, 240, 0.12), var(--bg-card) 60%);
   box-shadow: inset 3px 0 0 var(--ice);
 }
+.platforms-item.is-live.is-new {
+  border-color: rgba(240, 201, 135, 0.55);
+  background: linear-gradient(160deg, rgba(240, 201, 135, 0.16), var(--bg-card) 62%);
+  box-shadow: inset 3px 0 0 var(--warn);
+}
+.platforms-ribbon { align-self: flex-start; }
+.store-badge {
+  display: block;
+  align-self: flex-start;
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin-top: auto;
+}
+.store-badge-play { width: min(158px, 100%); }
+.store-badge-apple { width: min(144px, 100%); }
+.interest-row.interest-stores {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+}
+.interest-stores .store-badge { margin-top: 0; }
 .platforms-item a {
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 8px;
   flex: 1;
+  min-width: 0;
   color: inherit;
   text-decoration: none;
 }
@@ -1679,13 +1722,15 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
 .platforms-status {
   display: inline-flex;
   align-self: flex-start;
+  max-width: 100%;
   border-radius: 999px;
   padding: 3px 10px;
   font-size: 0.72rem;
   font-weight: 750;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  white-space: nowrap;
+  white-space: normal;
+  line-height: 1.3;
 }
 .platforms-item.is-live .platforms-status {
   background: rgba(126, 214, 240, 0.16);
