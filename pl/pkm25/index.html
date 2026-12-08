@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tarcza na 25-lecie Podlaskiego Klubu Morsów</title>
-  <meta name="description" content="Darmowa tarcza Garmin na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie. Dwa morsy na krze, zorza i odliczanie do zlotu.">
+  <meta name="description" content="Darmowa tarcza na zegarki Garmin, Wear OS i Amazfit na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie. Dwa morsy na krze, zorza i odliczanie do zlotu.">
   <meta name="author" content="Łukasz Pszenny">
   <meta name="robots" content="noindex, nofollow">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cold Dip">
   <meta property="og:title" content="Tarcza na 25-lecie Podlaskiego Klubu Morsów">
-  <meta property="og:description" content="Darmowa tarcza Garmin na jubileusz 25-lecia Podlaskiego Klubu Morsów. Zlot 16 stycznia 2027 w Wasilkowie.">
+  <meta property="og:description" content="Darmowa tarcza na zegarki Garmin, Wear OS i Amazfit na jubileusz 25-lecia Podlaskiego Klubu Morsów. Zlot 16 stycznia 2027 w Wasilkowie.">
   <meta property="og:url" content="https://lukaszpszenny.github.io/ColdDip/pl/pkm25/">
   <meta property="og:image" content="https://lukaszpszenny.github.io/ColdDip/assets/img/pkm25/tarcza.png?v=20261206a">
   <meta property="og:image:type" content="image/png">
@@ -42,6 +42,53 @@
       margin-top: 1.2rem; padding: 0.85rem 1rem; border-radius: 12px;
       background: var(--bg-card); color: #b9c9d4; font-size: 0.95rem;
       max-width: 44rem;
+    }
+    .pkm-avail { padding: 0.4rem 0 1.6rem; }
+    .pkm-avail h2 { text-align: center; margin-bottom: 0.85rem; }
+    .pkm-avail-grid {
+      display: grid; gap: 0.85rem; margin: 0 auto;
+      max-width: 56rem;
+    }
+    .pkm-avail-group {
+      background: var(--bg-card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 0.9rem 1rem 1rem;
+    }
+    .pkm-avail-group h3 {
+      margin: 0 0 0.7rem; font-size: 1.02rem; letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .pkm-avail-list {
+      list-style: none; margin: 0; padding: 0;
+      display: flex; flex-direction: column; gap: 0.45rem;
+    }
+    .pkm-avail-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.55rem 0.75rem; min-height: 2.35rem;
+    }
+    .pkm-plat { font-weight: 650; color: var(--snow); min-width: 0; line-height: 1.25; }
+    .pkm-sub {
+      display: block; margin-top: 0.12rem;
+      font-size: 0.78rem; font-weight: 500; color: var(--muted); line-height: 1.3;
+    }
+    .pkm-soon {
+      flex: 0 0 auto; display: inline-block;
+      padding: 0.22rem 0.65rem; border-radius: 999px;
+      background: rgba(147, 173, 192, 0.14); color: var(--muted);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em;
+      line-height: 1.2; cursor: default; user-select: none;
+    }
+    .pkm-avail .btn {
+      flex: 0 0 auto; padding: 0.48rem 0.9rem; font-size: 0.88rem;
+      box-shadow: none; white-space: nowrap;
+    }
+    .pkm-avail-note {
+      margin: 0.75rem 0 0; color: #b9c9d4; font-size: 0.88rem; line-height: 1.4;
+    }
+    @media (min-width: 760px) {
+      .pkm-avail-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 380px) {
+      .pkm-avail .btn { padding: 0.45rem 0.7rem; font-size: 0.82rem; }
     }
     .proposals { padding: 0.5rem 0 2.4rem; }
     .proposal-grid {
@@ -131,10 +178,58 @@
   <main id="main">
     <section class="pkm-hero">
       <div class="wrap">
-        <span class="pkm-kicker">Tarcza Garmin</span>
+        <span class="pkm-kicker">Tarcza na zegarki</span>
         <h1>Tarcza na 25-lecie Podlaskiego Klubu Morsów</h1>
-        <p class="lead">Darmowa tarcza Garmin na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie. Malowany zimowy krajobraz z zorzą, złota wstęga z nazwą klubu i dwa morsy na krze.</p>
-        <p class="pkm-note">Zorza delikatnie faluje, gwiazdy mrugają, pada śnieg, a woda lekko się marszczy. Tarcza działa na 70 modelach zegarków Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Po publikacji w sklepie Connect IQ każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
+        <p class="lead">Darmowa tarcza na zegarki Garmin, Wear OS i Amazfit na Jubileuszowy Zlot z okazji 25-lecia Podlaskiego Klubu Morsów, 16 stycznia 2027 w Wasilkowie. Malowany zimowy krajobraz z zorzą, złota wstęga z nazwą klubu i dwa morsy na krze.</p>
+        <p class="pkm-note">Zorza delikatnie faluje, gwiazdy mrugają, pada śnieg, a woda lekko się marszczy. Na Garminie tarcza działa na 70 modelach zegarków i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Po publikacji w sklepach każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
+      </div>
+    </section>
+
+    <section class="pkm-avail" id="dostepnosc" aria-labelledby="dostepnosc-title">
+      <div class="wrap">
+        <h2 class="sec-title" id="dostepnosc-title">Dostępność</h2>
+        <div class="pkm-avail-grid">
+          <article class="pkm-avail-group" aria-labelledby="avail-face-title">
+            <h3 id="avail-face-title">Tarcza jubileuszowa (darmowa)</h3>
+            <ul class="pkm-avail-list">
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Garmin</span>
+                <span class="pkm-soon" aria-label="Garmin – wkrótce">Wkrótce</span>
+              </li>
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Wear OS<span class="pkm-sub">Samsung Galaxy Watch, Pixel Watch</span></span>
+                <span class="pkm-soon" aria-label="Wear OS – wkrótce">Wkrótce</span>
+              </li>
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Amazfit</span>
+                <span class="pkm-soon" aria-label="Amazfit – wkrótce">Wkrótce</span>
+              </li>
+            </ul>
+            <p class="pkm-avail-note">Tarcza pojawi się w sklepach przed zlotem. Link do pobrania będzie na tej stronie.</p>
+          </article>
+          <article class="pkm-avail-group" aria-labelledby="avail-app-title">
+            <h3 id="avail-app-title">Aplikacja Cold Dip</h3>
+            <ul class="pkm-avail-list">
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Garmin</span>
+                <a class="btn" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+              </li>
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Wear OS<span class="pkm-sub">Samsung Galaxy Watch, Pixel Watch</span></span>
+                <span class="pkm-soon" aria-label="Wear OS – wkrótce">Wkrótce</span>
+              </li>
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Amazfit</span>
+                <span class="pkm-soon" aria-label="Amazfit – wkrótce">Wkrótce</span>
+              </li>
+              <li class="pkm-avail-row">
+                <span class="pkm-plat">Apple Watch</span>
+                <span class="pkm-soon" aria-label="Apple Watch – wkrótce">Wkrótce</span>
+              </li>
+            </ul>
+            <p class="pkm-avail-note">Na Apple Watch będzie tylko aplikacja, bez tarczy — Apple nie pozwala na własne tarcze.</p>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -178,7 +273,7 @@
       <div class="wrap">
         <h2 class="sec-title">Aplikacja Cold Dip</h2>
         <div class="pkm-app-box">
-          <p>Cold Dip to darmowa aplikacja do morsowania na zegarki Garmin. Zapisuje czas w wodzie, temperaturę i serie, a na tarczy można pokazać rangę. Tarcza jubileuszowa będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na zlocie w Wasilkowie.</p>
+          <p>Cold Dip to aplikacja do morsowania: na Garminie już teraz, wkrótce także na Wear OS, Amazfit i Apple Watch. Zapisuje czas w wodzie, temperaturę i serie, a na tarczy można pokazać rangę. Tarcza jubileuszowa będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na zlocie w Wasilkowie.</p>
           <div class="cta-row">
             <a class="btn" href="../?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25">Strona Cold Dip</a>
             <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=pkm&amp;utm_medium=email&amp;utm_campaign=pkm25" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
