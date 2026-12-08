@@ -1607,7 +1607,7 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
 }
 
 
-/* Announcement: Wear OS and Apple Watch are in the stores */
+/* Announcement: Wear OS is in the store; Apple Watch is still coming */
 .announce {
   border-bottom: 1px solid rgba(240, 201, 135, 0.35);
   background: linear-gradient(90deg, rgba(240, 201, 135, 0.18), rgba(126, 214, 240, 0.1));
@@ -1626,7 +1626,7 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
 .announce a:hover { color: #c5f1ff; }
 .announce .badge-new { flex: none; }
 
-/* Platforms: Garmin, Amazfit, Wear OS and Apple Watch are live; Huawei is still coming */
+/* Platforms: Garmin, Amazfit and Wear OS are live; Apple Watch and Huawei are still coming */
 .platforms-band {
   scroll-margin-top: calc(var(--header-h) + 12px);
   padding: 22px 0 24px;
