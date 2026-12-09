@@ -280,11 +280,23 @@
       secs.push(sec);
     });
     if (!secs.length) return;
+    // The preview is 520px. Keep the short "Coming soon to Pro" list fully in view,
+    // and let the fade sit under it. The rest of Pro stays behind the button.
+    function fitProNew(sec) {
+      if (!sec || sec.id !== "pro" || !sec.classList.contains("msec-collapsed")) return;
+      var neu = sec.querySelector(".pro-new");
+      if (!neu) return;
+      var top = neu.getBoundingClientRect().top - sec.getBoundingClientRect().top;
+      sec.style.maxHeight = Math.ceil(top + neu.offsetHeight + 168) + "px";
+    }
     function openSec(sec) {
       if (!sec.classList.contains("msec-collapsed")) return;
       sec.classList.remove("msec-collapsed");
+      sec.style.maxHeight = "";
       if (sec._msec && sec._msec.parentNode) sec._msec.parentNode.removeChild(sec._msec);
     }
+    secs.forEach(fitProNew);
+    window.addEventListener("resize", function () { secs.forEach(fitProNew); });
     function openFor(id) {
       var t = id && document.getElementById(id);
       if (!t) return;
