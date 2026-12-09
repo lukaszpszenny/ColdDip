@@ -933,6 +933,65 @@ a.pill:hover { color: var(--ice); background: rgba(126, 214, 240, 0.22); }
   .pro-features { grid-template-columns: 1fr 1fr 1fr; }
 }
 
+/* Concise "New in Pro" list. Not a launch banner. */
+.pro-new {
+  margin: 22px 0 6px;
+  padding: 14px 16px 8px;
+  max-width: 46rem;
+  background: linear-gradient(165deg, rgba(240, 201, 135, 0.16), rgba(126, 214, 240, 0.06) 46%, var(--bg-card));
+  border: 1px solid rgba(240, 201, 135, 0.42);
+  border-radius: var(--radius);
+}
+.pro-new h3 {
+  margin: 0 0 6px;
+  font-size: 1.12rem;
+  letter-spacing: -0.02em;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.pro-new h3 .pro-star { margin-left: 0; }
+.pro-new ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0;
+}
+.pro-new li {
+  margin: 0;
+  padding: 8px 0 8px 14px;
+  color: var(--snow);
+  font-size: 0.95rem;
+  line-height: 1.38;
+  position: relative;
+  overflow-wrap: break-word;
+}
+.pro-new li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.95em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e0b55a;
+}
+.pro-new li b { font-weight: 700; }
+@media (min-width: 760px) {
+  .pro-new { padding: 16px 18px 10px; }
+  .pro-new ul {
+    grid-template-columns: 1fr 1fr;
+    column-gap: 22px;
+  }
+}
+@media (max-width: 420px) {
+  .pro-new { margin-top: 16px; padding: 12px 12px 6px; }
+  .pro-new h3 { font-size: 1.05rem; }
+  .pro-new li { font-size: 0.92rem; padding: 7px 0 7px 13px; }
+}
+
 /* Pro highlight */
 .nav-pro {
   color: var(--ice);
