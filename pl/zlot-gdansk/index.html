@@ -90,28 +90,6 @@
     @media (max-width: 420px) {
       .zg-hero .cta-row .btn-xl { width: 100%; padding-left: 16px; padding-right: 16px; }
     }
-    .ex-anim { padding: 0 0 3.2rem; }
-    .ex-anim-grid {
-      display: flex; flex-wrap: wrap; justify-content: center;
-      gap: 1.5rem 1.6rem; margin: 1.6rem auto 0; max-width: 56rem;
-    }
-    .ex-anim-card {
-      margin: 0; text-align: center;
-      width: 200px; max-width: calc(50% - 0.8rem); flex: 0 0 auto;
-    }
-    .ex-anim-watch {
-      box-sizing: border-box; width: 100%; aspect-ratio: 1 / 1;
-      border-radius: 50%; overflow: hidden; margin: 0 auto 0.7rem;
-      background: #050b12; border: 3px solid #1c2228;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 0 0 1px #0a0c0e, 0 10px 24px rgba(0,0,0,.4);
-    }
-    .ex-anim-watch video {
-      display: block; width: 100%; height: 100%; object-fit: cover;
-    }
-    .ex-anim-card figcaption { color: #9eb0bc; font-size: 0.9rem; text-align: center; }
-    @media (max-width: 420px) {
-      .ex-anim-card { width: 148px; }
-    }
     .badge {
       display: inline-block; margin-bottom: 0.55rem;
       padding: 0.15rem 0.55rem; border-radius: 999px;
@@ -219,51 +197,6 @@
         <p class="cta-row"><a class="btn btn-pro" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby#pro" data-gc-event="klub-pro">Zobacz, jak działa Pro</a></p>
       </div>
     </section>
-
-    <section class="ex-anim" id="animacje">
-      <div class="wrap">
-        <h2 class="sec-title">Przykłady animacji naszych tarcz</h2>
-        <p class="sec-lead">Przykładowe animacje naszych tarcz – dostępne lub wkrótce dostępne do kupienia w sklepie Garmin Connect IQ.</p>
-        <div class="ex-anim-grid">
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/face/frost.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors – tarcza">
-                <source src="../../assets/img/face/frost.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/face/frost.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors – tarcza</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/komandos.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Komandos">
-                <source src="../../assets/img/faces/rank/komandos.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/komandos.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Komandos</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/krol.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Legenda Król">
-                <source src="../../assets/img/faces/rank/krol.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/krol.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Legenda Król</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/posejdon.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Legenda Posejdon">
-                <source src="../../assets/img/faces/rank/posejdon.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/posejdon.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Legenda Posejdon</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
@@ -275,9 +208,6 @@
     </div>
   </footer>
   <script>
-    document.querySelectorAll('.ex-anim video').forEach(function (v) {
-      v.play().catch(function () {});
-    });
     document.addEventListener("click", function (ev) {
       var el = ev.target && ev.target.closest ? ev.target : null;
       var tagged = el && el.closest("[data-gc-event]");
