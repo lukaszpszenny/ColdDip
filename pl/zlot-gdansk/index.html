@@ -74,6 +74,22 @@
     }
     .zg-app-box p { color: #c5d5de; margin: 0 0 1rem; }
     .zg-app-box .cta-row { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
+    .zg-hero .cta-row { margin: 1.15rem 0 0; }
+    .zg-hero .cta-row .btn-xl { max-width: 100%; text-align: center; }
+    .zg-app#pro ul {
+      max-width: 40rem; margin: 0 auto 1.15rem; padding-left: 1.25rem;
+      color: #c5d5de; text-align: left;
+    }
+    .zg-app#pro li { margin: 0.35rem 0; }
+    .zg-app#pro li::marker { color: var(--ice); }
+    .zg-app#pro .wrap > p:not(.sec-lead):not(.cta-row) {
+      max-width: 40rem; margin-left: auto; margin-right: auto;
+      color: #c5d5de; text-align: center;
+    }
+    .zg-app#pro .cta-row { align-items: center; justify-content: center; }
+    @media (max-width: 420px) {
+      .zg-hero .cta-row .btn-xl { width: 100%; padding-left: 16px; padding-right: 16px; }
+    }
     .ex-anim { padding: 0 0 3.2rem; }
     .ex-anim-grid {
       display: flex; flex-wrap: wrap; justify-content: center;
@@ -120,11 +136,11 @@
   <a class="skip" href="#main">Przejdź do treści</a>
   <header class="header">
     <div class="wrap">
-      <a class="brand" href="../?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_gdansk" aria-label="Cold Dip">
+      <a class="brand" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" aria-label="Cold Dip">
         <img src="../../assets/img/logo.webp?v=20261201b" width="36" height="36" alt="" decoding="async">
         Cold Dip
       </a>
-      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_gdansk" rel="noopener" target="_blank">Pobierz apkę</a>
+      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" rel="noopener" target="_blank">Pobierz apkę</a>
     </div>
   </header>
 
@@ -134,7 +150,8 @@
         <span class="zg-kicker">Tarcza Garmin</span>
         <h1>Tarcza na IX Trójmiejski Zlot Morsów</h1>
         <p class="lead">Darmowa tarcza Garmin na zlot „Topienie Marzanny” (20 marca 2027, Gdańsk, Plaża Jelitkowo). Dwa morsy na krze, złota wstęga Gdańskiego Klubu Morsów i odliczanie do zlotu.</p>
-        <p class="zg-note">Pada śnieg, zorza delikatnie faluje, a po wstędze przesuwa się połysk. Tarcza działa na 102 modelach zegarków Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Po publikacji w sklepie Connect IQ każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
+        <p class="cta-row"><a class="btn btn-xl" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" rel="noopener" target="_blank" data-gc-event="klub-pobierz"><span class="btn-main">Pobierz Cold Dip za darmo</span><small class="btn-sub">Connect IQ · Garmin</small></a></p>
+        <p class="zg-note">Pada śnieg, zorza delikatnie faluje, a po wstędze przesuwa się połysk. Tarcza działa na 70 modelach zegarków Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Po publikacji w sklepie Connect IQ każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
       </div>
     </section>
 
@@ -177,12 +194,29 @@
       <div class="wrap">
         <h2 class="sec-title">Aplikacja Cold Dip</h2>
         <div class="zg-app-box">
-          <p>Polecam też Cold Dip – darmową aplikację do morsowania na zegarki Garmin. Mierzy czas w wodzie i tętno, a zegarek zapisuje wejście jako morsowanie. Ocena 4,6 w sklepie Garmin. Tarcza zlotu będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na zlocie.</p>
+          <p>Polecam też Cold Dip – darmową aplikację do morsowania na zegarki Garmin. Mierzy czas w wodzie i tętno, a zegarek zapisuje wejście jako morsowanie. Ocena 4,4 w sklepie Garmin. Tarcza zlotu będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na zlocie.</p>
           <div class="cta-row">
-            <a class="btn" href="../?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_gdansk">Strona Cold Dip</a>
-            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_gdansk" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+            <a class="btn" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby">Strona Cold Dip</a>
+            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="zg-app" id="pro">
+      <div class="wrap">
+        <h2 class="sec-title">Cold Dip Pro <span class="pro-star">⭐ PRO</span></h2>
+        <p class="sec-lead">Aplikacja i tarcza zlotowa są za darmo. Pro to opcjonalny dodatek dla tych, którzy chcą więcej z sezonu.</p>
+        <ul>
+          <li>Rekordy z całego czasu i z sezonu: najzimniejsza woda, najdłuższe wejście</li>
+          <li>Statystyki całego sezonu i historia do 200 wejść (darmowa lista: ostatnie 30)</li>
+          <li>Dzienna seria i odznaki za 10, 25, 50 i 100 wejść</li>
+          <li>Własne alarmy w wodzie</li>
+          <li>Wykres tętna i regeneracji po wyjściu</li>
+          <li>Tryb uproszczony, wygodny w rękawiczkach</li>
+        </ul>
+        <p><b>7 dni za darmo, potem 4,99 USD jednorazowo</b> (plus VAT, jeśli dotyczy), bez abonamentu. Pro działa na nowszych zegarkach Garmin z Connect IQ 4+.</p>
+        <p class="cta-row"><a class="btn btn-pro" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby#pro" data-gc-event="klub-pro">Zobacz, jak działa Pro</a></p>
       </div>
     </section>
 
@@ -244,6 +278,22 @@
     document.querySelectorAll('.ex-anim video').forEach(function (v) {
       v.play().catch(function () {});
     });
+    document.addEventListener("click", function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target : null;
+      var tagged = el && el.closest("[data-gc-event]");
+      var name = tagged && tagged.getAttribute("data-gc-event");
+      if (!name || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
+      var sec = el.closest("section[id], header, footer, aside");
+      var where = sec ? (sec.id ? "#" + sec.id : sec.tagName.toLowerCase()) : "";
+      try {
+        window.goatcounter.count({
+          path: name,
+          title: location.pathname + (where ? " " + where : ""),
+          event: true
+        });
+      } catch (e) {}
+    }, true);
   </script>
+  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://colddip.goatcounter.com/count"></script>
 </body>
 </html>
