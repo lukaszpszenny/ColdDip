@@ -1795,6 +1795,21 @@ h3 .pro-star, .sec-title .pro-star, .cmp th .pro-star {
   max-width: 38rem;
 }
 .amazfit-section { padding: 28px 0 8px; scroll-margin-top: calc(var(--header-h) + 12px); }
+.zepp-install {
+  padding: 4px 0 20px;
+  scroll-margin-top: calc(var(--header-h) + 12px);
+}
+.zepp-install p {
+  margin: 0;
+  max-width: 42rem;
+  padding: 16px 18px;
+  background: var(--bg-card);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  color: var(--snow);
+  font-size: 1.05rem;
+  line-height: 1.45;
+}
 .amazfit-section .sec-lead { margin: 0 0 18px; color: var(--muted); max-width: 44rem; }
 .amazfit-shot-block { margin: 0 0 28px; }
 .amazfit-shot-block h3 {
