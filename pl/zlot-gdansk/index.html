@@ -45,8 +45,11 @@
     }
     .zg-avail { padding: 0.4rem 0 1.6rem; }
     .zg-avail h2 { text-align: center; margin-bottom: 0.85rem; }
+    .zg-avail-grid {
+      display: grid; gap: 0.85rem; margin: 0 auto;
+      max-width: 56rem;
+    }
     .zg-avail-group {
-      max-width: 44rem;
       background: var(--bg-card); border: 1px solid var(--line);
       border-radius: 16px; padding: 0.9rem 1rem 1rem;
     }
@@ -63,6 +66,10 @@
       gap: 0.55rem 0.75rem; min-height: 2.35rem;
     }
     .zg-plat { font-weight: 650; color: var(--snow); min-width: 0; line-height: 1.25; }
+    .zg-sub {
+      display: block; margin-top: 0.12rem;
+      font-size: 0.78rem; font-weight: 500; color: var(--muted); line-height: 1.3;
+    }
     .zg-soon {
       flex: 0 0 auto; display: inline-block;
       padding: 0.22rem 0.65rem; border-radius: 999px;
@@ -70,8 +77,18 @@
       font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em;
       line-height: 1.2; cursor: default; user-select: none;
     }
+    .zg-avail .btn {
+      flex: 0 0 auto; padding: 0.48rem 0.9rem; font-size: 0.88rem;
+      box-shadow: none; white-space: nowrap;
+    }
     .zg-avail-note {
       margin: 0.75rem 0 0; color: #b9c9d4; font-size: 0.88rem; line-height: 1.4;
+    }
+    @media (min-width: 760px) {
+      .zg-avail-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 380px) {
+      .zg-avail .btn { padding: 0.45rem 0.7rem; font-size: 0.82rem; }
     }
     .proposals { padding: 0.5rem 0 2.4rem; }
     .proposal-grid {
@@ -167,16 +184,48 @@
     <section class="zg-avail" id="dostepnosc" aria-labelledby="dostepnosc-title">
       <div class="wrap">
         <h2 class="sec-title" id="dostepnosc-title">Dostępność</h2>
-        <article class="zg-avail-group" aria-labelledby="avail-face-title">
-          <h3 id="avail-face-title">Tarcza zlotowa (darmowa)</h3>
-          <ul class="zg-avail-list">
-            <li class="zg-avail-row">
-              <span class="zg-plat">Garmin Connect IQ</span>
-              <span class="zg-soon" aria-label="Garmin Connect IQ – wkrótce">Wkrótce</span>
-            </li>
-          </ul>
-          <p class="zg-avail-note">Tarcza pojawi się w sklepie Connect IQ przed zlotem. Link do pobrania będzie na tej stronie.</p>
-        </article>
+        <div class="zg-avail-grid">
+          <article class="zg-avail-group" aria-labelledby="avail-face-title">
+            <h3 id="avail-face-title">Tarcza zlotowa (darmowa)</h3>
+            <ul class="zg-avail-list">
+              <li class="zg-avail-row">
+                <span class="zg-plat">Garmin</span>
+                <span class="zg-soon" aria-label="Garmin – wkrótce">Wkrótce</span>
+              </li>
+              <li class="zg-avail-row">
+                <span class="zg-plat">Wear OS<span class="zg-sub">Samsung Galaxy Watch, Pixel Watch</span></span>
+                <span class="zg-soon" aria-label="Wear OS – wkrótce">Wkrótce</span>
+              </li>
+              <li class="zg-avail-row">
+                <span class="zg-plat">Amazfit</span>
+                <span class="zg-soon" aria-label="Amazfit – wkrótce">Wkrótce</span>
+              </li>
+            </ul>
+            <p class="zg-avail-note">Tarcza pojawi się w sklepach przed zlotem. Link do pobrania będzie na tej stronie.</p>
+          </article>
+          <article class="zg-avail-group" aria-labelledby="avail-app-title">
+            <h3 id="avail-app-title">Aplikacja Cold Dip</h3>
+            <ul class="zg-avail-list">
+              <li class="zg-avail-row">
+                <span class="zg-plat">Garmin</span>
+                <a class="btn" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+              </li>
+              <li class="zg-avail-row">
+                <span class="zg-plat">Wear OS<span class="zg-sub">Samsung Galaxy Watch, Pixel Watch</span></span>
+                <a class="btn" href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby" rel="noopener" target="_blank">Pobierz w Google Play</a>
+              </li>
+              <li class="zg-avail-row">
+                <span class="zg-plat">Amazfit</span>
+                <a class="btn" href="../amazfit.html?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=czwartek_kluby">Zepp App Store</a>
+              </li>
+              <li class="zg-avail-row">
+                <span class="zg-plat">Apple Watch</span>
+                <span class="zg-soon" aria-label="Apple Watch – wkrótce">Wkrótce</span>
+              </li>
+            </ul>
+            <p class="zg-avail-note">Na Apple Watch będzie tylko aplikacja, bez tarczy — Apple nie pozwala na własne tarcze.</p>
+          </article>
+        </div>
       </div>
     </section>
 
