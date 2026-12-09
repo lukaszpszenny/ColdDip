@@ -933,7 +933,7 @@ a.pill:hover { color: var(--ice); background: rgba(126, 214, 240, 0.22); }
   .pro-features { grid-template-columns: 1fr 1fr 1fr; }
 }
 
-/* Concise "New in Pro" list. Not a launch banner. */
+/* Concise "Coming soon to Pro" list. Not a launch banner. */
 .pro-new {
   margin: 22px 0 6px;
   padding: 14px 16px 8px;
@@ -952,6 +952,12 @@ a.pill:hover { color: var(--ice); background: rgba(126, 214, 240, 0.22); }
   gap: 8px;
 }
 .pro-new h3 .pro-star { margin-left: 0; }
+.pro-new .pro-new-lead {
+  margin: 0 0 4px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.4;
+}
 .pro-new ul {
   list-style: none;
   margin: 0;

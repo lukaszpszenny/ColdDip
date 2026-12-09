@@ -280,7 +280,7 @@
       secs.push(sec);
     });
     if (!secs.length) return;
-    // The preview is 520px. Keep the short "New in Pro" list fully in view,
+    // The preview is 520px. Keep the short "Coming soon to Pro" list fully in view,
     // and let the fade sit under it. The rest of Pro stays behind the button.
     function fitProNew(sec) {
       if (!sec || sec.id !== "pro" || !sec.classList.contains("msec-collapsed")) return;
