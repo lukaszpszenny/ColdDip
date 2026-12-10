@@ -102,7 +102,8 @@ a:hover { color: #c5f1ff; }
   display: flex;
   align-items: center;
   gap: 16px;
-  width: min(100% - 24px, var(--max));
+  /* Wider than the 1120px column so Heat Dip and Ice Swim both fit in the bar. */
+  width: min(100% - 24px, 1680px);
 }
 .brand {
   display: flex;
@@ -2100,7 +2101,7 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   .faq summary { min-height: 48px; }
   .lang-panel a { min-height: 44px; display: flex; align-items: center; }
 }
-@media (min-width: 800px) and (max-width: 1599px) {
+@media (min-width: 800px) and (max-width: 1799px) {
   .nav a.nav-changelog { display: none; }
 }
 
@@ -2142,7 +2143,7 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
 .btn-sm { min-height: 44px; padding: 8px 16px; font-size: 0.92rem; }
 .club-form { margin-top: 22px; padding: 20px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--bg-elev); }
 .club-form h3 { margin: 0; }
-@media (min-width: 800px) and (max-width: 1599px) { .nav a.nav-clubs { display: none; } }
+@media (min-width: 800px) and (max-width: 1799px) { .nav a.nav-clubs { display: none; } }
 
 /* 2026-11-26f: mobile-first hero */
 .hero-title { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; }
@@ -2800,9 +2801,29 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   text-align: center;
   overflow-wrap: break-word;
 }
+.sister-card { align-items: flex-start; }
+.sister-body {
+  display: block;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+.sister-body:hover,
+.sister-body:focus-visible { color: var(--snow); }
+.sister-store {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  min-height: 44px;
+  margin-top: 6px;
+  font-weight: 700;
+  line-height: 1.3;
+  overflow-wrap: break-word;
+}
 @media (max-width: 640px) {
   .sister-link { gap: 14px; padding: 14px; }
   .sister-mark { width: 52px; height: 52px; }
+  .sister-store { min-height: 44px; }
 }
 
 /* ===== 2026-12-02: Heat Dip tab in the header nav ===== */
@@ -2823,16 +2844,27 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   background: linear-gradient(180deg, rgba(240, 161, 92, 0.42), rgba(240, 161, 92, 0.18));
   border-color: rgba(240, 161, 92, 0.75);
 }
+.nav a.nav-sister-ice {
+  color: #d7f4ff;
+  background: linear-gradient(180deg, rgba(126, 214, 240, 0.28), rgba(126, 214, 240, 0.10));
+  border-color: rgba(126, 214, 240, 0.55);
+}
+.nav a.nav-sister-ice:hover,
+.nav a.nav-sister-ice:focus-visible {
+  color: #f4fcff;
+  background: linear-gradient(180deg, rgba(126, 214, 240, 0.44), rgba(126, 214, 240, 0.18));
+  border-color: rgba(126, 214, 240, 0.85);
+}
 @media (min-width: 800px) and (max-width: 1099px) {
   .nav a.nav-sister { padding: 5px 7px; font-size: 0.8rem; }
 }
-@media (min-width: 800px) and (max-width: 1499px) {
-  /* Room for the Heat Dip tab: How to use, Contact and Features stay in the footer / hamburger. */
+@media (min-width: 800px) and (max-width: 1599px) {
+  /* Room for Heat Dip and Ice Swim. These links stay in the page and in the mobile menu. */
   .nav a[href$="#howto"],
   .nav a[href$="#contact"],
   .nav a[href$="#features"] { display: none; }
 }
-@media (min-width: 800px) and (max-width: 1699px) {
+@media (min-width: 800px) and (max-width: 1799px) {
   html[lang="nl"] .nav a[href$="#watches"],
   html[lang="lt"] .nav a[href$="#watches"],
   html[lang="sv"] .nav a[href$="#howto"],
@@ -2841,11 +2873,17 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
   html[lang="nl"] .nav a[href$="#features"],
   html[lang="lt"] .nav a[href$="#features"] { display: none; }
 }
-@media (min-width: 800px) and (max-width: 999px) {
+@media (min-width: 800px) and (max-width: 1199px) {
   .nav a[href$="#watches"],
   .nav a.nav-faces .badge-new { display: none; }
 }
-@media (min-width: 800px) and (max-width: 1699px) {
+/* Tablet landscape: the faces tab and the language name give the two sister tabs room. */
+@media (min-width: 800px) and (max-width: 959px) {
+  .nav a.nav-faces { display: none; }
+  .lang summary span { display: none; }
+  .header .wrap { gap: 8px; }
+}
+@media (min-width: 800px) and (max-width: 1799px) {
   html[lang="ru"] .nav a[href$="#howto"], html[lang="ru"] .nav a[href$="#contact"],
   html[lang="uk"] .nav a[href$="#howto"], html[lang="uk"] .nav a[href$="#contact"],
   html[lang="de"] .nav a[href$="#howto"],
@@ -2857,5 +2895,10 @@ a.btn[aria-disabled="true"]:hover { color: var(--cta-text); }
     color: #ffd7b0;
     background: rgba(240, 161, 92, 0.10);
     border: 1px solid rgba(240, 161, 92, 0.32);
+  }
+  .nav-drawer .nav a.nav-sister-ice {
+    color: #d7f4ff;
+    background: rgba(126, 214, 240, 0.12);
+    border-color: rgba(126, 214, 240, 0.4);
   }
 }
