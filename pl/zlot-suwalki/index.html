@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Zlot w Suwałkach – Cold Dip</title>
+  <meta name="description" content="Strona zlotu w Suwałkach już nie istnieje. Przejdź do polskiej strony Cold Dip.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://lukaszpszenny.github.io/ColdDip/pl/">
+  <script>
+    /* Count this URL. A canonical link would otherwise record the Polish home. */
+    window.goatcounter = window.goatcounter || {};
+    window.goatcounter.no_onload = true;
+    window.goatcounter.path = location.pathname;
+  </script>
+  <script src="https://gc.zgo.at/count.js" data-goatcounter="https://colddip.goatcounter.com/count"></script>
+  <script>
+    (function () {
+      var dest = "/ColdDip/pl/" + location.search + location.hash;
+      try {
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count();
+          window.goatcounter.count({
+            path: "redirect-zlot-suwalki",
+            title: location.pathname,
+            event: true
+          });
+        }
+      } catch (e) {}
+      location.replace(dest);
+    })();
+  </script>
+  <meta http-equiv="refresh" content="0; url=/ColdDip/pl/">
+</head>
+<body style="background:#07111c;color:#e8f1f8;font-family:system-ui,sans-serif">
+  <p style="padding:24px">Strona zlotu w Suwałkach już nie istnieje. <a id="go" href="/ColdDip/pl/" style="color:#8fd3ff">Przejdź do strony Cold Dip</a>.</p>
+  <script>
+    var go = document.getElementById("go");
+    if (go) go.href = "/ColdDip/pl/" + location.search + location.hash;
+  </script>
+</body>
+</html>
