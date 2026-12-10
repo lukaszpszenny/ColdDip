@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <title>Tarcza na Styczniowy Spontan 5.0</title>
-  <meta name="description" content="Darmowa tarcza Garmin na Styczniowy Spontan 5.0 – Festival Morsowania Kołobrzeg 2027, 9–10 stycznia 2027 na Plaży Centralnej przy Molo. Rysunek to malowana scena: latarnia w Kołobrzegu, zachód słońca i mors z kciukami w górę.">
+  <meta name="description" content="Darmowa tarcza Garmin na Styczniowy Spontan 5.0 Kołobrzeskiego Klubu Morsów, 9–10 stycznia 2027 na Plaży Centralnej przy Molo w Kołobrzegu. Wkrótce w Connect IQ. Malowana scena: latarnia, zachód słońca i mors z kciukami w górę.">
   <meta name="author" content="Łukasz Pszenny">
   <meta name="robots" content="noindex, nofollow">
   <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
@@ -14,7 +14,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Cold Dip">
   <meta property="og:title" content="Tarcza na Styczniowy Spontan 5.0">
-  <meta property="og:description" content="Darmowa tarcza Garmin na Styczniowy Spontan 5.0 (9–10 stycznia 2027, Kołobrzeg). Rysunek to malowana scena: latarnia w Kołobrzegu, zachód słońca i mors z kciukami w górę.">
+  <meta property="og:description" content="Darmowa tarcza Garmin na Styczniowy Spontan 5.0 (9–10 stycznia 2027, Kołobrzeg). Wkrótce w Connect IQ. Malowana scena: latarnia, zachód słońca i mors z kciukami w górę.">
   <meta property="og:url" content="https://lukaszpszenny.github.io/ColdDip/pl/kkm-spontan/">
   <meta property="og:image" content="https://lukaszpszenny.github.io/ColdDip/assets/img/kkm-spontan/tarcza.png?v=20261208b">
   <meta property="og:image:type" content="image/png">
@@ -27,7 +27,7 @@
   <link rel="icon" href="../../assets/img/favicon.ico?v=20261201b" sizes="any">
   <link rel="icon" type="image/png" href="../../assets/img/favicon-32.png?v=20261201b" sizes="32x32">
   <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png?v=20261201b">
-  <link rel="stylesheet" href="../../assets/css/style.css?v=20261202c">
+  <link rel="stylesheet" href="../../assets/css/style.css?v=20261209q">
   <style>
     .kkm-hero { padding: 2.5rem 0 1.4rem; }
     .kkm-kicker {
@@ -43,10 +43,63 @@
       background: var(--bg-card); color: #b9c9d4; font-size: 0.95rem;
       max-width: 44rem;
     }
+    .kkm-avail { padding: 0.4rem 0 1.6rem; }
+    .kkm-avail h2 { text-align: center; margin-bottom: 0.85rem; }
+    .kkm-avail-grid {
+      display: grid; gap: 0.85rem; margin: 0 auto;
+      max-width: 56rem;
+    }
+    .kkm-avail-group {
+      background: var(--bg-card); border: 1px solid var(--line);
+      border-radius: 16px; padding: 0.9rem 1rem 1rem;
+    }
+    .kkm-avail-group h3 {
+      margin: 0 0 0.7rem; font-size: 1.02rem; letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .kkm-avail-list {
+      list-style: none; margin: 0; padding: 0;
+      display: flex; flex-direction: column; gap: 0.45rem;
+    }
+    .kkm-avail-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 0.55rem 0.75rem; min-height: 2.35rem;
+    }
+    .kkm-plat { font-weight: 650; color: var(--snow); min-width: 0; line-height: 1.25; }
+    .kkm-sub {
+      display: block; margin-top: 0.12rem;
+      font-size: 0.78rem; font-weight: 500; color: var(--muted); line-height: 1.3;
+    }
+    .kkm-plat .kkm-more {
+      display: block; margin-top: 0.28rem;
+      font-size: 0.78rem; font-weight: 650; line-height: 1.3;
+    }
+    .kkm-soon {
+      flex: 0 0 auto; display: inline-block;
+      padding: 0.22rem 0.65rem; border-radius: 999px;
+      background: rgba(147, 173, 192, 0.14); color: var(--muted);
+      font-size: 0.75rem; font-weight: 700; letter-spacing: 0.03em;
+      line-height: 1.2; cursor: default; user-select: none;
+      white-space: nowrap;
+    }
+    .kkm-avail .btn {
+      flex: 0 0 auto; padding: 0.48rem 0.9rem; font-size: 0.88rem;
+      box-shadow: none; white-space: nowrap;
+    }
+    .kkm-avail-note {
+      margin: 0.75rem 0 0; color: #b9c9d4; font-size: 0.88rem; line-height: 1.4;
+    }
+    @media (min-width: 760px) {
+      .kkm-avail-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 380px) {
+      .kkm-avail .btn { padding: 0.45rem 0.7rem; font-size: 0.82rem; }
+      .kkm-soon { padding: 0.22rem 0.5rem; letter-spacing: 0.01em; }
+    }
     .proposals { padding: 0.5rem 0 2.4rem; }
     .proposal-grid {
       display: grid; gap: 1.6rem; margin: 1.6rem auto 0;
-      grid-template-columns: 1fr; max-width: 320px;
+      grid-template-columns: 1fr; max-width: 28rem;
     }
     .proposal-card {
       background: var(--bg-card); border-radius: 18px; overflow: hidden;
@@ -60,8 +113,8 @@
     .proposal-card .body { padding: 1rem 1.1rem 1.2rem; }
     .proposal-card h2 { font-size: 1.15rem; margin: 0 0 0.45rem; }
     .proposal-card p { margin: 0; color: #c5d5de; font-size: 0.95rem; line-height: 1.45; }
-    .sec-lead { text-align: center; margin-left: auto; margin-right: auto; max-width: 40rem; color: #c5d5de; }
-    .sec-title { text-align: center; }
+    .badge-sec h2, .kkm-poster h2, .kkm-app h2 { text-align: center; margin-bottom: 0.4rem; }
+    .badge-sec .sec-lead, .kkm-poster .sec-lead, .kkm-app .sec-lead { text-align: center; margin-left: auto; margin-right: auto; max-width: 40rem; }
     .kkm-poster { padding: 0 0 3rem; }
     .kkm-poster img {
       display: block; width: 100%; max-width: 28rem; height: auto; margin: 1.2rem auto 0;
@@ -75,27 +128,22 @@
     }
     .kkm-app-box p { color: #c5d5de; margin: 0 0 1rem; }
     .kkm-app-box .cta-row { display: flex; flex-wrap: wrap; gap: 0.7rem; justify-content: center; }
-    .ex-anim { padding: 0 0 3.2rem; }
-    .ex-anim-grid {
-      display: flex; flex-wrap: wrap; justify-content: center;
-      gap: 1.5rem 1.6rem; margin: 1.6rem auto 0; max-width: 56rem;
+    .kkm-hero .cta-row { margin: 1.15rem 0 0; }
+    .kkm-hero .cta-row .btn-xl { max-width: 100%; text-align: center; }
+    .kkm-app#pro > .wrap > ul {
+      max-width: 40rem; margin: 0 auto 1.15rem; padding-left: 1.25rem;
+      color: #c5d5de; text-align: left;
     }
-    .ex-anim-card {
-      margin: 0; text-align: center;
-      width: 200px; max-width: calc(50% - 0.8rem); flex: 0 0 auto;
+    .kkm-app#pro > .wrap > ul > li { margin: 0.35rem 0; }
+    .kkm-app#pro > .wrap > ul > li::marker { color: var(--ice); }
+    .kkm-app#pro .pro-new { margin-left: auto; margin-right: auto; text-align: left; }
+    .kkm-app#pro .wrap > p:not(.sec-lead):not(.cta-row) {
+      max-width: 40rem; margin-left: auto; margin-right: auto;
+      color: #c5d5de; text-align: center;
     }
-    .ex-anim-watch {
-      box-sizing: border-box; width: 100%; aspect-ratio: 1 / 1;
-      border-radius: 50%; overflow: hidden; margin: 0 auto 0.7rem;
-      background: #050b12; border: 3px solid #1c2228;
-      box-shadow: inset 0 0 0 1px rgba(255,255,255,.06), 0 0 0 1px #0a0c0e, 0 10px 24px rgba(0,0,0,.4);
-    }
-    .ex-anim-watch video {
-      display: block; width: 100%; height: 100%; object-fit: cover;
-    }
-    .ex-anim-card figcaption { color: #9eb0bc; font-size: 0.9rem; text-align: center; }
+    .kkm-app#pro .cta-row { align-items: center; justify-content: center; }
     @media (max-width: 420px) {
-      .ex-anim-card { width: 148px; }
+      .kkm-hero .cta-row .btn-xl { width: 100%; padding-left: 16px; padding-right: 16px; }
     }
     .badge {
       display: inline-block; margin-bottom: 0.55rem;
@@ -104,7 +152,6 @@
     }
     .badge-viz { background: #F5E000; color: #07111c; }
     .badge-sec { padding: 0 0 3.2rem; }
-    .badge-sec h2 { text-align: center; margin-bottom: 0.4rem; }
     .badge-card {
       max-width: 36rem; margin: 1.4rem auto 0;
       background: var(--bg-card); border-radius: 18px; overflow: hidden;
@@ -113,7 +160,6 @@
     .badge-card img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; background: #0a1520; }
     .badge-card .body { padding: 1rem 1.2rem 1.3rem; text-align: center; }
     .badge-card .body p { margin: 0; color: #c5d5de; font-size: 0.98rem; line-height: 1.5; }
-    .kkm-cta { text-align: center; padding-bottom: 3rem; color: #9eb0bc; }
   </style>
 </head>
 <body>
@@ -121,11 +167,11 @@
   <a class="skip" href="#main">Przejdź do treści</a>
   <header class="header">
     <div class="wrap">
-      <a class="brand" href="../?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=kkm_spontan5" aria-label="Cold Dip">
+      <a class="brand" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" aria-label="Cold Dip">
         <img src="../../assets/img/logo.webp?v=20261201b" width="36" height="36" alt="" decoding="async">
         Cold Dip
       </a>
-      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=kkm_spontan5" rel="noopener" target="_blank">Pobierz apkę</a>
+      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" rel="noopener" target="_blank" data-gc-event="klik-pobierz-kkmspontan">Pobierz apkę</a>
     </div>
   </header>
 
@@ -134,22 +180,67 @@
       <div class="wrap">
         <span class="kkm-kicker">Tarcza Garmin</span>
         <h1>Tarcza na Styczniowy Spontan 5.0</h1>
-        <p class="lead">Darmowa tarcza Garmin na Styczniowy Spontan 5.0 – Festival Morsowania Kołobrzeg 2027 (9–10 stycznia 2027, Plaża Centralna przy Molo). Rysunek to malowana scena: latarnia w Kołobrzegu, zachód słońca nad Bałtykiem, mors w czapce KKM z kciukami w górę, złoty medalion 5.0 i wstęga festiwalu.</p>
-        <p class="kkm-note">Godzina i data są u góry, odliczanie po lewej, złoty medalion 5.0 po prawej, bateria i kroki na dole. Animacja to płynna pętla 4 sekund: mors dwa razy „pompuje” kciukami, z pyska bucha para, fale idą w stronę patrzącego, na wodzie migoczą iskry, obraca się snop światła latarni, a śnieg pada w dwóch planach. Tarcza działa na zegarkach Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Po publikacji w sklepie Connect IQ każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
+        <p class="lead">Darmowa tarcza Garmin na Styczniowy Spontan 5.0 Kołobrzeskiego Klubu Morsów — Festival Morsowania Kołobrzeg 2027, 9–10 stycznia 2027 na Plaży Centralnej przy Molo. Malowana scena: latarnia w Kołobrzegu, zachód słońca nad Bałtykiem i mors w niebieskiej czapce z kciukami w górę.</p>
+        <p class="cta-row">
+          <a class="btn btn-xl" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" rel="noopener" target="_blank" data-gc-event="klik-pobierz-kkmspontan"><span class="btn-main">Pobierz Cold Dip za darmo</span><small class="btn-sub">Connect IQ · Garmin</small></a>
+        </p>
+        <p class="kkm-note">Godzina i data są u góry, odliczanie po lewej, złoty medalion 5.0 po prawej, a na dole bateria i kroki. Tarcza działa na zegarkach Garmin i ma tryb zawsze włączony (AOD), żeby nie zużywać baterii. Wkrótce pojawi się w Connect IQ — jest teraz w recenzji sklepu i nie jest jeszcze publiczna. Po publikacji każdy pobierze ją za darmo, zwykłym linkiem, bez kodów.</p>
       </div>
     </section>
 
-    <section class="proposals" id="propozycje">
+    <section class="kkm-avail" id="dostepnosc" aria-labelledby="dostepnosc-title">
+      <div class="wrap">
+        <h2 class="sec-title" id="dostepnosc-title">Dostępność</h2>
+        <div class="kkm-avail-grid">
+          <article class="kkm-avail-group" aria-labelledby="avail-face-title">
+            <h3 id="avail-face-title">Tarcza Spontanu (darmowa)</h3>
+            <ul class="kkm-avail-list">
+              <li class="kkm-avail-row">
+                <span class="kkm-plat">Garmin</span>
+                <span class="kkm-soon" aria-label="Garmin – wkrótce w Connect IQ">Wkrótce w Connect IQ</span>
+              </li>
+            </ul>
+            <p class="kkm-avail-note">Tarcza jest tylko na zegarki Garmin. Jest w recenzji sklepu Connect IQ — link do pobrania pojawi się na tej stronie po publikacji.</p>
+          </article>
+          <article class="kkm-avail-group" aria-labelledby="avail-app-title">
+            <h3 id="avail-app-title">Aplikacja Cold Dip</h3>
+            <ul class="kkm-avail-list">
+              <li class="kkm-avail-row">
+                <span class="kkm-plat">Garmin</span>
+                <a class="btn" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" rel="noopener" target="_blank" data-gc-event="klik-pobierz-kkmspontan">Pobierz w Connect IQ</a>
+              </li>
+              <li class="kkm-avail-row">
+                <span class="kkm-plat">Wear OS<span class="kkm-sub">Samsung Galaxy Watch, Pixel Watch</span></span>
+                <a class="btn" href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" rel="noopener" target="_blank">Pobierz w Google Play</a>
+              </li>
+              <li class="kkm-avail-row">
+                <span class="kkm-plat">Amazfit
+                  <span class="kkm-sub">W aplikacji Zepp: App Store → wyszukaj „Cold Dip”</span>
+                  <a class="kkm-more" href="../amazfit.html?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan">Więcej o Cold Dip na Amazfit</a>
+                </span>
+              </li>
+              <li class="kkm-avail-row">
+                <span class="kkm-plat">Apple Watch</span>
+                <span class="kkm-soon" aria-label="Apple Watch – wkrótce">Wkrótce</span>
+              </li>
+            </ul>
+            <p class="kkm-avail-note">Na Apple Watch będzie tylko aplikacja, bez tarczy — Apple nie pozwala na własne tarcze.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="proposals">
       <div class="wrap">
         <div class="proposal-grid">
           <article class="proposal-card">
             <picture>
               <source srcset="../../assets/img/kkm-spontan/tarcza.webp?v=20261208c" type="image/webp">
-              <img src="../../assets/img/kkm-spontan/tarcza.gif?v=20261208c" width="454" height="454" alt="Tarcza na Styczniowy Spontan 5.0: malowana scena z latarnią w Kołobrzegu, zachodem słońca nad Bałtykiem i morsem w czapce KKM z kciukami w górę, złoty napis Styczniowy Spontan łukiem, godzina i data u góry, odliczanie po lewej, złoty medalion 5.0 po prawej, wstęga Festival Morsowania Kołobrzeg, 9–10 stycznia 2027 r." decoding="async">
+              <img src="../../assets/img/kkm-spontan/tarcza.gif?v=20261208c" width="454" height="454" alt="Tarcza na Styczniowy Spontan 5.0: malowana scena z latarnią w Kołobrzegu, zachodem słońca nad Bałtykiem i morsem w niebieskiej czapce z kciukami w górę, złoty napis Styczniowy Spontan łukiem, godzina i data u góry, odliczanie po lewej, złoty medalion 5.0 po prawej, wstęga Festiwal Morsowania Kołobrzeg, 9–10 stycznia 2027 r." decoding="async">
             </picture>
             <div class="body">
               <h2>Tarcza na Styczniowy Spontan 5.0</h2>
-              <p>Malowana scena na tarczy: latarnia w Kołobrzegu, zachód słońca nad Bałtykiem, mors w czapce KKM z kciukami w górę, złoty napis Styczniowy Spontan łukiem, medalion 5.0 i wstęga Festiwalu Morsowania Kołobrzeg. Godzina i data są u góry, odliczanie po lewej, bateria i kroki na dole. Animacja to płynna pętla 4 sekund całej sceny: mors dwa razy „pompuje” kciukami, z pyska bucha para, fale idą w stronę patrzącego, na wodzie migoczą iskry, lecą krople, obraca się snop światła latarni, słońce pulsuje poświatą i pada śnieg.</p>
+              <p>Malowana scena: latarnia w Kołobrzegu, zachód słońca nad Bałtykiem, mors w niebieskiej czapce z kciukami w górę, złoty napis „Styczniowy Spontan” łukiem, medalion 5.0 i wstęga Festiwalu Morsowania Kołobrzeg. Godzina i data są u góry, odliczanie po lewej, bateria i kroki na dole. Animacja to płynna, czterosekundowa pętla całej sceny: mors dwa razy „pompuje” kciukami, z pyska bucha para, fale idą w stronę patrzącego, na wodzie migoczą iskry, lecą krople, obraca się snop światła latarni, słońce pulsuje poświatą i pada śnieg.</p>
             </div>
           </article>
         </div>
@@ -172,8 +263,8 @@
     <section class="kkm-poster" id="plakat">
       <div class="wrap">
         <h2 class="sec-title">Plakat z kodem QR</h2>
-        <p class="sec-lead">Gotowy plakat A4 do powieszenia na Spontanie. Kod QR prowadzi na stronę Cold Dip, a po publikacji w sklepie będzie z niej można pobrać tę tarczę.</p>
-        <img src="../../assets/img/kkm-spontan/plakat.jpg?v=20261201a" width="1600" height="2262" alt="Plakat A4: Styczniowy Spontan 5.0 w Kołobrzegu, podgląd tarczy, odznaki i kod QR do darmowej instalacji." decoding="async">
+        <p class="sec-lead">Gotowy plakat A4 do powieszenia na Spontanie. Kod QR prowadzi na stronę Cold Dip. Tarcza na Garmin jest w recenzji sklepu Connect IQ — link do pobrania pojawi się na tej stronie po publikacji.</p>
+        <img src="../../assets/img/kkm-spontan/plakat.jpg?v=20261201a" width="1600" height="2262" alt="Plakat A4: Styczniowy Spontan 5.0 w Kołobrzegu, podgląd tarczy, odznaki i kod QR do darmowej instalacji." loading="lazy" decoding="async">
       </div>
     </section>
 
@@ -181,57 +272,44 @@
       <div class="wrap">
         <h2 class="sec-title">Aplikacja Cold Dip</h2>
         <div class="kkm-app-box">
-          <p>Polecam też Cold Dip – darmową aplikację do morsowania na zegarki Garmin. Mierzy czas w wodzie i tętno, a zegarek zapisuje wejście jako morsowanie. Ocena 4,4 w sklepie Garmin. Tarcza Spontanu będzie do pobrania za darmo. Jeśli Klub zechce, może o niej i o aplikacji wspomnieć u siebie — na Facebooku, na stronie albo na samym Spontanie.</p>
+          <p>Cold Dip to aplikacja do morsowania: na Garmin, Wear OS i Amazfit już teraz, wkrótce Apple Watch. Zapisuje czas w wodzie, temperaturę i serie, a na tarczy można pokazać rangę. Tarcza Spontanu jest darmowa i tylko na Garmin — wkrótce w Connect IQ.</p>
           <div class="cta-row">
-            <a class="btn" href="../?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=kkm_spontan5">Strona Cold Dip</a>
-            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=kkm_spontan5" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+            <a class="btn" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan">Strona Cold Dip</a>
+            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan" rel="noopener" target="_blank" data-gc-event="klik-pobierz-kkmspontan">Pobierz w Connect IQ</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="ex-anim" id="animacje">
+    <section class="kkm-app" id="pro">
       <div class="wrap">
-        <h2 class="sec-title">Przykłady animacji naszych tarcz</h2>
-        <p class="sec-lead">Przykładowe animacje naszych tarcz – dostępne lub wkrótce dostępne do kupienia w sklepie Garmin Connect IQ.</p>
-        <div class="ex-anim-grid">
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/face/frost.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors – tarcza">
-                <source src="../../assets/img/face/frost.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/face/frost.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors – tarcza</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/komandos.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Komandos">
-                <source src="../../assets/img/faces/rank/komandos.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/komandos.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Komandos</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/krol.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Legenda Król">
-                <source src="../../assets/img/faces/rank/krol.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/krol.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Legenda Król</figcaption>
-          </figure>
-          <figure class="ex-anim-card">
-            <div class="ex-anim-watch">
-              <video class="face-clip" autoplay muted loop playsinline poster="../../assets/img/faces/rank/posejdon.webp?v=20261201b" width="360" height="360" aria-label="Animacja tarczy Mors Legenda Posejdon">
-                <source src="../../assets/img/faces/rank/posejdon.webm?v=20261201b" type="video/webm">
-                <source src="../../assets/img/faces/rank/posejdon.mp4?v=20261201b" type="video/mp4">
-              </video>
-            </div>
-            <figcaption>Mors Legenda Posejdon</figcaption>
-          </figure>
+        <h2 class="sec-title">Cold Dip Pro <span class="pro-star">⭐ PRO</span></h2>
+        <p class="sec-lead">Aplikacja i tarcza Spontanu są za darmo. Pro to opcjonalny dodatek dla tych, którzy chcą więcej z sezonu.</p>
+        <ul>
+          <li>Rekordy z całego czasu i z sezonu: najzimniejsza woda, najdłuższe wejście</li>
+          <li>Statystyki całego sezonu i historia do 200 wejść (darmowa lista: ostatnie 30)</li>
+          <li>Dzienna seria i odznaki za 10, 25, 50 i 100 wejść</li>
+          <li>Własne alarmy w wodzie</li>
+          <li>Wykres tętna i regeneracji po wyjściu</li>
+          <li>Tryb uproszczony, wygodny w rękawiczkach</li>
+        </ul>
+        <div class="pro-new">
+          <h3>Wkrótce w Pro <span class="pro-star">⭐ PRO</span></h3>
+          <p class="pro-new-lead">Pojawią się w następnej aktualizacji Cold Dip. Jeszcze ich nie ma w aplikacji.</p>
+          <ul>
+            <li><b>Krzywa adaptacji.</b> Tętno z pierwszej minuty w sezonie — na przykład o 12% spokojniej niż na początku.</li>
+            <li><b>Twoje liczby na tarczy.</b> Seria, minuty w wodzie w tym sezonie, ostatnia temperatura i postęp celu. Komplikacje Connect IQ.</li>
+            <li><b>Cele sezonu.</b> Pasek postępu i świętowanie, na przykład 50 wejść albo 200 minut.</li>
+            <li><b>Karta sezonu.</b> Wejścia, minuty, najzimniejsza woda, najdłuższe wejście, najdłuższa seria i adaptacja.</li>
+            <li><b>Minutnik dogrzewania.</b> Po wyjściu z wody: tętno, przypomnienia i czas, po jakim tętno wraca w okolice wartości wyjściowej. Pro dostanie go wcześniej. To zapis, nie porada medyczna.</li>
+            <li><b>Dziennik online.</b> Wyślij swoje wejścia — wkrótce.</li>
+            <li><b>Dla właścicieli Pro.</b> Zniżka na płatne tarcze Cold Dip i kod −50% dla znajomego.</li>
+            <li><b>Wcześniejszy dostęp.</b> Nowości najpierw trafiają do Pro.</li>
+            <li><b>Pogoda przy wodzie.</b> Temperatura powietrza, odczuwalna i wiatr, zapisane przy każdym wejściu.</li>
+          </ul>
         </div>
+        <p><b>7 dni za darmo, potem 4,99 USD jednorazowo</b> (plus VAT, jeśli dotyczy), bez abonamentu. Pro działa na nowszych zegarkach Garmin z Connect IQ 4+.</p>
+        <p class="cta-row"><a class="btn btn-pro" href="../?utm_source=facebook&amp;utm_medium=klub&amp;utm_campaign=kkm_spontan#pro" data-gc-event="klub-pro">Zobacz, jak działa Pro</a></p>
       </div>
     </section>
   </main>
@@ -245,9 +323,22 @@
     </div>
   </footer>
   <script>
-    document.querySelectorAll('.ex-anim video').forEach(function (v) {
-      v.play().catch(function () {});
-    });
+    document.addEventListener("click", function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target : null;
+      var tagged = el && el.closest("[data-gc-event]");
+      var name = tagged && tagged.getAttribute("data-gc-event");
+      if (!name || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
+      var sec = el.closest("section[id], header, footer, aside");
+      var where = sec ? (sec.id ? "#" + sec.id : sec.tagName.toLowerCase()) : "";
+      try {
+        window.goatcounter.count({
+          path: name,
+          title: location.pathname + (where ? " " + where : ""),
+          event: true
+        });
+      } catch (e) {}
+    }, true);
   </script>
+  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://colddip.goatcounter.com/count"></script>
 </body>
 </html>
