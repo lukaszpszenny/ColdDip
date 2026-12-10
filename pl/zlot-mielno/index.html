@@ -39,7 +39,7 @@
         <img src="../../assets/img/logo.webp?v=20261201b" width="36" height="36" alt="" decoding="async">
         Cold Dip
       </a>
-      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_mielno" rel="noopener" target="_blank">Pobierz apkę</a>
+      <a class="header-cta" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_mielno" rel="noopener" target="_blank" data-gc-event="klik-pobierz-zlotmielno">Pobierz apkę</a>
     </div>
   </header>
   <main id="main">
@@ -148,7 +148,7 @@
           <p>Cold Dip to darmowa aplikacja do morsowania na zegarki Garmin. Tarcza zlotu w Mielnie będzie do pobrania za darmo. Jeśli organizatorzy zechcą, mogą o niej wspomnieć obok własnej strony zlotmorsow.mielno.pl.</p>
           <div class="cta-row">
             <a class="btn" href="../?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_mielno">Strona Cold Dip</a>
-            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_mielno" rel="noopener" target="_blank">Pobierz w Connect IQ</a>
+            <a class="btn btn-ghost" href="https://apps.garmin.com/pl-PL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0?utm_source=zlot&amp;utm_medium=page&amp;utm_campaign=zlot_mielno" rel="noopener" target="_blank" data-gc-event="klik-pobierz-zlotmielno">Pobierz w Connect IQ</a>
           </div>
         </div>
       </div>
@@ -207,5 +207,23 @@
     </div>
   </footer>
   <script src="../../assets/js/zlot-countdown.js?v=20261205b"></script>
+  <script>
+    document.addEventListener("click", function (ev) {
+      var el = ev.target && ev.target.closest ? ev.target : null;
+      var tagged = el && el.closest("[data-gc-event]");
+      var name = tagged && tagged.getAttribute("data-gc-event");
+      if (!name || !window.goatcounter || typeof window.goatcounter.count !== "function") return;
+      var sec = el.closest("section[id], header, footer, aside");
+      var where = sec ? (sec.id ? "#" + sec.id : sec.tagName.toLowerCase()) : "";
+      try {
+        window.goatcounter.count({
+          path: name,
+          title: location.pathname + (where ? " " + where : ""),
+          event: true
+        });
+      } catch (e) {}
+    }, true);
+  </script>
+  <script async src="https://gc.zgo.at/count.js" data-goatcounter="https://colddip.goatcounter.com/count"></script>
 </body>
 </html>
