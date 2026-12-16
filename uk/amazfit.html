@@ -113,6 +113,13 @@
       "addressCountry": "PL"
     }
   },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.2",
+    "reviewCount": 37,
+    "bestRating": "5",
+    "worstRating": "1"
+  },
   "inLanguage": "uk"
 }
   </script>
@@ -136,7 +143,7 @@
         <a class="nav-sister" href="https://lukaszpszenny.github.io/HeatDip/uk/" title="Heat Dip – застосунок для сауни" rel="noopener" target="_blank">Heat Dip <span aria-hidden="true">🔥</span></a>
         <a class="nav-sister nav-sister-ice" href="https://lukaszpszenny.github.io/IceSwim/en/" title="Ice Swim – застосунок для льодового плавання" rel="noopener" target="_blank">Ice Swim <span aria-hidden="true">🧊</span></a>
       </nav>
-      <!-- No public Zepp App Store web URL; the CTA scrolls to #zepp-store install instructions. -->
+      <!-- TODO: verified Zepp App Store HTTPS listing URL still unknown. Button scrolls to install steps. -->
       <a class="header-cta js-zepp-store" data-zepp-store-url="" href="#zepp-store">Доступно в Zepp App Store</a>
       <details class="lang">
         <summary aria-label="Мова: Українська"><img class="lang-flag" src="../assets/flags/ua.png?v=20261127l" alt="" width="18" height="13"><span>Українська</span></summary>
@@ -150,7 +157,7 @@
       <div class="wrap">
         <a href="./#platforms">
           <span class="badge-new">НОВИНКА</span>
-          <span>Cold Dip уже на Wear OS. Apple Watch незабаром.</span>
+          <span>Cold Dip уже на Wear OS. Apple Watch доступний в App Store поза межами ЄС, у ЄС — незабаром.</span>
         </a>
       </div>
     </aside>
@@ -161,10 +168,11 @@
           <h1>Cold Dip</h1>
           <p class="tagline">Моржування, холодні занурення і сауна — з часом на годиннику Amazfit, з пульсом, GPS та історією.</p>
           <div class="cta-row">
-            <!-- No public Zepp App Store web URL; this button scrolls to #zepp-store (open Zepp app → App Store → search Cold Dip). -->
+            <!-- TODO: verified Zepp App Store HTTPS listing URL still unknown. Button scrolls to install steps. -->
             <a class="btn js-zepp-store" id="zepp-store-cta" data-zepp-store-url="" href="#zepp-store">Доступно в Zepp App Store</a>
             <a class="btn btn-ghost" href="#amazfit-demo">Як це працює</a>
           </div>
+          <p class="hero-proof" id="zepp-rating"><span class="stars" aria-hidden="true">⭐</span> <b>4,2</b> · <b>37</b> відгуків у Zepp App Store</p>
           <p class="search-note" id="zepp-store">Застосунок уже є в Zepp App Store. Відкрийте програму Zepp, перейдіть у App Store і знайдіть «Cold Dip».</p>
           <p class="amazfit-price-line">7 днів безплатно з усіма функціями, потім одноразове розблокування за 4,99 USD через KiezelPay. Без підписки.</p>
           <p class="byline">Автор — Łukasz Pszenny, морж із Бидгоща, Польща.</p>
@@ -294,9 +302,12 @@
   <script src="../assets/js/lang.js?v=20261127l"></script>
   <script>
   (function () {
-    // Zepp does not publish a public web listing URL. The CTA scrolls to
-    // in-app install instructions (open Zepp -> App Store -> search "Cold Dip").
-    // If a public URL appears, paste it here or in data-zepp-store-url.
+    // TODO: No verified public HTTPS URL for the Cold Dip listing in the Zepp
+    // App Store (checked 16 Dec 2026). An unofficial catalog lists app id 177524
+    // at https://zepp.amazla.app/app/177524 and an in-app scheme
+    // amazfit://com.huami.watch.hmwatchmanager/action?name=appStore&target=detail&data={"id":"177524"}.
+    // Neither was confirmed as the official store listing, so this button still
+    // scrolls to the in-app install steps. Paste a verified URL here when you have one.
     var ZEPP_STORE_URL = "";
     document.querySelectorAll(".js-zepp-store").forEach(function (a) {
       var url = ZEPP_STORE_URL || a.getAttribute("data-zepp-store-url") || "";
