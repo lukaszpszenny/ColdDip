@@ -200,7 +200,14 @@
 
   var EMAIL = "lukasz.pszenny@gmail.com";
 
-  function i18nMail(key, fallback) {
+  function i18nMail(key, fallback, from) {
+    if (from && from.closest) {
+      var scope = from.closest("#watches, #contact");
+      if (scope) {
+        var local = t(scope, key, "");
+        if (local) return local;
+      }
+    }
     var nodes = [
       document.getElementById("contact"),
       document.getElementById("watches")
@@ -274,9 +281,9 @@
     if (!/^mailto:/i.test(href)) return;
 
     var info = parseMailto(href);
-    var copyLabel = i18nMail("copy", "Copy");
-    var copiedLabel = i18nMail("copied", "Copied");
-    var gmailLabel = i18nMail("gmail", "Write via Gmail");
+    var copyLabel = i18nMail("copy", "Copy", anchor);
+    var copiedLabel = i18nMail("copied", "Copied", anchor);
+    var gmailLabel = i18nMail("gmail", "Write via Gmail", anchor);
     var showAddr = (anchor.textContent || "").replace(/\s+/g, " ").trim().toLowerCase() !== info.email.toLowerCase();
 
     var cluster = el("div", "mail-cluster");
