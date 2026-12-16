@@ -160,6 +160,7 @@
     if (/kzl\.io\/morslevel/i.test(href)) return "klik-morslevel-odblokuj";
     if (/kzl\.io\/code/i.test(href)) return "klik-kiezelpay-kod";
     if (a.classList.contains("js-zepp-store") || /zepp\.com/i.test(href)) return "klik-zepp-store";
+    if (/apps\.apple\.com/i.test(href) || /id6842515593/.test(href)) return "klik-apple-colddip-" + LANG;
     if (/^mailto:/i.test(href)) {
       if (a.closest("#watch-results")) return "klik-mail-zegarek";
       return mailEvent(href);
