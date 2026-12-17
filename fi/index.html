@@ -162,7 +162,8 @@
     "Sää puhelimesta",
     "GPS-kartta uintipaikasta",
     "Fiilis, 1–5",
-    "Oma aktiviteetti, ei uinti"
+    "Oma aktiviteetti, ei uinti",
+    "Synkronointi Stravaan Garmin Connectin kautta"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Missä tietoni ovat Garmin Connectissa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Avaa aktiviteetti, siirry Tilastot-välilehdelle ja vieritä kohtaan „Connect IQ”. Siellä ovat syke, veden lämpötila, sää, fiilis ja vaiheiden ajat. Yleiskatsaus-näytön ruudut määrää Garmin — sovellus ei voi niitä muuttaa."
+        "text": "Avaa aktiviteetti, siirry Tilastot-välilehdelle ja vieritä kohtaan „Connect IQ”. Siellä ovat syke, veden lämpötila, sää, fiilis ja vaiheiden ajat. Yleiskatsaus-näytön ruudut määrää Garmin — sovellus ei voi niitä muuttaa. Jos Garmin Connect on yhdistetty Stravaan, sama aktiviteetti synkronoituu Stravaan automaattisesti."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Toimiiko se Stravan kanssa?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Kyllä, Garminilla. Cold Dip tallentaa jokaisen kerran tavallisena aktiviteettina Garmin Connectiin. Jos Garmin Connect on yhdistetty Stravaan, jokainen pulahdus synkronoituu Stravaan automaattisesti, ajan, sykkeen ja GPS:n kanssa. Cold Dip ei yhdistä itse Stravaan. Se käyttää linkkiä, jonka olet jo tehnyt Garmin Connectin ja Stravan välille."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Toimiiko se ilman puhelinta?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Kyllä. Tallennus tapahtuu kellossa, joten puhelin voi jäädä laukkuun. Ilman puhelinta jää pois vain sää, koska se tulee puhelimen Garmin-säästä. Aktiviteetti synkronoituu Garmin Connectiin, kun kello taas yhdistää puhelimeen. Puhelinta tarvitset asennukseen ja Pron avaamiseen."
+        "text": "Kyllä. Tallennus tapahtuu kellossa, joten puhelin voi jäädä laukkuun. Ilman puhelinta jää pois vain sää, koska se tulee puhelimen Garmin-säästä. Aktiviteetti synkronoituu Garmin Connectiin, kun kello taas yhdistää puhelimeen. Puhelinta tarvitset asennukseen ja Pron avaamiseen. Jos Garmin Connect on yhdistetty Stravaan, pulahdus menee myös sinne."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">UUTTA</span>
           <span>Cold Dip on nyt Wear OS:lle</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Mitä uutta</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Lataa ilmaiseksi</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Katso kellotaulut</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Tällä sivulla">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Toimiiko se kellossasi?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Mitä uutta</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Kausikatsaus, omat hälytykset vedessä, merkit ja päivittäiset sarjat, sauna ja kontrasti, hanskoille sopiva yksinkertainen tila, aikaehdotus ja kellotaulun komplikaatiot.</p>
+            <p class="pro-spotlight-unlock">7 päivää ilmaiseksi, sitten 4,99 USD kerran <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a> kautta.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Katso, mitä Pro avaa</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animaatio: Cold Dip Garmin-kellossa — rannalla, vedessä, noston jälkeen, olo ja tallennus"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Alustat</p>
-        <p class="platforms-lead">Sovelluksen voi ladata jo Garmin-kelloihin. Amazfit-versio (Zepp OS) on jo saatavilla Zepp App Storessa. Wear OS -versio on nyt saatavilla, 7 päivän ilmaisella kokeilulla. Apple Watch on App Storessa EU:n ulkopuolella, EU:ssa tulossa pian. Huawei on yhä työn alla.</p>
+        <p class="platforms-lead">Garmin on ilmainen yli 130 Connect IQ -kellossa. Wear OS ja Amazfit ovat saatavilla. Apple Watch on App Storessa EU:n ulkopuolella, EU:ssa tulossa pian. Suunto ja Huawei ovat suunnitteilla.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Saatavilla nyt</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">yli 130 kelloa · Connect IQ</span></span>
+              <span class="platforms-status">Ilmainen</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Saatavilla nyt Zepp App Storessa</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Pian</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-fi">
               <span class="badge-new platforms-ribbon">UUTTA</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Saatavilla nyt</span>
+              <span class="platforms-status">Saatavilla</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-fi.png" alt="Lataa Google Playsta" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Saatavilla</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-fi">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">App Storessa EU:n ulkopuolella. EU:ssa tulossa pian.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store EU:n ulkopuolella</span></span>
+              <span class="platforms-status">EU:ssa pian</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-fi.svg" alt="Lataa App Storesta" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto ja Huawei <span class="platforms-note">Ilmoita minulle</span></span>
+              <span class="platforms-status">Suunnitteilla</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Toimiiko se kellossasi?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Tuettu"
+      data-i18n-copy="Kopioi"
+      data-i18n-copied="Kopioitu"
+      data-i18n-gmail="Kirjoita Gmailissa"
+      data-i18n-more="Vielä {n} osumaa — kirjoita hieman lisää, niin lista tarkentuu."
+      data-i18n-not-found="Tätä mallia ei ole tuettujen listalla."
+      data-i18n-not-found-body="Cold Dip toimii vain Garmin-kelloissa, joissa on Connect IQ 3.0 tai uudempi."
+      data-i18n-legacy="Tämä on vanhempi kello, jossa on Connect IQ 1.x tai 2.x, joten Cold Dip ei voi toimia siinä. Siitä puuttuvat sovelluksen tarvitsemat ominaisuudet, eikä muistia ole tarpeeksi."
+      data-i18n-ask="Kysy, voidaanko mallisi lisätä"
+      data-i18n-ask-subject="Cold Dip – onko tämä kello tuettu?"
+      data-i18n-empty="Ala kirjoittaa mallin nimeä, niin näet, onko se tuettu."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Vain ilmainen sovellus">
+      <div class="wrap">
+        <h2 class="sec-title">Toimiiko se kellossasi?</h2>
+        <p class="sec-lead">Hae mallisi. Lista kattaa 133 Cold Dipin kelloa.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Kellomalli</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="esim. Venu 2 Plus tai Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Hyvin vanhoja Connect IQ 1.x -kelloja, kuten Forerunner 920XT, ei voida tukea. Pro tarvitsee uudemman kellon — hae mallisi ja tarkista.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Tekijän muut sovellukset">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Oma aktiviteetti, ei uinti</h3>
-            <p>Kaikki tallentuu Garmin Connectiin omana aktiviteettinaan, ei uintina.</p>
+            <p>Kaikki tallentuu Garmin Connectiin omana aktiviteettinaan, ei uintina. Jos Garmin Connect on yhdistetty Stravaan, pulahdus synkronoituu myös sinne, ajan, sykkeen ja GPS:n kanssa.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Näytä kaikki vaiheet">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Käyttö</h2>
-        <p class="sec-lead">Muutama asia, jota asennuksen jälkeen kysytään usein.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip Garmin-kellossa aloituksesta tallennettuun suoritukseen"></video>
-            <figcaption>Tallennettu Garminin simulaattorissa (Venu 2 Plus), aika nopeutettu.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Katso 1 minuutissa</h3>
-            <ol>
-            <li>Avaa Cold Dip rannalla. Aseta veden lämpötila painikkeilla − / + ja paina START (yläpainike).</li>
-            <li><b>Rannalla</b>: aika kulkee, kun valmistaudut. Paina yläpainiketta, kun menet veteen.</li>
-            <li><b>Vedessä</b>: aika vedessä, aika tavoitteeseen, syke ja veden lämpötila. Paina yläpainiketta, kun nouset ylös.</li>
-            <li>Takaisin-painike avaa suorituksen aikana tavallisen valikon.</li>
-            <li><b>Noustua</b>: aika noususta ja afterdrop-laskuri (lämpeneminen). Yläpainike → <b>Lopeta</b>.</li>
-            <li><b>Fiilis</b>: yläpainike vaihtaa arvion, alapainike = OK.</li>
-            <li><b>Yhteenveto</b> → <b>Tallenna</b>. Suoritus siirtyy Garmin Connectiin.</li>
-            <li>Asetukset: napauta aloitusnäytön yläosaa tai pidä valikkopainiketta pohjassa → <b>Valikko</b>: Profiili, Tarkistuslista, Värinä ja ääni, Tavoiteasetukset.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Miten asennan sovelluksen?</h3></summary>
-            <p class="answer">Garmiiniin asenna se puhelimen Connect IQ Store -sovelluksesta. Wear OS on Google Playssa, 7 päivän ilmaisella kokeilulla. Apple Watch on <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-fi">App Store</a>ssa EU:n ulkopuolella, EU:ssa tulossa pian. Kellosta löydät Cold Dipin (Avanto) aktiviteetti- / sovellusluettelosta.</p>
-          </details>
-          <details>
-            <summary><h3>Miten asetan veden lämpötilan?</h3></summary>
-            <p class="answer">Profiilissa „Avanto” säädät sen aloitusnäytön painikkeilla − / +. Muissa profiileissa se käy valikosta: „Veden lämpö käsin”. Jos näet vedessä merkin „--°C”, lämpötilaa ei ole vielä asetettu.</p>
-          </details>
-          <details>
-            <summary><h3>Missä tietoni ovat Garmin Connectissa?</h3></summary>
-            <p class="answer">Avaa aktiviteetti, siirry Tilastot-välilehdelle ja vieritä kohtaan „Connect IQ”. Siellä ovat syke, veden lämpötila, sää, fiilis ja vaiheiden ajat. Yleiskatsaus-näytön ruudut määrää Garmin — sovellus ei voi niitä muuttaa.</p>
-          </details>
-          <details>
-            <summary><h3>Mittaako kello ruumiinlämpöä?</h3></summary>
-            <p class="answer">Ei. Kello ei voi mitata ruumiinlämpöä. Anturi näyttää kellon oman lämpötilan, johon vaikuttavat iho ja ilma. Cold Dipissä veden lämpötila syötetään käsin.</p>
-          </details>
-          <details>
-            <summary><h3>Entä kalorit?</h3></summary>
-            <p class="answer">Kalorit arvioi kello sykkeen perusteella, Cold Dip ei laske niitä.</p>
-          </details>
-          <details>
-            <summary><h3>Toimiiko se ilman puhelinta?</h3></summary>
-            <p class="answer">Kyllä. Tallennus tapahtuu kellossa, joten puhelin voi jäädä laukkuun. Ilman puhelinta jää pois vain sää, koska se tulee puhelimen Garmin-säästä. Aktiviteetti synkronoituu Garmin Connectiin, kun kello taas yhdistää puhelimeen. Puhelinta tarvitset asennukseen ja Pron avaamiseen.</p>
-          </details>
-          <details>
-            <summary><h3>Miten veden lämpötila mitataan?</h3></summary>
-            <p class="answer">Kello ei itse pysty mittaamaan veden lämpötilaa — sen anturi mittaa kellon lämpöä, johon iho ja ilma vaikuttavat. Cold Dipissä asetat veden lämpötilan painikkeilla − / + (tai valikosta), ja vedestä noustuasi sovellus kysyy sitä. Jos sinulla on paritettu Garmin Tempe -anturi, sovellus käyttää sen lukemaa. Kellon anturia tai ilman lämpötilaa ei koskaan esitetä veden lämpötilana.</p>
-          </details>
-          <details>
-            <summary><h3>Mitä Pro tuo?</h3></summary>
-            <p class="answer">Pro on vapaaehtoinen, ja sovellus pysyy ilmaisena. Pro tuo saunan, kylmän suihkun, ohjatun kontrastin ja hengitysvalmistelun, omat hälytykset, kauden tilastot, kaikkien aikojen ja kauden ennätykset (kylmin vesi, pisin käynti), merkit ja päiväputket, lisänäkymät ja teemat, hanskoilla helpon yksinkertaisen tilan, aikavihjeen veden lämpötilan mukaan (vihje, ei koskaan raja) ja sykekäyrän. Kertamaksu 4,99 USD 7 päivän ilmaisen kokeilun jälkeen. <a href="#pro">Kaikki Pro-ominaisuudet</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Miten KiezelPayn avauskoodi toimii?</h3></summary>
-            <p class="answer">Maksut hoitaa KiezelPay. Kun haluat pitää Pron, kello näyttää 6-numeroisen koodin. Syötä se osoitteessa <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (maksullisissa kellotauluissa: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) ja maksa kerran. Pidä puhelin lähellä, Garmin Connect auki ja Bluetooth päällä — kello avautuu tämän yhteyden kautta, yleensä 5 minuutissa.</p>
-          </details>
-          <details>
-            <summary><h3>Miten ostan Pron?</h3></summary>
-            <p class="answer">Avaa Cold Dip kellossa ja valitse Pro-profiili, tai avaa Pro valikosta. Kelloon ilmestyy 6-numeroinen koodi. Syötä se osoitteessa <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ja maksa kortilla tai PayPalilla — kertaosto 4,99 USD (plus ALV, jos peritään). Pidä puhelin lähellä, Garmin Connect ja Bluetooth päällä: Pro avautuu tämän yhteyden kautta, yleensä muutamassa minuutissa. Voit ensin kokeilla Prota 7 päivää ilmaiseksi.</p>
-          </details>
-          <details>
-            <summary><h3>Mitkä kellot ovat tuettuja?</h3></summary>
-            <p class="answer">Yli 130 Garmin-kelloa, joissa on Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover ja muita. Pro vaatii Connect IQ 4:n tai uudemman. Hyvin vanhoja malleja, kuten Forerunner 920XT, ei tueta. <a href="#watches">Tarkista mallisi</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Entä Amazfit, Huawei, Wear OS ja Apple Watch?</h3></summary>
-            <p class="answer">Amazfit-versio (Zepp OS) on jo saatavilla Zepp App Storessa — avaa Zepp-sovellus, siirry App Storeen ja hae “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) on <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>ssa, 7 päivän ilmaisella kokeilulla. Apple Watch on <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-fi">App Store</a>ssa EU:n ulkopuolella, EU:ssa tulossa pian. Huawei on yhä työn alla — ei vielä päivämäärää. <a href="#notify">Tilaa ilmoitus</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Tuettu"
-      data-i18n-copy="Kopioi"
-      data-i18n-copied="Kopioitu"
-      data-i18n-gmail="Kirjoita Gmailissa"
-      data-i18n-more="Vielä {n} osumaa — kirjoita hieman lisää, niin lista tarkentuu."
-      data-i18n-not-found="Tätä mallia ei ole tuettujen listalla."
-      data-i18n-not-found-body="Cold Dip toimii vain Garmin-kelloissa, joissa on Connect IQ 3.0 tai uudempi."
-      data-i18n-legacy="Tämä on vanhempi kello, jossa on Connect IQ 1.x tai 2.x, joten Cold Dip ei voi toimia siinä. Siitä puuttuvat sovelluksen tarvitsemat ominaisuudet, eikä muistia ole tarpeeksi."
-      data-i18n-ask="Kysy, voidaanko mallisi lisätä"
-      data-i18n-ask-subject="Cold Dip – onko tämä kello tuettu?"
-      data-i18n-empty="Ala kirjoittaa mallin nimeä, niin näet, onko se tuettu."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Vain ilmainen sovellus">
-      <div class="wrap">
-        <h2 class="sec-title">Toimiiko se kellossasi?</h2>
-        <p class="sec-lead">Hae mallisi. Lista kattaa 133 Cold Dipin kelloa.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Kellomalli</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="esim. Venu 2 Plus tai Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Hyvin vanhoja Connect IQ 1.x -kelloja, kuten Forerunner 920XT, ei voida tukea. Pro tarvitsee uudemman kellon — hae mallisi ja tarkista.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Mitä avantouimarit sanovat</h2>
-        <p class="sec-lead">Keskiarvo 4,3 ★ 38 arviosta Connect IQ Storessa ja yli 1000 latausta.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Mahtavaa, ensimmäinen avanto sovelluksen kanssa takana, toimii! Juuri tätä tarvitsin! Kiitos <small>(Käännetty puolasta)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Loistava sovellus. Testattu avantouinnissa. Kaikki toimii hyvin <small>(Käännetty puolasta)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Toimii jopa vanhemmassa Garminissa — isot aplodit tekijälle <small>(Käännetty puolasta)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Hieno juttu!💙 <small>(Käännetty puolasta)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Lue kaikki arviot Connect IQ:ssa</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Kellossa</h2>
-        <p class="sec-lead">Yksi avantouinti alusta tallennukseen — oikeat näkymät Garmin-simulaattorista.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animaatio: Cold Dip Garmin-kellossa — rannalla, vedessä, noston jälkeen, olo ja tallennus"></video>
-            <figcaption>Oikea tallenne Garmin-simulaattorista (Venu 2 Plus), aika nopeutettu.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/fi/venu/start.webp" width="474" height="720" alt="Aloitusnäyttö: GPS, sää ja veden lämpötila ennen veteen menoa" loading="lazy" decoding="async">
-            <figcaption>Ennen veteen menoa</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/fi/venu/water.webp" width="474" height="720" alt="Vedessä: aika ja syke" loading="lazy" decoding="async">
-            <figcaption>Vedessä</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/fi/venu/after.webp" width="474" height="720" alt="Vedestä noustua: yhteenveto ja fiilis" loading="lazy" decoding="async">
-            <figcaption>Noustua vedestä</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Lisää turvavinkkejä">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Turvallisuus</h2>
-          <p class="sec-lead">Kylmä vesi on vakava asia. Nämä ovat yleisiä turvallisuusmuistutuksia, eivät lääkärin neuvoja. Sinä päätät, milloin menet veteen ja milloin nouset pois.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Älä koskaan mene yksin</h3>
-              <p>Mene aina jonkun kanssa, joka voi auttaa, jos jotain tapahtuu, tai varmista, että joku rannalla pitää sinua silmällä.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Anna keholle aikaa</h3>
-              <p>Jos kylmä vesi on sinulle uutta, totuttele siihen vähitellen sen sijaan, että jäisit heti pitkäksi aikaa hyvin kylmään veteen.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Pidä ensimmäiset kerrat lyhyinä</h3>
-              <p>Moni aloittaa vain lyhyellä ajalla vedessä ja pidentää sitä hitaasti. Ei ole aikaa, jonka “pitäisi” kestää.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Nouse pois, kun siltä tuntuu</h3>
-              <p>Poistu vedestä heti, kun tunnet, että on aika — voimakkaassa tärinässä, kivussa, puutumisessa, hämmennyksessä tai yksinkertaisesti kun se riittää. Cold Dip ei koskaan käske sinua pois vedestä eikä aseta tavoiteaikaa. Edellinen aika on vain viite.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Lämmittele jälkeenpäin</h3>
-              <p>Kuivaa itsesi ja lämmittele mahdollisimman pian vedestä noustuasi. Pidä lämpimät vaatteet valmiina jo ennen veteen menoa.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Vedestä noustuasi ydinlämpötila voi vielä laskea hetken, kun viileämpi veri palaa iholta ja raajoista. Tätä kutsutaan usein afterdropiksi. Jatka lämmittelyä, etene rauhassa ja odota, että olosi on oikeasti hyvä, ennen kuin ajat autoa tai pyöräilet.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Ei ole lääkinnällinen laite</h3>
-              <p>Cold Dip on tallennussovellus, ei lääkinnällinen laite, eikä se anna lääketieteellisiä neuvoja. Se ei voi kertoa, onko kylmään veteen meno sinulle turvallista. Jos sinulla on sairaus, olet raskaana tai olet epävarma, keskustele ensin alan ammattilaisen kanssa.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Näytä kaikki Pro-ominaisuudet ja vertailu">
+<section id="pro" class="pro-band" data-mfold="Näytä kaikki Pro-ominaisuudet ja vertailu">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Tulossa pian Connect IQ -kauppaan</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Aikavihje ei ole lääkärin neuvo eikä tarkoita, että kerta on turvallinen. Kylmä vesi ja sauna sisältävät riskejä. Kysy lääkäriltä, älä mene yksin ja käytä omaa harkintaa. Päätät itse koko ajan.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Näytä kaikki vaiheet">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Käyttö</h2>
+        <p class="sec-lead">Muutama asia, jota asennuksen jälkeen kysytään usein.</p>
+        <div class="quick-start">
+          <h3>Ensimmäinen avanto 4 askeleessa</h3>
+          <ol class="quick-steps">
+            <li><b>Avaa</b> Cold Dip kellon aktiviteettilistasta.</li>
+            <li><b>Aseta veden lämpötila</b> ennen veteen menoa tai sen jälkeen. Ilman lämpötila tulee puhelimesta.</li>
+            <li><b>Paina START</b>, kun menet veteen. Sovellus seuraa aikaa, sykettä ja hälytyksiä.</li>
+            <li><b>Paina STOP ja Tallenna</b>, kun tulet ylös. Pulahdus synkronoituu Garmin Connectiin ja Stravaan, jos Garmin Connect on yhdistetty.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip Garmin-kellossa aloituksesta tallennettuun suoritukseen"></video>
+            <figcaption>Tallennettu Garminin simulaattorissa (Venu 2 Plus), aika nopeutettu.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Katso 1 minuutissa</h3>
+            <ol>
+            <li>Avaa Cold Dip rannalla. Aseta veden lämpötila painikkeilla − / + ja paina START (yläpainike).</li>
+            <li><b>Rannalla</b>: aika kulkee, kun valmistaudut. Paina yläpainiketta, kun menet veteen.</li>
+            <li><b>Vedessä</b>: aika vedessä, aika tavoitteeseen, syke ja veden lämpötila. Paina yläpainiketta, kun nouset ylös.</li>
+            <li>Takaisin-painike avaa suorituksen aikana tavallisen valikon.</li>
+            <li><b>Noustua</b>: aika noususta ja afterdrop-laskuri (lämpeneminen). Yläpainike → <b>Lopeta</b>.</li>
+            <li><b>Fiilis</b>: yläpainike vaihtaa arvion, alapainike = OK.</li>
+            <li><b>Yhteenveto</b> → <b>Tallenna</b>. Suoritus siirtyy Garmin Connectiin. Jos Garmin Connect on yhdistetty Stravaan, se synkronoituu myös sinne.</li>
+            <li>Asetukset: napauta aloitusnäytön yläosaa tai pidä valikkopainiketta pohjassa → <b>Valikko</b>: Profiili, Tarkistuslista, Värinä ja ääni, Tavoiteasetukset.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Miten asennan sovelluksen?</h3></summary>
+            <p class="answer">Garmiiniin asenna se puhelimen Connect IQ Store -sovelluksesta. Wear OS on Google Playssa, 7 päivän ilmaisella kokeilulla. Apple Watch on <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-fi">App Store</a>ssa EU:n ulkopuolella, EU:ssa tulossa pian. Kellosta löydät Cold Dipin (Avanto) aktiviteetti- / sovellusluettelosta.</p>
+          </details>
+          <details>
+            <summary><h3>Miten asetan veden lämpötilan?</h3></summary>
+            <p class="answer">Profiilissa „Avanto” säädät sen aloitusnäytön painikkeilla − / +. Muissa profiileissa se käy valikosta: „Veden lämpö käsin”. Jos näet vedessä merkin „--°C”, lämpötilaa ei ole vielä asetettu.</p>
+          </details>
+          <details>
+            <summary><h3>Missä tietoni ovat Garmin Connectissa?</h3></summary>
+            <p class="answer">Avaa aktiviteetti, siirry Tilastot-välilehdelle ja vieritä kohtaan „Connect IQ”. Siellä ovat syke, veden lämpötila, sää, fiilis ja vaiheiden ajat. Yleiskatsaus-näytön ruudut määrää Garmin — sovellus ei voi niitä muuttaa. Jos Garmin Connect on yhdistetty Stravaan, sama aktiviteetti synkronoituu Stravaan automaattisesti.</p>
+          </details>
+          <details>
+            <summary><h3>Toimiiko se Stravan kanssa?</h3></summary>
+            <p class="answer">Kyllä, Garminilla. Cold Dip tallentaa jokaisen kerran tavallisena aktiviteettina Garmin Connectiin. Jos Garmin Connect on yhdistetty Stravaan, jokainen pulahdus synkronoituu Stravaan automaattisesti, ajan, sykkeen ja GPS:n kanssa. Cold Dip ei yhdistä itse Stravaan. Se käyttää linkkiä, jonka olet jo tehnyt Garmin Connectin ja Stravan välille.</p>
+          </details>
+          <details>
+            <summary><h3>Mittaako kello ruumiinlämpöä?</h3></summary>
+            <p class="answer">Ei. Kello ei voi mitata ruumiinlämpöä. Anturi näyttää kellon oman lämpötilan, johon vaikuttavat iho ja ilma. Cold Dipissä veden lämpötila syötetään käsin.</p>
+          </details>
+          <details>
+            <summary><h3>Entä kalorit?</h3></summary>
+            <p class="answer">Kalorit arvioi kello sykkeen perusteella, Cold Dip ei laske niitä.</p>
+          </details>
+          <details>
+            <summary><h3>Toimiiko se ilman puhelinta?</h3></summary>
+            <p class="answer">Kyllä. Tallennus tapahtuu kellossa, joten puhelin voi jäädä laukkuun. Ilman puhelinta jää pois vain sää, koska se tulee puhelimen Garmin-säästä. Aktiviteetti synkronoituu Garmin Connectiin, kun kello taas yhdistää puhelimeen. Puhelinta tarvitset asennukseen ja Pron avaamiseen. Jos Garmin Connect on yhdistetty Stravaan, pulahdus menee myös sinne.</p>
+          </details>
+          <details>
+            <summary><h3>Miten veden lämpötila mitataan?</h3></summary>
+            <p class="answer">Kello ei itse pysty mittaamaan veden lämpötilaa — sen anturi mittaa kellon lämpöä, johon iho ja ilma vaikuttavat. Cold Dipissä asetat veden lämpötilan painikkeilla − / + (tai valikosta), ja vedestä noustuasi sovellus kysyy sitä. Jos sinulla on paritettu Garmin Tempe -anturi, sovellus käyttää sen lukemaa. Kellon anturia tai ilman lämpötilaa ei koskaan esitetä veden lämpötilana.</p>
+          </details>
+          <details>
+            <summary><h3>Mitä Pro tuo?</h3></summary>
+            <p class="answer">Pro on vapaaehtoinen, ja sovellus pysyy ilmaisena. Pro tuo saunan, kylmän suihkun, ohjatun kontrastin ja hengitysvalmistelun, omat hälytykset, kauden tilastot, kaikkien aikojen ja kauden ennätykset (kylmin vesi, pisin käynti), merkit ja päiväputket, lisänäkymät ja teemat, hanskoilla helpon yksinkertaisen tilan, aikavihjeen veden lämpötilan mukaan (vihje, ei koskaan raja) ja sykekäyrän. Kertamaksu 4,99 USD 7 päivän ilmaisen kokeilun jälkeen. <a href="#pro">Kaikki Pro-ominaisuudet</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Miten KiezelPayn avauskoodi toimii?</h3></summary>
+            <p class="answer">Maksut hoitaa KiezelPay. Kun haluat pitää Pron, kello näyttää 6-numeroisen koodin. Syötä se osoitteessa <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (maksullisissa kellotauluissa: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) ja maksa kerran. Pidä puhelin lähellä, Garmin Connect auki ja Bluetooth päällä — kello avautuu tämän yhteyden kautta, yleensä 5 minuutissa.</p>
+          </details>
+          <details>
+            <summary><h3>Miten ostan Pron?</h3></summary>
+            <p class="answer">Avaa Cold Dip kellossa ja valitse Pro-profiili, tai avaa Pro valikosta. Kelloon ilmestyy 6-numeroinen koodi. Syötä se osoitteessa <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ja maksa kortilla tai PayPalilla — kertaosto 4,99 USD (plus ALV, jos peritään). Pidä puhelin lähellä, Garmin Connect ja Bluetooth päällä: Pro avautuu tämän yhteyden kautta, yleensä muutamassa minuutissa. Voit ensin kokeilla Prota 7 päivää ilmaiseksi.</p>
+          </details>
+          <details>
+            <summary><h3>Mitkä kellot ovat tuettuja?</h3></summary>
+            <p class="answer">Yli 130 Garmin-kelloa, joissa on Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover ja muita. Pro vaatii Connect IQ 4:n tai uudemman. Hyvin vanhoja malleja, kuten Forerunner 920XT, ei tueta. <a href="#watches">Tarkista mallisi</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Entä Amazfit, Huawei, Wear OS ja Apple Watch?</h3></summary>
+            <p class="answer">Amazfit-versio (Zepp OS) on jo saatavilla Zepp App Storessa — avaa Zepp-sovellus, siirry App Storeen ja hae “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) on <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>ssa, 7 päivän ilmaisella kokeilulla. Apple Watch on <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-fi">App Store</a>ssa EU:n ulkopuolella, EU:ssa tulossa pian. Huawei on yhä työn alla — ei vielä päivämäärää. <a href="#notify">Tilaa ilmoitus</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Mitä avantouimarit sanovat</h2>
+        <p class="sec-lead">Keskiarvo 4,3 ★ 38 arviosta Connect IQ Storessa ja yli 1000 latausta.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Mahtavaa, ensimmäinen avanto sovelluksen kanssa takana, toimii! Juuri tätä tarvitsin! Kiitos <small>(Käännetty puolasta)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Loistava sovellus. Testattu avantouinnissa. Kaikki toimii hyvin <small>(Käännetty puolasta)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Toimii jopa vanhemmassa Garminissa — isot aplodit tekijälle <small>(Käännetty puolasta)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Hieno juttu!💙 <small>(Käännetty puolasta)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/fi-FI/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Lue kaikki arviot Connect IQ:ssa</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Kellossa</h2>
+        <p class="sec-lead">Yksi avantouinti alusta tallennukseen — oikeat näkymät Garmin-simulaattorista.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animaatio: Cold Dip Garmin-kellossa — rannalla, vedessä, noston jälkeen, olo ja tallennus"></video>
+            <figcaption>Oikea tallenne Garmin-simulaattorista (Venu 2 Plus), aika nopeutettu.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/fi/venu/start.webp" width="474" height="720" alt="Aloitusnäyttö: GPS, sää ja veden lämpötila ennen veteen menoa" loading="lazy" decoding="async">
+            <figcaption>Ennen veteen menoa</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/fi/venu/water.webp" width="474" height="720" alt="Vedessä: aika ja syke" loading="lazy" decoding="async">
+            <figcaption>Vedessä</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/fi/venu/after.webp" width="474" height="720" alt="Vedestä noustua: yhteenveto ja fiilis" loading="lazy" decoding="async">
+            <figcaption>Noustua vedestä</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Lisää turvavinkkejä">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Turvallisuus</h2>
+          <p class="sec-lead">Kylmä vesi on vakava asia. Nämä ovat yleisiä turvallisuusmuistutuksia, eivät lääkärin neuvoja. Sinä päätät, milloin menet veteen ja milloin nouset pois.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Älä koskaan mene yksin</h3>
+              <p>Mene aina jonkun kanssa, joka voi auttaa, jos jotain tapahtuu, tai varmista, että joku rannalla pitää sinua silmällä.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Anna keholle aikaa</h3>
+              <p>Jos kylmä vesi on sinulle uutta, totuttele siihen vähitellen sen sijaan, että jäisit heti pitkäksi aikaa hyvin kylmään veteen.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Pidä ensimmäiset kerrat lyhyinä</h3>
+              <p>Moni aloittaa vain lyhyellä ajalla vedessä ja pidentää sitä hitaasti. Ei ole aikaa, jonka “pitäisi” kestää.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nouse pois, kun siltä tuntuu</h3>
+              <p>Poistu vedestä heti, kun tunnet, että on aika — voimakkaassa tärinässä, kivussa, puutumisessa, hämmennyksessä tai yksinkertaisesti kun se riittää. Cold Dip ei koskaan käske sinua pois vedestä eikä aseta tavoiteaikaa. Edellinen aika on vain viite.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Lämmittele jälkeenpäin</h3>
+              <p>Kuivaa itsesi ja lämmittele mahdollisimman pian vedestä noustuasi. Pidä lämpimät vaatteet valmiina jo ennen veteen menoa.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Vedestä noustuasi ydinlämpötila voi vielä laskea hetken, kun viileämpi veri palaa iholta ja raajoista. Tätä kutsutaan usein afterdropiksi. Jatka lämmittelyä, etene rauhassa ja odota, että olosi on oikeasti hyvä, ennen kuin ajat autoa tai pyöräilet.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ei ole lääkinnällinen laite</h3>
+              <p>Cold Dip on tallennussovellus, ei lääkinnällinen laite, eikä se anna lääketieteellisiä neuvoja. Se ei voi kertoa, onko kylmään veteen meno sinulle turvallista. Jos sinulla on sairaus, olet raskaana tai olet epävarma, keskustele ensin alan ammattilaisen kanssa.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Nykyinen versio</span>
             </div>
-            <p>Arvot ovat ilmaisia, vain huvin vuoksi — kukaan ei kilpaile kenenkään kanssa: Pingviini (1), Hylje (5, 7 päivää Prota ilmaiseksi), Sissimursu (15, koodi Mors Komandos 2026/2027 -kellotauluun), Veteraanimursu (30, −30 % Mors Levelistä / Dip Goalsista, koodit tulossa) ja Legendamursu (50, koodi valitsemaasi kultaiseen kellotauluun: Mors Legenda Król 2026/2027 tai Mors Legenda Posejdon 2026/2027). Enintään yksi pulahdus päivässä lasketaan (kausi 1.9.–31.5.), ja pelkkä sauna ilman veteen menoa ei laske. Nämä ovat kolme erillistä kausikellotaulua, tulossa pian Connect IQ -kauppaan, ilmaisia ladata: ne ansaitaan arvolla Cold Dipissä. Ne eivät sisälly 5,99 / 7,99 USD:n paketteihin, ja uusille kausille tulee uusia kellotauluja.</p>
+            <p>Veden lämpötilan voi nyt asettaa alle 0°C. Ajanotto, syke ja tallennus Garmin Connectiin pysyvät ilmaisina.</p>
             <p>Kaikki ennätykset — kylmin vesi ja pisin käynti, kaikkien aikojen ja kauden — ovat nyt Prossa. Ne tallentuvat kaikille edelleen, ja ilmainen sovellus näyttää «Uusi ennätys! Katso Prossa». Kertaluonteinen arviopyyntö tulee kolmannen pulahduksen jälkeen. Ajanotto, syke ja tallennus Garmin Connectiin pysyvät ilmaisina. Vanhemmissa ja mustavalkoisissa kelloissa ilman Prota ennätykset pysyvät ilmaisina.</p>
-            <p>Veden lämpötilan voi nyt asettaa alle 0°C.</p>
+            <p>Arvot ovat ilmaisia, vain huvin vuoksi — kukaan ei kilpaile kenenkään kanssa: Pingviini (1), Hylje (5, 7 päivää Prota ilmaiseksi), Sissimursu (15, koodi Mors Komandos 2026/2027 -kellotauluun), Veteraanimursu (30, −30 % Mors Levelistä / Dip Goalsista, koodit tulossa) ja Legendamursu (50, koodi valitsemaasi kultaiseen kellotauluun: Mors Legenda Król 2026/2027 tai Mors Legenda Posejdon 2026/2027). Enintään yksi pulahdus päivässä lasketaan (kausi 1.9.–31.5.), ja pelkkä sauna ilman veteen menoa ei laske. Nämä ovat kolme erillistä kausikellotaulua, tulossa pian Connect IQ -kauppaan, ilmaisia ladata: ne ansaitaan arvolla Cold Dipissä. Ne eivät sisälly 5,99 / 7,99 USD:n paketteihin, ja uusille kausille tulee uusia kellotauluja.</p>
           </li>
           <li>
             <div class="ch-head">

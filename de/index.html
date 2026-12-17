@@ -162,7 +162,8 @@
     "Wetter vom Handy",
     "GPS-Karte deiner Badestelle",
     "Befinden, 1–5",
-    "Eigene Aktivität, kein Schwimmen"
+    "Eigene Aktivität, kein Schwimmen",
+    "Synchronisation mit Strava über Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Wo sind meine Daten in Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Öffne die Aktivität, gehe zum Tab „Statistiken“ und scrolle zur Sektion „Connect IQ“. Dort findest du Herzfrequenz, Wassertemperatur, Wetter, Befinden und die Phasenzeiten. Die Kacheln auf dem Bildschirm „Überblick“ legt Garmin fest — die App kann sie nicht ändern."
+        "text": "Öffne die Aktivität, gehe zum Tab „Statistiken“ und scrolle zur Sektion „Connect IQ“. Dort findest du Herzfrequenz, Wassertemperatur, Wetter, Befinden und die Phasenzeiten. Die Kacheln auf dem Bildschirm „Überblick“ legt Garmin fest — die App kann sie nicht ändern. Wenn Garmin Connect mit Strava verbunden ist, wird dieselbe Aktivität automatisch mit Strava synchronisiert."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Funktioniert es mit Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, auf Garmin. Cold Dip speichert jede Einheit als normale Aktivität in Garmin Connect. Wenn Garmin Connect mit Strava verbunden ist, wird jedes Eisbad automatisch mit Strava synchronisiert, mit Zeit, Herzfrequenz und GPS. Cold Dip verbindet sich nicht selbst mit Strava. Es nutzt die Verbindung, die du schon zwischen Garmin Connect und Strava eingerichtet hast."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Funktioniert es ohne Handy?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Die Aufzeichnung läuft auf der Uhr, das Handy kann in der Tasche bleiben. Ohne Handy fehlt nur das Wetter, denn es kommt vom Garmin-Wetter auf dem Handy. Die Aktivität wird mit Garmin Connect synchronisiert, sobald sich die Uhr wieder mit dem Handy verbindet. Das Handy brauchst du für die Installation und zum Freischalten von Pro."
+        "text": "Ja. Die Aufzeichnung läuft auf der Uhr, das Handy kann in der Tasche bleiben. Ohne Handy fehlt nur das Wetter, denn es kommt vom Garmin-Wetter auf dem Handy. Die Aktivität wird mit Garmin Connect synchronisiert, sobald sich die Uhr wieder mit dem Handy verbindet. Das Handy brauchst du für die Installation und zum Freischalten von Pro. Wenn Garmin Connect mit Strava verbunden ist, geht das Bad auch dorthin."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">NEU</span>
           <span>Cold Dip ist jetzt für Wear OS da</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Was ist neu</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Kostenlos laden</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Zu den Zifferblättern</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Auf dieser Seite">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Läuft sie auf deiner Uhr?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Was ist neu</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Saisonüberblick, eigene Alarme im Wasser, Abzeichen und Serien, Sauna und Kontrast, ein einfacher Modus für Handschuhe, ein Zeithinweis und Komplikationen auf dem Zifferblatt.</p>
+            <p class="pro-spotlight-unlock">7 Tage kostenlos, danach einmalig 4,99 USD über <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Das bietet Pro</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animation: Cold Dip auf einer Garmin-Uhr — am Ufer, im Wasser, nach dem Ausstieg, Befinden und Speichern"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Systeme</p>
-        <p class="platforms-lead">Die App kannst du heute auf Garmin-Uhren herunterladen. Die Amazfit-Version (Zepp OS) ist bereits im Zepp App Store erhältlich. Wear OS ist jetzt verfügbar, mit 7 Tagen gratis testen. Apple Watch ist im App Store außerhalb der EU verfügbar, in der EU demnächst. Huawei ist noch in Vorbereitung.</p>
+        <p class="platforms-lead">Garmin ist kostenlos auf 130+ Connect-IQ-Uhren. Wear OS und Amazfit sind verfügbar. Die Apple Watch ist im App Store außerhalb der EU und kommt in der EU demnächst. Suunto und Huawei sind geplant.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Jetzt verfügbar</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ Uhren · Connect IQ</span></span>
+              <span class="platforms-status">Kostenlos</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Jetzt im Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Demnächst</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-de">
               <span class="badge-new platforms-ribbon">NEU</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Jetzt verfügbar</span>
+              <span class="platforms-status">Verfügbar</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-de.png" alt="Jetzt bei Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Verfügbar</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-de">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">Im App Store außerhalb der EU. In der EU demnächst.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store außerhalb der EU</span></span>
+              <span class="platforms-status">In der EU demnächst</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-de.svg" alt="Laden im App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto und Huawei <span class="platforms-note">Benachrichtigen</span></span>
+              <span class="platforms-status">Geplant</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Läuft sie auf deiner Uhr?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Unterstützt"
+      data-i18n-copy="Kopieren"
+      data-i18n-copied="Kopiert"
+      data-i18n-gmail="Über Gmail schreiben"
+      data-i18n-more="Noch {n} Treffer — tippe etwas mehr, um die Liste einzugrenzen."
+      data-i18n-not-found="Dieses Modell steht nicht auf der Liste."
+      data-i18n-not-found-body="Cold Dip läuft nur auf Garmin-Uhren mit Connect IQ 3.0 oder neuer."
+      data-i18n-legacy="Das ist eine ältere Uhr mit Connect IQ 1.x oder 2.x, deshalb kann Cold Dip darauf nicht laufen. Es fehlen die Funktionen, die die App braucht, und der Speicher reicht nicht."
+      data-i18n-ask="Fragen, ob dein Modell ergänzt werden kann"
+      data-i18n-ask-subject="Cold Dip – wird diese Uhr unterstützt?"
+      data-i18n-empty="Tippe einen Modellnamen, um zu prüfen, ob er unterstützt wird."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Nur die kostenlose App">
+      <div class="wrap">
+        <h2 class="sec-title">Läuft sie auf deiner Uhr?</h2>
+        <p class="sec-lead">Suche dein Modell. Die Liste umfasst die 133 Uhren in Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Uhrenmodell</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="z. B. Venu 2 Plus oder Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Sehr alte Uhren mit Connect IQ 1.x, etwa der Forerunner 920XT, können nicht unterstützt werden. Pro braucht eine neuere Uhr — suche dein Modell, um das zu prüfen.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Weitere Apps des Autors">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Eigene Aktivität, kein Schwimmen</h3>
-            <p>Alles wird in Garmin Connect als eigene Aktivität gespeichert, nicht als Schwimmen.</p>
+            <p>Alles wird in Garmin Connect als eigene Aktivität gespeichert, nicht als Schwimmen. Wenn Garmin Connect mit Strava verbunden ist, wird das Bad auch dorthin synchronisiert, mit Zeit, Herzfrequenz und GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Alle Schritte zeigen">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">So geht’s</h2>
-        <p class="sec-lead">Ein paar Dinge, die nach der Installation oft gefragt werden.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip auf einer Garmin-Uhr vom Start bis zur gespeicherten Aktivität"></video>
-            <figcaption>Aufgenommen im Garmin-Simulator (Venu 2 Plus), Zeit beschleunigt.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>In 1 Minute erklärt</h3>
-            <ol>
-            <li>Öffne Cold Dip am Ufer. Stelle die Wassertemperatur mit − / + ein und drücke START (obere Taste).</li>
-            <li><b>Am Ufer</b>: Die Zeit läuft, während du dich vorbereitest. Drücke die obere Taste, wenn du ins Wasser gehst.</li>
-            <li><b>Im Wasser</b>: Zeit im Wasser, Zeit bis zum Ziel, Herzfrequenz und Wassertemperatur. Drücke die obere Taste, wenn du rausgehst.</li>
-            <li>Die Zurück-Taste öffnet während der Aktivität das normale Menü.</li>
-            <li><b>Nach dem Bad</b>: Zeit seit dem Ausstieg und Afterdrop-Countdown (Aufwärmen). Obere Taste → <b>Beenden</b>.</li>
-            <li><b>Befinden</b>: Die obere Taste ändert die Bewertung, die untere = OK.</li>
-            <li><b>Übersicht</b> → <b>Speichern</b>. Die Aktivität geht an Garmin Connect.</li>
-            <li>Optionen: Tippe auf dem Startbildschirm oben auf das Display oder halte die Menütaste gedrückt → <b>Menü</b>: Profil, Checkliste, Vibration &amp; Ton, Ziel-Einstellungen.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Wie installiere ich die App?</h3></summary>
-            <p class="answer">Auf Garmin installierst du sie über die Connect IQ Store App auf dem Handy. Wear OS ist bei Google Play, mit 7 Tagen gratis testen. Apple Watch ist im <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-de">App Store</a> außerhalb der EU verfügbar, in der EU demnächst. Auf der Uhr findest du Cold Dip (Eisbaden) in der Liste der Aktivitäten / Apps.</p>
-          </details>
-          <details>
-            <summary><h3>Wie stelle ich die Wassertemperatur ein?</h3></summary>
-            <p class="answer">Im Profil „Eisloch“ stellst du sie auf dem Startbildschirm mit den Tasten − / + ein. In den anderen Profilen geht das über das Menü: „Wassertemp. manuell“. Wenn du im Wasser „--°C“ siehst, wurde die Temperatur noch nicht gesetzt.</p>
-          </details>
-          <details>
-            <summary><h3>Wo sind meine Daten in Garmin Connect?</h3></summary>
-            <p class="answer">Öffne die Aktivität, gehe zum Tab „Statistiken“ und scrolle zur Sektion „Connect IQ“. Dort findest du Herzfrequenz, Wassertemperatur, Wetter, Befinden und die Phasenzeiten. Die Kacheln auf dem Bildschirm „Überblick“ legt Garmin fest — die App kann sie nicht ändern.</p>
-          </details>
-          <details>
-            <summary><h3>Misst die Uhr die Körpertemperatur?</h3></summary>
-            <p class="answer">Nein. Die Uhr kann die Körpertemperatur nicht messen. Der Sensor zeigt die Temperatur der Uhr selbst, beeinflusst von Haut und Luft. In Cold Dip gibst du die Wassertemperatur manuell ein.</p>
-          </details>
-          <details>
-            <summary><h3>Und die Kalorien?</h3></summary>
-            <p class="answer">Die Kalorien schätzt die Uhr anhand der Herzfrequenz, Cold Dip rechnet sie nicht selbst aus.</p>
-          </details>
-          <details>
-            <summary><h3>Funktioniert es ohne Handy?</h3></summary>
-            <p class="answer">Ja. Die Aufzeichnung läuft auf der Uhr, das Handy kann in der Tasche bleiben. Ohne Handy fehlt nur das Wetter, denn es kommt vom Garmin-Wetter auf dem Handy. Die Aktivität wird mit Garmin Connect synchronisiert, sobald sich die Uhr wieder mit dem Handy verbindet. Das Handy brauchst du für die Installation und zum Freischalten von Pro.</p>
-          </details>
-          <details>
-            <summary><h3>Wie wird die Wassertemperatur gemessen?</h3></summary>
-            <p class="answer">Die Uhr allein kann die Wassertemperatur nicht messen — ihr Sensor misst die Uhr selbst, erwärmt von Haut und Luft. In Cold Dip stellst du die Wassertemperatur mit − / + ein (oder im Menü), und nach dem Ausstieg fragt die App danach. Mit einem gekoppelten Garmin-Tempe-Sensor nutzt die App dessen Messwert. Uhrensensor und Lufttemperatur werden nie als Wassertemperatur ausgegeben.</p>
-          </details>
-          <details>
-            <summary><h3>Was bringt Pro?</h3></summary>
-            <p class="answer">Pro ist optional, die App bleibt kostenlos. Pro bringt Sauna, kalte Dusche, geführten Kontrast und Atemvorbereitung, eigene Alarme, Saisonstatistik, Allzeit- und Saisonrekorde (kältestes Wasser, längstes Bad), Abzeichen und Tagesserien, zusätzliche Bildschirme und Designs, einen handschuhfreundlichen Einfachmodus, einen Zeithinweis nach Wassertemperatur (ein Hinweis, nie ein Limit) und ein Herzfrequenzdiagramm. Einmalig 4,99 USD nach 7 Tagen kostenloser Testphase. <a href="#pro">Alle Pro-Funktionen</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Wie funktioniert der KiezelPay-Freischaltcode?</h3></summary>
-            <p class="answer">Bezahlt wird über KiezelPay. Wenn du Pro behalten willst, zeigt die Uhr einen 6-stelligen Code. Gib ihn auf <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ein (bei den kostenpflichtigen Zifferblättern: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) und zahle einmal. Halte das Handy mit Garmin Connect und eingeschaltetem Bluetooth in der Nähe — die Uhr wird über diese Verbindung freigeschaltet, meist innerhalb von 5 Minuten.</p>
-          </details>
-          <details>
-            <summary><h3>Wie kaufe ich Pro?</h3></summary>
-            <p class="answer">Öffne Cold Dip auf der Uhr und wähle ein Pro-Profil, oder öffne Pro im Menü. Auf der Uhr erscheint ein 6-stelliger Code. Gib ihn auf <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ein und zahle per Karte oder PayPal — einmalig 4,99 USD (plus MwSt., falls zutreffend). Halte dein Telefon in der Nähe, mit Garmin Connect und Bluetooth: Pro wird über diese Verbindung freigeschaltet, meist innerhalb weniger Minuten. Zuerst kannst du Pro 7 Tage kostenlos testen.</p>
-          </details>
-          <details>
-            <summary><h3>Welche Uhren werden unterstützt?</h3></summary>
-            <p class="answer">Über 130 Garmin-Uhren mit Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover und weitere. Pro braucht Connect IQ 4 oder neuer. Sehr alte Modelle wie die Forerunner 920XT werden nicht unterstützt. <a href="#watches">Modell prüfen</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Und Amazfit, Huawei, Wear OS und Apple Watch?</h3></summary>
-            <p class="answer">Eine Version für Amazfit (Zepp OS) ist bereits im Zepp App Store erhältlich — öffne die Zepp-App, gehe in den App Store und suche nach „Cold Dip“. Wear OS (Samsung Galaxy Watch, Pixel Watch) ist bei <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, mit 7 Tagen gratis testen. Apple Watch ist im <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-de">App Store</a> außerhalb der EU verfügbar, in der EU demnächst. Huawei ist noch in Vorbereitung — noch ohne Termin. <a href="#notify">Benachrichtigen lassen</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Unterstützt"
-      data-i18n-copy="Kopieren"
-      data-i18n-copied="Kopiert"
-      data-i18n-gmail="Über Gmail schreiben"
-      data-i18n-more="Noch {n} Treffer — tippe etwas mehr, um die Liste einzugrenzen."
-      data-i18n-not-found="Dieses Modell steht nicht auf der Liste."
-      data-i18n-not-found-body="Cold Dip läuft nur auf Garmin-Uhren mit Connect IQ 3.0 oder neuer."
-      data-i18n-legacy="Das ist eine ältere Uhr mit Connect IQ 1.x oder 2.x, deshalb kann Cold Dip darauf nicht laufen. Es fehlen die Funktionen, die die App braucht, und der Speicher reicht nicht."
-      data-i18n-ask="Fragen, ob dein Modell ergänzt werden kann"
-      data-i18n-ask-subject="Cold Dip – wird diese Uhr unterstützt?"
-      data-i18n-empty="Tippe einen Modellnamen, um zu prüfen, ob er unterstützt wird."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Nur die kostenlose App">
-      <div class="wrap">
-        <h2 class="sec-title">Läuft sie auf deiner Uhr?</h2>
-        <p class="sec-lead">Suche dein Modell. Die Liste umfasst die 133 Uhren in Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Uhrenmodell</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="z. B. Venu 2 Plus oder Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Sehr alte Uhren mit Connect IQ 1.x, etwa der Forerunner 920XT, können nicht unterstützt werden. Pro braucht eine neuere Uhr — suche dein Modell, um das zu prüfen.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Das sagen Eisbader</h2>
-        <p class="sec-lead">Durchschnittlich 4,3 ★ aus 38 Bewertungen im Connect IQ Store und über 1000 Downloads.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Super, mein erstes Eisbaden mit der App ist geschafft, sie funktioniert! Genau das habe ich gebraucht! Danke <small>(Aus dem Polnischen übersetzt)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Geniale App. Beim Eisbaden getestet. Alles funktioniert gut <small>(Aus dem Polnischen übersetzt)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Läuft sogar auf einer älteren Garmin — großen Applaus für den Autor <small>(Aus dem Polnischen übersetzt)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Tolle Sache!💙 <small>(Aus dem Polnischen übersetzt)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Alle Bewertungen in Connect IQ lesen</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Auf der Uhr</h2>
-        <p class="sec-lead">Ein Bad vom Start bis zum Speichern — echte Bildschirme aus dem Garmin-Simulator.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animation: Cold Dip auf einer Garmin-Uhr — am Ufer, im Wasser, nach dem Ausstieg, Befinden und Speichern"></video>
-            <figcaption>Echte Aufnahme aus dem Garmin-Simulator (Venu 2 Plus), Zeit beschleunigt.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/de/venu/start.webp" width="474" height="720" alt="Startbildschirm: GPS, Wetter und Wassertemperatur vor dem Einstieg" loading="lazy" decoding="async">
-            <figcaption>Vor dem Einstieg</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/de/venu/water.webp" width="474" height="720" alt="Im Wasser: Zeit und Herzfrequenz" loading="lazy" decoding="async">
-            <figcaption>Im Wasser</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/de/venu/after.webp" width="474" height="720" alt="Nach dem Bad: Zusammenfassung und Befinden" loading="lazy" decoding="async">
-            <figcaption>Nach dem Bad</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Weitere Sicherheitstipps">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Sicherheit</h2>
-          <p class="sec-lead">Kaltes Wasser ist ernst. Das sind allgemeine Sicherheitshinweise, keine medizinische Beratung. Du entscheidest, wann du hineingehst und wann du herauskommst.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Nie allein eintauchen</h3>
-              <p>Geh immer mit jemandem, der helfen kann, wenn etwas passiert, oder sorge dafür, dass dich jemand am Ufer im Blick hat.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Gib deinem Körper Zeit</h3>
-              <p>Wenn du neu im kalten Wasser bist, gewöhne dich nach und nach daran, statt gleich lange in sehr kaltem Wasser zu bleiben.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Erste Gänge kurz halten</h3>
-              <p>Viele beginnen nur mit kurzer Zeit im Wasser und steigern sich langsam. Es gibt keine Zeit, die du „schaffen solltest“.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Geh raus, wenn du es spürst</h3>
-              <p>Verlass das Wasser, sobald du merkst, dass es reicht — starkes Zittern, Schmerz, Taubheit, Verwirrung oder einfach das Gefühl, dass es genug ist. Cold Dip sagt dir nie, dass du rausgehen sollst, und setzt keine Zielzeit. Deine letzte Zeit ist nur ein Anhaltspunkt.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Danach aufwärmen</h3>
-              <p>Trockne dich ab und wärme dich so schnell wie möglich, wenn du aus dem Wasser kommst. Lege warme Kleidung bereit, bevor du hineingehst.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Nach dem Ausstieg kann die Körperkerntemperatur noch eine Weile weiter sinken, wenn kühleres Blut von Haut und Gliedmaßen zurückkehrt. Das wird oft Afterdrop genannt. Wärme dich weiter, lass dir Zeit und warte, bis du dich wirklich wohl fühlst, bevor du Auto fährst oder radelst.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Kein Medizinprodukt</h3>
-              <p>Cold Dip ist eine Aufzeichnungs-App, kein Medizinprodukt, und gibt keine medizinische Beratung. Sie kann dir nicht sagen, ob kaltes Wasser für dich sicher ist. Bei einer Vorerkrankung, in der Schwangerschaft oder bei Unsicherheit sprich zuerst mit einer qualifizierten Fachperson.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Alle Pro-Funktionen und Vergleich zeigen">
+<section id="pro" class="pro-band" data-mfold="Alle Pro-Funktionen und Vergleich zeigen">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Demnächst im Connect IQ Store</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Der Zeit-Hinweis ist keine medizinische Beratung und bedeutet nicht, dass eine Sitzung sicher ist. Kaltes Wasser und Sauna bergen Risiken. Sprich mit einem Arzt, gehe nie allein und verlasse dich auf dein eigenes Urteil. Du bleibst die ganze Zeit in der Kontrolle.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Alle Schritte zeigen">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">So geht’s</h2>
+        <p class="sec-lead">Ein paar Dinge, die nach der Installation oft gefragt werden.</p>
+        <div class="quick-start">
+          <h3>Erstes Eisbad in 4 Schritten</h3>
+          <ol class="quick-steps">
+            <li><b>Öffne</b> Cold Dip in der Aktivitätsliste auf der Uhr.</li>
+            <li><b>Stelle die Wassertemperatur ein</b>, bevor du reingehst oder danach. Die Lufttemperatur kommt vom Handy.</li>
+            <li><b>Drücke START</b>, wenn du ins Wasser gehst. Die App misst Zeit, Herzfrequenz und Alarme.</li>
+            <li><b>Drücke STOP und Speichern</b>, wenn du rauskommst. Das Bad geht automatisch zu Garmin Connect und zu Strava, wenn Garmin Connect verbunden ist.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip auf einer Garmin-Uhr vom Start bis zur gespeicherten Aktivität"></video>
+            <figcaption>Aufgenommen im Garmin-Simulator (Venu 2 Plus), Zeit beschleunigt.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>In 1 Minute erklärt</h3>
+            <ol>
+            <li>Öffne Cold Dip am Ufer. Stelle die Wassertemperatur mit − / + ein und drücke START (obere Taste).</li>
+            <li><b>Am Ufer</b>: Die Zeit läuft, während du dich vorbereitest. Drücke die obere Taste, wenn du ins Wasser gehst.</li>
+            <li><b>Im Wasser</b>: Zeit im Wasser, Zeit bis zum Ziel, Herzfrequenz und Wassertemperatur. Drücke die obere Taste, wenn du rausgehst.</li>
+            <li>Die Zurück-Taste öffnet während der Aktivität das normale Menü.</li>
+            <li><b>Nach dem Bad</b>: Zeit seit dem Ausstieg und Afterdrop-Countdown (Aufwärmen). Obere Taste → <b>Beenden</b>.</li>
+            <li><b>Befinden</b>: Die obere Taste ändert die Bewertung, die untere = OK.</li>
+            <li><b>Übersicht</b> → <b>Speichern</b>. Die Aktivität geht an Garmin Connect. Wenn Garmin Connect mit Strava verbunden ist, wird sie auch dorthin synchronisiert.</li>
+            <li>Optionen: Tippe auf dem Startbildschirm oben auf das Display oder halte die Menütaste gedrückt → <b>Menü</b>: Profil, Checkliste, Vibration &amp; Ton, Ziel-Einstellungen.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Wie installiere ich die App?</h3></summary>
+            <p class="answer">Auf Garmin installierst du sie über die Connect IQ Store App auf dem Handy. Wear OS ist bei Google Play, mit 7 Tagen gratis testen. Apple Watch ist im <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-de">App Store</a> außerhalb der EU verfügbar, in der EU demnächst. Auf der Uhr findest du Cold Dip (Eisbaden) in der Liste der Aktivitäten / Apps.</p>
+          </details>
+          <details>
+            <summary><h3>Wie stelle ich die Wassertemperatur ein?</h3></summary>
+            <p class="answer">Im Profil „Eisloch“ stellst du sie auf dem Startbildschirm mit den Tasten − / + ein. In den anderen Profilen geht das über das Menü: „Wassertemp. manuell“. Wenn du im Wasser „--°C“ siehst, wurde die Temperatur noch nicht gesetzt.</p>
+          </details>
+          <details>
+            <summary><h3>Wo sind meine Daten in Garmin Connect?</h3></summary>
+            <p class="answer">Öffne die Aktivität, gehe zum Tab „Statistiken“ und scrolle zur Sektion „Connect IQ“. Dort findest du Herzfrequenz, Wassertemperatur, Wetter, Befinden und die Phasenzeiten. Die Kacheln auf dem Bildschirm „Überblick“ legt Garmin fest — die App kann sie nicht ändern. Wenn Garmin Connect mit Strava verbunden ist, wird dieselbe Aktivität automatisch mit Strava synchronisiert.</p>
+          </details>
+          <details>
+            <summary><h3>Funktioniert es mit Strava?</h3></summary>
+            <p class="answer">Ja, auf Garmin. Cold Dip speichert jede Einheit als normale Aktivität in Garmin Connect. Wenn Garmin Connect mit Strava verbunden ist, wird jedes Eisbad automatisch mit Strava synchronisiert, mit Zeit, Herzfrequenz und GPS. Cold Dip verbindet sich nicht selbst mit Strava. Es nutzt die Verbindung, die du schon zwischen Garmin Connect und Strava eingerichtet hast.</p>
+          </details>
+          <details>
+            <summary><h3>Misst die Uhr die Körpertemperatur?</h3></summary>
+            <p class="answer">Nein. Die Uhr kann die Körpertemperatur nicht messen. Der Sensor zeigt die Temperatur der Uhr selbst, beeinflusst von Haut und Luft. In Cold Dip gibst du die Wassertemperatur manuell ein.</p>
+          </details>
+          <details>
+            <summary><h3>Und die Kalorien?</h3></summary>
+            <p class="answer">Die Kalorien schätzt die Uhr anhand der Herzfrequenz, Cold Dip rechnet sie nicht selbst aus.</p>
+          </details>
+          <details>
+            <summary><h3>Funktioniert es ohne Handy?</h3></summary>
+            <p class="answer">Ja. Die Aufzeichnung läuft auf der Uhr, das Handy kann in der Tasche bleiben. Ohne Handy fehlt nur das Wetter, denn es kommt vom Garmin-Wetter auf dem Handy. Die Aktivität wird mit Garmin Connect synchronisiert, sobald sich die Uhr wieder mit dem Handy verbindet. Das Handy brauchst du für die Installation und zum Freischalten von Pro. Wenn Garmin Connect mit Strava verbunden ist, geht das Bad auch dorthin.</p>
+          </details>
+          <details>
+            <summary><h3>Wie wird die Wassertemperatur gemessen?</h3></summary>
+            <p class="answer">Die Uhr allein kann die Wassertemperatur nicht messen — ihr Sensor misst die Uhr selbst, erwärmt von Haut und Luft. In Cold Dip stellst du die Wassertemperatur mit − / + ein (oder im Menü), und nach dem Ausstieg fragt die App danach. Mit einem gekoppelten Garmin-Tempe-Sensor nutzt die App dessen Messwert. Uhrensensor und Lufttemperatur werden nie als Wassertemperatur ausgegeben.</p>
+          </details>
+          <details>
+            <summary><h3>Was bringt Pro?</h3></summary>
+            <p class="answer">Pro ist optional, die App bleibt kostenlos. Pro bringt Sauna, kalte Dusche, geführten Kontrast und Atemvorbereitung, eigene Alarme, Saisonstatistik, Allzeit- und Saisonrekorde (kältestes Wasser, längstes Bad), Abzeichen und Tagesserien, zusätzliche Bildschirme und Designs, einen handschuhfreundlichen Einfachmodus, einen Zeithinweis nach Wassertemperatur (ein Hinweis, nie ein Limit) und ein Herzfrequenzdiagramm. Einmalig 4,99 USD nach 7 Tagen kostenloser Testphase. <a href="#pro">Alle Pro-Funktionen</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Wie funktioniert der KiezelPay-Freischaltcode?</h3></summary>
+            <p class="answer">Bezahlt wird über KiezelPay. Wenn du Pro behalten willst, zeigt die Uhr einen 6-stelligen Code. Gib ihn auf <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ein (bei den kostenpflichtigen Zifferblättern: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) und zahle einmal. Halte das Handy mit Garmin Connect und eingeschaltetem Bluetooth in der Nähe — die Uhr wird über diese Verbindung freigeschaltet, meist innerhalb von 5 Minuten.</p>
+          </details>
+          <details>
+            <summary><h3>Wie kaufe ich Pro?</h3></summary>
+            <p class="answer">Öffne Cold Dip auf der Uhr und wähle ein Pro-Profil, oder öffne Pro im Menü. Auf der Uhr erscheint ein 6-stelliger Code. Gib ihn auf <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ein und zahle per Karte oder PayPal — einmalig 4,99 USD (plus MwSt., falls zutreffend). Halte dein Telefon in der Nähe, mit Garmin Connect und Bluetooth: Pro wird über diese Verbindung freigeschaltet, meist innerhalb weniger Minuten. Zuerst kannst du Pro 7 Tage kostenlos testen.</p>
+          </details>
+          <details>
+            <summary><h3>Welche Uhren werden unterstützt?</h3></summary>
+            <p class="answer">Über 130 Garmin-Uhren mit Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover und weitere. Pro braucht Connect IQ 4 oder neuer. Sehr alte Modelle wie die Forerunner 920XT werden nicht unterstützt. <a href="#watches">Modell prüfen</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Und Amazfit, Huawei, Wear OS und Apple Watch?</h3></summary>
+            <p class="answer">Eine Version für Amazfit (Zepp OS) ist bereits im Zepp App Store erhältlich — öffne die Zepp-App, gehe in den App Store und suche nach „Cold Dip“. Wear OS (Samsung Galaxy Watch, Pixel Watch) ist bei <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, mit 7 Tagen gratis testen. Apple Watch ist im <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-de">App Store</a> außerhalb der EU verfügbar, in der EU demnächst. Huawei ist noch in Vorbereitung — noch ohne Termin. <a href="#notify">Benachrichtigen lassen</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Das sagen Eisbader</h2>
+        <p class="sec-lead">Durchschnittlich 4,3 ★ aus 38 Bewertungen im Connect IQ Store und über 1000 Downloads.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Super, mein erstes Eisbaden mit der App ist geschafft, sie funktioniert! Genau das habe ich gebraucht! Danke <small>(Aus dem Polnischen übersetzt)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Geniale App. Beim Eisbaden getestet. Alles funktioniert gut <small>(Aus dem Polnischen übersetzt)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Läuft sogar auf einer älteren Garmin — großen Applaus für den Autor <small>(Aus dem Polnischen übersetzt)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Tolle Sache!💙 <small>(Aus dem Polnischen übersetzt)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/de-DE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Alle Bewertungen in Connect IQ lesen</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Auf der Uhr</h2>
+        <p class="sec-lead">Ein Bad vom Start bis zum Speichern — echte Bildschirme aus dem Garmin-Simulator.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animation: Cold Dip auf einer Garmin-Uhr — am Ufer, im Wasser, nach dem Ausstieg, Befinden und Speichern"></video>
+            <figcaption>Echte Aufnahme aus dem Garmin-Simulator (Venu 2 Plus), Zeit beschleunigt.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/de/venu/start.webp" width="474" height="720" alt="Startbildschirm: GPS, Wetter und Wassertemperatur vor dem Einstieg" loading="lazy" decoding="async">
+            <figcaption>Vor dem Einstieg</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/de/venu/water.webp" width="474" height="720" alt="Im Wasser: Zeit und Herzfrequenz" loading="lazy" decoding="async">
+            <figcaption>Im Wasser</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/de/venu/after.webp" width="474" height="720" alt="Nach dem Bad: Zusammenfassung und Befinden" loading="lazy" decoding="async">
+            <figcaption>Nach dem Bad</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Weitere Sicherheitstipps">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Sicherheit</h2>
+          <p class="sec-lead">Kaltes Wasser ist ernst. Das sind allgemeine Sicherheitshinweise, keine medizinische Beratung. Du entscheidest, wann du hineingehst und wann du herauskommst.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Nie allein eintauchen</h3>
+              <p>Geh immer mit jemandem, der helfen kann, wenn etwas passiert, oder sorge dafür, dass dich jemand am Ufer im Blick hat.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Gib deinem Körper Zeit</h3>
+              <p>Wenn du neu im kalten Wasser bist, gewöhne dich nach und nach daran, statt gleich lange in sehr kaltem Wasser zu bleiben.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Erste Gänge kurz halten</h3>
+              <p>Viele beginnen nur mit kurzer Zeit im Wasser und steigern sich langsam. Es gibt keine Zeit, die du „schaffen solltest“.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Geh raus, wenn du es spürst</h3>
+              <p>Verlass das Wasser, sobald du merkst, dass es reicht — starkes Zittern, Schmerz, Taubheit, Verwirrung oder einfach das Gefühl, dass es genug ist. Cold Dip sagt dir nie, dass du rausgehen sollst, und setzt keine Zielzeit. Deine letzte Zeit ist nur ein Anhaltspunkt.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Danach aufwärmen</h3>
+              <p>Trockne dich ab und wärme dich so schnell wie möglich, wenn du aus dem Wasser kommst. Lege warme Kleidung bereit, bevor du hineingehst.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Nach dem Ausstieg kann die Körperkerntemperatur noch eine Weile weiter sinken, wenn kühleres Blut von Haut und Gliedmaßen zurückkehrt. Das wird oft Afterdrop genannt. Wärme dich weiter, lass dir Zeit und warte, bis du dich wirklich wohl fühlst, bevor du Auto fährst oder radelst.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Kein Medizinprodukt</h3>
+              <p>Cold Dip ist eine Aufzeichnungs-App, kein Medizinprodukt, und gibt keine medizinische Beratung. Sie kann dir nicht sagen, ob kaltes Wasser für dich sicher ist. Bei einer Vorerkrankung, in der Schwangerschaft oder bei Unsicherheit sprich zuerst mit einer qualifizierten Fachperson.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Aktuelle Version</span>
             </div>
-            <p>Ränge sind kostenlos, nur zum Spaß — niemand tritt gegen jemanden an: Pinguin (1), Robbe (5, 7 Tage Pro kostenlos), Partisanen-Walross (15, ein Code für das Zifferblatt Mors Komandos 2026/2027), Veteranen-Walross (30, −30 % auf Mors Level / Dip Goals, Codes folgen) und Legenden-Walross (50, ein Code für ein goldenes Zifferblatt nach Wahl: Mors Legenda Król 2026/2027 oder Mors Legenda Posejdon 2026/2027). Höchstens ein Bad pro Tag zählt (Saison 1. September – 31. Mai), eine Sitzung nur in der Sauna zählt nicht. Das sind drei getrennte Saison-Zifferblätter, bald im Connect IQ Store, kostenlos zu installieren: du verdienst sie mit einem Rang in Cold Dip. Sie gehören nicht zu den Paketen für 5,99 / 7,99 USD, und in den nächsten Saisons kommen neue Zifferblätter.</p>
+            <p>Du kannst die Wassertemperatur jetzt auch unter 0°C einstellen. Zeitmessung, Herzfrequenz und das Speichern in Garmin Connect bleiben kostenlos.</p>
             <p>Alle Rekorde — kältestes Wasser und längstes Bad, aller Zeiten und der Saison — sind jetzt in Pro. Sie werden weiter für alle gespeichert, und die kostenlose App zeigt „Neuer Rekord! Sieh ihn in Pro“. Eine einmalige Bitte um eine Bewertung erscheint nach dem 3. Bad. Zeitmessung, Herzfrequenz und Speichern in Garmin Connect bleiben kostenlos. Auf älteren und Schwarz-Weiß-Uhren ohne Pro bleiben die Rekorde kostenlos.</p>
-            <p>Die Wassertemperatur lässt sich jetzt auch unter 0°C einstellen.</p>
+            <p>Ränge sind kostenlos, nur zum Spaß — niemand tritt gegen jemanden an: Pinguin (1), Robbe (5, 7 Tage Pro kostenlos), Partisanen-Walross (15, ein Code für das Zifferblatt Mors Komandos 2026/2027), Veteranen-Walross (30, −30 % auf Mors Level / Dip Goals, Codes folgen) und Legenden-Walross (50, ein Code für ein goldenes Zifferblatt nach Wahl: Mors Legenda Król 2026/2027 oder Mors Legenda Posejdon 2026/2027). Höchstens ein Bad pro Tag zählt (Saison 1. September – 31. Mai), eine Sitzung nur in der Sauna zählt nicht. Das sind drei getrennte Saison-Zifferblätter, bald im Connect IQ Store, kostenlos zu installieren: du verdienst sie mit einem Rang in Cold Dip. Sie gehören nicht zu den Paketen für 5,99 / 7,99 USD, und in den nächsten Saisons kommen neue Zifferblätter.</p>
           </li>
           <li>
             <div class="ch-head">

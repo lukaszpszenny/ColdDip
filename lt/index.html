@@ -162,7 +162,8 @@
     "Orai iš telefono",
     "Maudynių GPS žemėlapis",
     "Savijauta, 1–5",
-    "Išsaugota kaip atskira veikla"
+    "Išsaugota kaip atskira veikla",
+    "Sinchronizacija su „Strava“ per „Garmin Connect“"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Kur mano duomenys „Garmin Connect“?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Atidarykite veiklą, eikite į skirtuką „Statistika“ ir slinkite iki skyriaus „Connect IQ“. Ten yra pulsas, vandens temperatūra, orai, savijauta ir etapų laikai. Apžvalgos langelių vaizdą nustato „Garmin“ — programa jų pakeisti negali."
+        "text": "Atidarykite veiklą, eikite į skirtuką „Statistika“ ir slinkite iki skyriaus „Connect IQ“. Ten yra pulsas, vandens temperatūra, orai, savijauta ir etapų laikai. Apžvalgos langelių vaizdą nustato „Garmin“ — programa jų pakeisti negali. Jei „Garmin Connect“ sujungtas su „Strava“, ta pati veikla automatiškai sinchronizuojasi su „Strava“."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Ar veikia su „Strava“?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Taip, „Garmin“. Cold Dip kiekvieną kartą išsaugo kaip įprastą veiklą „Garmin Connect“. Jei „Garmin Connect“ sujungtas su „Strava“, kiekvienos maudynės pačios sinchronizuojasi su „Strava“, su laiku, pulsu ir GPS. Cold Dip pats prie „Strava“ nesijungia. Jis naudoja ryšį, kurį jau nustatėte tarp „Garmin Connect“ ir „Strava“."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Ar veikia be telefono?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Taip. Įrašymas vyksta laikrodyje, tad telefonas gali likti krepšyje. Be telefono prarandate tik orus, nes jie ateina iš „Garmin“ orų telefone. Veikla sinchronizuojama su „Garmin Connect“, kai laikrodis kitą kartą prisijungs prie telefono. Telefono reikia programai įdiegti ir „Pro“ atrakinti."
+        "text": "Taip. Įrašymas vyksta laikrodyje, tad telefonas gali likti krepšyje. Be telefono prarandate tik orus, nes jie ateina iš „Garmin“ orų telefone. Veikla sinchronizuojama su „Garmin Connect“, kai laikrodis kitą kartą prisijungs prie telefono. Telefono reikia programai įdiegti ir „Pro“ atrakinti. Jei „Garmin Connect“ sujungtas su „Strava“, maudynės keliauja ir ten."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">NAUJA</span>
           <span>Cold Dip jau yra „Wear OS“</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Kas naujo</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Atsisiųskite nemokamai</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Žr. ciferblatus</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Šiame puslapyje">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Ar veikia jūsų laikrodyje?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Kas naujo</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Sezono apžvalga, savi signalai vandenyje, ženkleliai ir serijos, pirtis ir kontrastas, paprastas režimas su pirštinėmis, laiko pasiūlymas ir ciferblato komplikacijos.</p>
+            <p class="pro-spotlight-unlock">7 dienos nemokamai, paskui vienkartiniai 4,99 USD per <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Ką atveria „Pro“</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-lt.mp4" poster="../assets/video/dip-loop-lt.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animacija: Cold Dip „Garmin“ laikrodyje — ant kranto, vandenyje, po išėjimo, savijauta ir išsaugojimas"></video>
@@ -369,45 +390,81 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Platformos</p>
-        <p class="platforms-lead">Cold Dip jau veikia „Garmin“ laikrodžiuose. „Amazfit“ (Zepp OS) versija jau pasiekiama „Zepp App Store“. „Wear OS“ jau pasiekiama, su 7 dienų nemokamu bandymu. „Apple Watch“ pasiekiamas „App Store“ už ES ribų, ES – netrukus. „Huawei“ vis dar rengiama.</p>
+        <p class="platforms-lead">„Garmin“ nemokama 130+ „Connect IQ“ laikrodžių. „Wear OS“ ir „Amazfit“ jau yra. „Apple Watch“ yra „App Store“ už ES ribų, ES – netrukus. „Suunto“ ir „Huawei“ planuojami.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Jau prieinama</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ laikrodžių · Connect IQ</span></span>
+              <span class="platforms-status">Nemokama</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Jau pasiekiama „Zepp App Store“</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Netrukus</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-lt">
               <span class="badge-new platforms-ribbon">NAUJA</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Jau prieinama</span>
+              <span class="platforms-status">Prieinama</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-lt.png" alt="Gaukite „Google Play“" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Prieinama</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-lt">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">„App Store“ už ES ribų. ES – netrukus.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">„App Store“ už ES ribų</span></span>
+              <span class="platforms-status">ES netrukus</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-lt.svg" alt="Atsisiųsti iš „App Store“" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto ir Huawei <span class="platforms-note">Pranešti man</span></span>
+              <span class="platforms-status">Planuojama</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Ar veikia jūsų laikrodyje?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Palaikomas"
+      data-i18n-pending="Netrukus"
+      data-i18n-copy="Kopijuoti"
+      data-i18n-copied="Nukopijuota"
+      data-i18n-gmail="Rašyti per Gmail"
+      data-i18n-more="Dar {n} rezultatai — įrašykite daugiau, kad sąrašas sutrumpėtų."
+      data-i18n-not-found="Šio modelio palaikomų sąraše nėra."
+      data-i18n-not-found-body="Cold Dip veikia tik „Garmin“ laikrodžiuose su „Connect IQ 3.0“ ar naujesne versija."
+      data-i18n-legacy="Tai senesnis laikrodis su „Connect IQ 1.x“ arba „2.x“, todėl Cold Dip jame neveiks. Jam trūksta programai reikalingų funkcijų ir atminties."
+      data-i18n-ask="Paklauskite, ar jūsų modelį galima pridėti"
+      data-i18n-ask-subject="Cold Dip – ar šis laikrodis palaikomas?"
+      data-i18n-empty="Pradėkite rašyti modelio pavadinimą ir pamatysite, ar jis palaikomas."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Tik nemokama programa">
+      <div class="wrap">
+        <h2 class="sec-title">Ar veikia jūsų laikrodyje?</h2>
+        <p class="sec-lead">Ieškokite savo modelio. Sąrašas atitinka 133 „Cold Dip“ laikrodžius.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Laikrodžio modelis</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="pvz. Venu 2 Plus arba Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Labai seni „Connect IQ 1.x“ laikrodžiai, pvz. Forerunner 920XT, nepalaikomi. „Pro“ reikia naujesnio laikrodžio — ieškokite savo modelio, ar jis įtrauktas.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Kitos autoriaus programėlės">
       <div class="wrap">
@@ -472,7 +529,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Išsaugota kaip atskira veikla</h3>
-            <p>Viskas „Garmin Connect“ išsaugoma kaip atskira veikla, ne kaip plaukimas.</p>
+            <p>Viskas „Garmin Connect“ išsaugoma kaip atskira veikla, ne kaip plaukimas. Jei „Garmin Connect“ susietas su „Strava“, maudynės sinchronizuojasi ir ten, su laiku, pulsu ir GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,213 +547,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Rodyti visus žingsnius">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Kaip naudotis</h2>
-        <p class="sec-lead">Keli dalykai, kurių žmonės dažnai klausia įdiegę.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-lt.mp4" poster="../assets/video/howto-lt.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Vaizdo įrašas: Cold Dip „Garmin“ laikrodyje nuo pradžios iki išsaugotos veiklos"></video>
-            <figcaption>Įrašyta „Garmin“ simuliatoriuje (Venu 2 Plus), laikas pagreitintas.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Pažiūrėkite per 1 minutę</h3>
-            <ol>
-            <li>Ant kranto atidarykite Cold Dip. Nustatykite vandens temperatūrą − / + ir paspauskite PRADĖTI (viršutinis mygtukas).</li>
-            <li><b>Ant kranto</b>: laikmatis eina, kol ruošiatės. Paspauskite viršutinį mygtuką eidami į vandenį.</li>
-            <li><b>Vandenyje</b>: laikas vandenyje, laikas iki atskaitos taško, pulsas ir vandens temperatūra. Paspauskite viršutinį mygtuką išeidami.</li>
-            <li>Mygtukas Atgal sesijos metu atveria įprastą meniu.</li>
-            <li><b>Po išėjimo</b>: laikas nuo išėjimo ir afterdrop (šilimo) atgalinis laikmatis. Viršutinis mygtukas → <b>Baigti</b>.</li>
-            <li><b>Savijauta</b>: viršutinis mygtukas keičia įvertinimą, apatinis = Gerai.</li>
-            <li><b>Santrauka</b> → <b>Išsaugoti</b>. Veikla pateks į „Garmin Connect“.</li>
-            <li>Parinktys: pradžios ekrane bakstelėkite ekrano viršų arba palaikykite meniu mygtuką → <b>Meniu</b>: Profilis, Kontrolinis sąrašas, Vibracija ir garsas, Tikslo nuostatos.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Kaip įdiegti?</h3></summary>
-            <p class="answer">„Garmin“ diekite iš telefono „Connect IQ Store“ programos. „Wear OS“ yra „Google Play“, su 7 dienų nemokamu bandymu. „Apple Watch“ pasiekiamas „<a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-lt">App Store</a>“ už ES ribų, ES – netrukus. Laikrodyje Cold Dip rasite veiklų / programų sąraše.</p>
-          </details>
-          <details>
-            <summary><h3>Kaip nustatyti vandens temperatūrą?</h3></summary>
-            <p class="answer">Profile „Eketė“ pradžios ekrane naudokite mygtukus − / +. Kituose profiliuose nustatykite iš meniu: „Rankinė vandens temp.“ Jei vandenyje matote „--°C“, temperatūra dar nenustatyta.</p>
-          </details>
-          <details>
-            <summary><h3>Kur mano duomenys „Garmin Connect“?</h3></summary>
-            <p class="answer">Atidarykite veiklą, eikite į skirtuką „Statistika“ ir slinkite iki skyriaus „Connect IQ“. Ten yra pulsas, vandens temperatūra, orai, savijauta ir etapų laikai. Apžvalgos langelių vaizdą nustato „Garmin“ — programa jų pakeisti negali.</p>
-          </details>
-          <details>
-            <summary><h3>Ar laikrodis matuoja kūno temperatūrą?</h3></summary>
-            <p class="answer">Ne. Laikrodis negali matuoti kūno temperatūros. Jutiklis skaito paties laikrodžio temperatūrą, kurią veikia oda ir oras. Cold Dip vandens temperatūrą įvedate ranka.</p>
-          </details>
-          <details>
-            <summary><h3>O kaip dėl kalorijų?</h3></summary>
-            <p class="answer">Kalorijas laikrodis apytiksliai skaičiuoja iš pulso, ne Cold Dip.</p>
-          </details>
-          <details>
-            <summary><h3>Ar veikia be telefono?</h3></summary>
-            <p class="answer">Taip. Įrašymas vyksta laikrodyje, tad telefonas gali likti krepšyje. Be telefono prarandate tik orus, nes jie ateina iš „Garmin“ orų telefone. Veikla sinchronizuojama su „Garmin Connect“, kai laikrodis kitą kartą prisijungs prie telefono. Telefono reikia programai įdiegti ir „Pro“ atrakinti.</p>
-          </details>
-          <details>
-            <summary><h3>Kaip matuojama vandens temperatūra?</h3></summary>
-            <p class="answer">Laikrodis pats vandens temperatūros išmatuoti negali — įmontuotas jutiklis skaito laikrodį, kurį šildo oda ir oras. Cold Dip vandens temperatūrą nustatote − / + (arba meniu), o išėjus programa jos paklausia. Jei turite susietą „Garmin Tempe“ jutiklį, programa naudoja jo rodmenį. Laikrodžio jutiklis ir oro temperatūra niekada nepateikiami kaip vandens temperatūra.</p>
-          </details>
-          <details>
-            <summary><h3>Ką duoda „Pro“?</h3></summary>
-            <p class="answer">„Pro“ yra pasirenkama, o programa lieka nemokama. „Pro“ prideda sauną, šaltą dušą, vedamą kontrastą ir kvėpavimo paruošimą, savus signalus, sezono statistiką, visų laikų ir sezono rekordus (šalčiausias vanduo, ilgiausios maudynės), ženklelius ir dienų serijas, papildomus ekranus ir temas, pirštinėms tinkamą paprastą režimą, laiko užuominą pagal vandens temperatūrą (užuomina, niekada ne riba) ir pulso diagramą. Kaina – vienkartiniai 4,99 USD po 7 dienų nemokamo bandymo. <a href="#pro">Visos „Pro“ funkcijos</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Kaip veikia KiezelPay atrakinimo kodas?</h3></summary>
-            <p class="answer">Mokėjimai eina per KiezelPay. Kai norite pasilikti „Pro“, laikrodis rodo 6 skaitmenų kodą. Įveskite jį <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (mokamiems ciferblatams: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) ir sumokėkite vieną kartą. Laikykite telefoną netoliese su įjungtu „Garmin Connect“ ir „Bluetooth“ — laikrodis atrakinamas per tą ryšį, paprastai per 5 minutes.</p>
-          </details>
-          <details>
-            <summary><h3>Kaip nusipirkti „Pro“?</h3></summary>
-            <p class="answer">Atidarykite Cold Dip laikrodyje ir pasirinkite „Pro“ profilį arba atidarykite „Pro“ meniu. Laikrodyje pasirodo 6 skaitmenų kodas. Įveskite jį <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ir sumokėkite kortele arba per „PayPal“ — vienkartinis 4,99 USD mokėjimas (plius PVM, jei taikoma). Laikykite telefoną netoliese, su „Garmin Connect“ ir „Bluetooth“: „Pro“ atrakina šis ryšys, paprastai per kelias minutes. Pirmiausia „Pro“ galite 7 dienas išbandyti nemokamai.</p>
-          </details>
-          <details>
-            <summary><h3>Kurie laikrodžiai palaikomi?</h3></summary>
-            <p class="answer">Daugiau kaip 130 „Garmin“ laikrodžių su „Connect IQ“: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover ir daugiau. „Pro“ reikia „Connect IQ 4“ ar naujesnės. Labai seni modeliai, pvz. Forerunner 920XT, nepalaikomi. <a href="#watches">Patikrinkite modelį</a>.</p>
-          </details>
-          <details>
-            <summary><h3>O kaip dėl „Amazfit“, „Huawei“, „Wear OS“ ir „Apple Watch“?</h3></summary>
-            <p class="answer">Versija „Amazfit“ (Zepp OS) jau pasiekiama „Zepp App Store“ — atidarykite „Zepp“ programėlę, eikite į „App Store“ ir ieškokite „Cold Dip“. „Wear OS“ (Samsung Galaxy Watch, Pixel Watch) yra „<a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>“, su 7 dienų nemokamu bandymu. „Apple Watch“ pasiekiamas „<a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-lt">App Store</a>“ už ES ribų, ES – netrukus. „Huawei“ vis dar rengiama — datos dar nėra. <a href="#notify">Gaukite pranešimą</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Palaikomas"
-      data-i18n-pending="Netrukus"
-      data-i18n-copy="Kopijuoti"
-      data-i18n-copied="Nukopijuota"
-      data-i18n-gmail="Rašyti per Gmail"
-      data-i18n-more="Dar {n} rezultatai — įrašykite daugiau, kad sąrašas sutrumpėtų."
-      data-i18n-not-found="Šio modelio palaikomų sąraše nėra."
-      data-i18n-not-found-body="Cold Dip veikia tik „Garmin“ laikrodžiuose su „Connect IQ 3.0“ ar naujesne versija."
-      data-i18n-legacy="Tai senesnis laikrodis su „Connect IQ 1.x“ arba „2.x“, todėl Cold Dip jame neveiks. Jam trūksta programai reikalingų funkcijų ir atminties."
-      data-i18n-ask="Paklauskite, ar jūsų modelį galima pridėti"
-      data-i18n-ask-subject="Cold Dip – ar šis laikrodis palaikomas?"
-      data-i18n-empty="Pradėkite rašyti modelio pavadinimą ir pamatysite, ar jis palaikomas."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Tik nemokama programa">
-      <div class="wrap">
-        <h2 class="sec-title">Ar veikia jūsų laikrodyje?</h2>
-        <p class="sec-lead">Ieškokite savo modelio. Sąrašas atitinka 133 „Cold Dip“ laikrodžius.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Laikrodžio modelis</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="pvz. Venu 2 Plus arba Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Labai seni „Connect IQ 1.x“ laikrodžiai, pvz. Forerunner 920XT, nepalaikomi. „Pro“ reikia naujesnio laikrodžio — ieškokite savo modelio, ar jis įtrauktas.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Ką sako žiemos maudynių entuziastai</h2>
-        <p class="sec-lead">Vidutinis įvertinimas 4,3 ★ iš 38 atsiliepimų „Connect IQ Store“ ir 1000+ atsisiuntimų.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p>„Super, pirmosios maudynės su programa įvyko, veikia! Būtent to ir reikėjo! Ačiū“ <small>(Išversta iš lenkų kalbos)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p>„Puiki programa. Išbandyta žiemos maudynėse. Viskas veikia gerai“ <small>(Išversta iš lenkų kalbos)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p>„Veikia ir senesniame Garmin — dideli plojimai kūrėjui“ <small>(Išversta iš lenkų kalbos)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p>„Puikus dalykas!💙“ <small>(Išversta iš lenkų kalbos)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Visos apžvalgos „Connect IQ“</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Laikrodyje</h2>
-        <p class="sec-lead">Vienos maudynės nuo pradžios iki išsaugojimo — tikri ekranai iš „Garmin“ simuliatoriaus.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-lt.mp4" poster="../assets/video/dip-loop-lt.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animacija: Cold Dip „Garmin“ laikrodyje — ant kranto, vandenyje, po išėjimo, savijauta ir išsaugojimas"></video>
-            <figcaption>Tikras „Garmin“ simuliatoriaus įrašas (Venu 2 Plus), laikas pagreitintas.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/lt/venu/start.webp" width="720" height="720" alt="Pradžios ekranas: GPS, orai ir vandens temperatūra prieš įeinant" loading="lazy" decoding="async">
-            <figcaption>Prieš įeinant</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/lt/venu/water.webp" width="720" height="720" alt="Vandenyje: laikas ir pulsas" loading="lazy" decoding="async">
-            <figcaption>Vandenyje</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/lt/venu/after.webp" width="720" height="720" alt="Išėjus: santrauka ir savijauta" loading="lazy" decoding="async">
-            <figcaption>Išėjus</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Daugiau saugumo patarimų">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Būkite saugūs</h2>
-          <p class="sec-lead">Šaltas vanduo yra rimtas dalykas. Tai bendri saugumo priminimai, ne medicininė konsultacija. Jūs sprendžiate, kada eiti ir kada išeiti.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Niekada neikite vieni</h3>
-              <p>Visada eikite su kuo nors, kas galėtų padėti ištikus bėdai, arba pasirūpinkite, kad jus stebėtų kas nors ant kranto.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Duokite kūnui laiko</h3>
-              <p>Jei šaltas vanduo jums nauja, pripraskite palaipsniui, o ne pradėkite ilgomis maudynėmis labai šaltame vandenyje.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Pirmąsias maudynes laikykite trumpas</h3>
-              <p>Daugelis pradeda trumpai vandenyje ir ilgina pamažu. Nėra laiko, kurį „privalote“ išlaikyti.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Išeikite, kai pajuntate</h3>
-              <p>Išeikite iš vandens, vos pajutę, kad laikas — stiprus drebėjimas, skausmas, tirpimas, sumišimas ar tiesiog jausmas, kad gana. Cold Dip niekada nesako išeiti ir niekada nenustato tikslo, kurį reikia įveikti. Paskutinis laikas – tik atskaita.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Po to sušilkite</h3>
-              <p>Išėję kuo greičiau nusisausinkite ir sušilkite. Šiltus drabužius pasiruoškite prieš įeidami.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Išėjus branduolio temperatūra dar kurį laiką gali kristi, kol vėsesnis kraujas grįžta iš odos ir galūnių. Tai dažnai vadinama afterdrop. Šilkite toliau, neskubėkite ir palaukite, kol gerai jausitės, prieš vairuodami ar važiuodami dviračiu.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Ne medicinos priemonė</h3>
-              <p>Cold Dip yra įrašymo programa, ne medicinos priemonė, ir neduoda medicininių patarimų. Ji negali pasakyti, ar jums saugu eiti į šaltą vandenį. Jei turite sveikatos sutrikimų, esate nėščia arba abejojate, pirmiausia pasitarkite su specialistu.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Rodyti visas „Pro“ funkcijas ir palyginimą">
+<section id="pro" class="pro-band" data-mfold="Rodyti visas „Pro“ funkcijas ir palyginimą">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Netrukus „Connect IQ Store“</span>
@@ -872,6 +723,200 @@
         <p class="pro-disclaimer">Laiko užuomina nėra medicininė konsultacija ir nereiškia, kad sesija saugi. Šaltas vanduo ir sauna kelia riziką. Pasitarkite su gydytoju, niekada neikite vieni ir vadovaukitės savo nuovoka. Visą laiką sprendžiate jūs.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Rodyti visus žingsnius">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Kaip naudotis</h2>
+        <p class="sec-lead">Keli dalykai, kurių žmonės dažnai klausia įdiegę.</p>
+        <div class="quick-start">
+          <h3>Pirmos maudynės per 4 žingsnius</h3>
+          <ol class="quick-steps">
+            <li><b>Atidarykite</b> Cold Dip laikrodžio veiklų sąraše.</li>
+            <li><b>Nustatykite vandens temperatūrą</b> prieš įeinant arba po to. Oro temperatūra ateina iš telefono.</li>
+            <li><b>Paspauskite START</b>, kai einate į vandenį. Programa seka laiką, pulsą ir signalus.</li>
+            <li><b>Paspauskite STOP ir Išsaugoti</b>, kai išeinate. Maudynės pačios keliauja į „Garmin Connect“, o į „Strava“ — jei „Garmin Connect“ su ja sujungtas.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-lt.mp4" poster="../assets/video/howto-lt.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Vaizdo įrašas: Cold Dip „Garmin“ laikrodyje nuo pradžios iki išsaugotos veiklos"></video>
+            <figcaption>Įrašyta „Garmin“ simuliatoriuje (Venu 2 Plus), laikas pagreitintas.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Pažiūrėkite per 1 minutę</h3>
+            <ol>
+            <li>Ant kranto atidarykite Cold Dip. Nustatykite vandens temperatūrą − / + ir paspauskite PRADĖTI (viršutinis mygtukas).</li>
+            <li><b>Ant kranto</b>: laikmatis eina, kol ruošiatės. Paspauskite viršutinį mygtuką eidami į vandenį.</li>
+            <li><b>Vandenyje</b>: laikas vandenyje, laikas iki atskaitos taško, pulsas ir vandens temperatūra. Paspauskite viršutinį mygtuką išeidami.</li>
+            <li>Mygtukas Atgal sesijos metu atveria įprastą meniu.</li>
+            <li><b>Po išėjimo</b>: laikas nuo išėjimo ir afterdrop (šilimo) atgalinis laikmatis. Viršutinis mygtukas → <b>Baigti</b>.</li>
+            <li><b>Savijauta</b>: viršutinis mygtukas keičia įvertinimą, apatinis = Gerai.</li>
+            <li><b>Santrauka</b> → <b>Išsaugoti</b>. Veikla pateks į „Garmin Connect“. Jei „Garmin Connect“ sujungtas su „Strava“, ji sinchronizuojasi ir ten.</li>
+            <li>Parinktys: pradžios ekrane bakstelėkite ekrano viršų arba palaikykite meniu mygtuką → <b>Meniu</b>: Profilis, Kontrolinis sąrašas, Vibracija ir garsas, Tikslo nuostatos.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Kaip įdiegti?</h3></summary>
+            <p class="answer">„Garmin“ diekite iš telefono „Connect IQ Store“ programos. „Wear OS“ yra „Google Play“, su 7 dienų nemokamu bandymu. „Apple Watch“ pasiekiamas „<a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-lt">App Store</a>“ už ES ribų, ES – netrukus. Laikrodyje Cold Dip rasite veiklų / programų sąraše.</p>
+          </details>
+          <details>
+            <summary><h3>Kaip nustatyti vandens temperatūrą?</h3></summary>
+            <p class="answer">Profile „Eketė“ pradžios ekrane naudokite mygtukus − / +. Kituose profiliuose nustatykite iš meniu: „Rankinė vandens temp.“ Jei vandenyje matote „--°C“, temperatūra dar nenustatyta.</p>
+          </details>
+          <details>
+            <summary><h3>Kur mano duomenys „Garmin Connect“?</h3></summary>
+            <p class="answer">Atidarykite veiklą, eikite į skirtuką „Statistika“ ir slinkite iki skyriaus „Connect IQ“. Ten yra pulsas, vandens temperatūra, orai, savijauta ir etapų laikai. Apžvalgos langelių vaizdą nustato „Garmin“ — programa jų pakeisti negali. Jei „Garmin Connect“ sujungtas su „Strava“, ta pati veikla automatiškai sinchronizuojasi su „Strava“.</p>
+          </details>
+          <details>
+            <summary><h3>Ar veikia su „Strava“?</h3></summary>
+            <p class="answer">Taip, „Garmin“. Cold Dip kiekvieną kartą išsaugo kaip įprastą veiklą „Garmin Connect“. Jei „Garmin Connect“ sujungtas su „Strava“, kiekvienos maudynės pačios sinchronizuojasi su „Strava“, su laiku, pulsu ir GPS. Cold Dip pats prie „Strava“ nesijungia. Jis naudoja ryšį, kurį jau nustatėte tarp „Garmin Connect“ ir „Strava“.</p>
+          </details>
+          <details>
+            <summary><h3>Ar laikrodis matuoja kūno temperatūrą?</h3></summary>
+            <p class="answer">Ne. Laikrodis negali matuoti kūno temperatūros. Jutiklis skaito paties laikrodžio temperatūrą, kurią veikia oda ir oras. Cold Dip vandens temperatūrą įvedate ranka.</p>
+          </details>
+          <details>
+            <summary><h3>O kaip dėl kalorijų?</h3></summary>
+            <p class="answer">Kalorijas laikrodis apytiksliai skaičiuoja iš pulso, ne Cold Dip.</p>
+          </details>
+          <details>
+            <summary><h3>Ar veikia be telefono?</h3></summary>
+            <p class="answer">Taip. Įrašymas vyksta laikrodyje, tad telefonas gali likti krepšyje. Be telefono prarandate tik orus, nes jie ateina iš „Garmin“ orų telefone. Veikla sinchronizuojama su „Garmin Connect“, kai laikrodis kitą kartą prisijungs prie telefono. Telefono reikia programai įdiegti ir „Pro“ atrakinti. Jei „Garmin Connect“ sujungtas su „Strava“, maudynės keliauja ir ten.</p>
+          </details>
+          <details>
+            <summary><h3>Kaip matuojama vandens temperatūra?</h3></summary>
+            <p class="answer">Laikrodis pats vandens temperatūros išmatuoti negali — įmontuotas jutiklis skaito laikrodį, kurį šildo oda ir oras. Cold Dip vandens temperatūrą nustatote − / + (arba meniu), o išėjus programa jos paklausia. Jei turite susietą „Garmin Tempe“ jutiklį, programa naudoja jo rodmenį. Laikrodžio jutiklis ir oro temperatūra niekada nepateikiami kaip vandens temperatūra.</p>
+          </details>
+          <details>
+            <summary><h3>Ką duoda „Pro“?</h3></summary>
+            <p class="answer">„Pro“ yra pasirenkama, o programa lieka nemokama. „Pro“ prideda sauną, šaltą dušą, vedamą kontrastą ir kvėpavimo paruošimą, savus signalus, sezono statistiką, visų laikų ir sezono rekordus (šalčiausias vanduo, ilgiausios maudynės), ženklelius ir dienų serijas, papildomus ekranus ir temas, pirštinėms tinkamą paprastą režimą, laiko užuominą pagal vandens temperatūrą (užuomina, niekada ne riba) ir pulso diagramą. Kaina – vienkartiniai 4,99 USD po 7 dienų nemokamo bandymo. <a href="#pro">Visos „Pro“ funkcijos</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Kaip veikia KiezelPay atrakinimo kodas?</h3></summary>
+            <p class="answer">Mokėjimai eina per KiezelPay. Kai norite pasilikti „Pro“, laikrodis rodo 6 skaitmenų kodą. Įveskite jį <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (mokamiems ciferblatams: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) ir sumokėkite vieną kartą. Laikykite telefoną netoliese su įjungtu „Garmin Connect“ ir „Bluetooth“ — laikrodis atrakinamas per tą ryšį, paprastai per 5 minutes.</p>
+          </details>
+          <details>
+            <summary><h3>Kaip nusipirkti „Pro“?</h3></summary>
+            <p class="answer">Atidarykite Cold Dip laikrodyje ir pasirinkite „Pro“ profilį arba atidarykite „Pro“ meniu. Laikrodyje pasirodo 6 skaitmenų kodas. Įveskite jį <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> ir sumokėkite kortele arba per „PayPal“ — vienkartinis 4,99 USD mokėjimas (plius PVM, jei taikoma). Laikykite telefoną netoliese, su „Garmin Connect“ ir „Bluetooth“: „Pro“ atrakina šis ryšys, paprastai per kelias minutes. Pirmiausia „Pro“ galite 7 dienas išbandyti nemokamai.</p>
+          </details>
+          <details>
+            <summary><h3>Kurie laikrodžiai palaikomi?</h3></summary>
+            <p class="answer">Daugiau kaip 130 „Garmin“ laikrodžių su „Connect IQ“: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover ir daugiau. „Pro“ reikia „Connect IQ 4“ ar naujesnės. Labai seni modeliai, pvz. Forerunner 920XT, nepalaikomi. <a href="#watches">Patikrinkite modelį</a>.</p>
+          </details>
+          <details>
+            <summary><h3>O kaip dėl „Amazfit“, „Huawei“, „Wear OS“ ir „Apple Watch“?</h3></summary>
+            <p class="answer">Versija „Amazfit“ (Zepp OS) jau pasiekiama „Zepp App Store“ — atidarykite „Zepp“ programėlę, eikite į „App Store“ ir ieškokite „Cold Dip“. „Wear OS“ (Samsung Galaxy Watch, Pixel Watch) yra „<a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>“, su 7 dienų nemokamu bandymu. „Apple Watch“ pasiekiamas „<a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-lt">App Store</a>“ už ES ribų, ES – netrukus. „Huawei“ vis dar rengiama — datos dar nėra. <a href="#notify">Gaukite pranešimą</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Ką sako žiemos maudynių entuziastai</h2>
+        <p class="sec-lead">Vidutinis įvertinimas 4,3 ★ iš 38 atsiliepimų „Connect IQ Store“ ir 1000+ atsisiuntimų.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p>„Super, pirmosios maudynės su programa įvyko, veikia! Būtent to ir reikėjo! Ačiū“ <small>(Išversta iš lenkų kalbos)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p>„Puiki programa. Išbandyta žiemos maudynėse. Viskas veikia gerai“ <small>(Išversta iš lenkų kalbos)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p>„Veikia ir senesniame Garmin — dideli plojimai kūrėjui“ <small>(Išversta iš lenkų kalbos)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p>„Puikus dalykas!💙“ <small>(Išversta iš lenkų kalbos)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Visos apžvalgos „Connect IQ“</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Laikrodyje</h2>
+        <p class="sec-lead">Vienos maudynės nuo pradžios iki išsaugojimo — tikri ekranai iš „Garmin“ simuliatoriaus.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-lt.mp4" poster="../assets/video/dip-loop-lt.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animacija: Cold Dip „Garmin“ laikrodyje — ant kranto, vandenyje, po išėjimo, savijauta ir išsaugojimas"></video>
+            <figcaption>Tikras „Garmin“ simuliatoriaus įrašas (Venu 2 Plus), laikas pagreitintas.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/lt/venu/start.webp" width="720" height="720" alt="Pradžios ekranas: GPS, orai ir vandens temperatūra prieš įeinant" loading="lazy" decoding="async">
+            <figcaption>Prieš įeinant</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/lt/venu/water.webp" width="720" height="720" alt="Vandenyje: laikas ir pulsas" loading="lazy" decoding="async">
+            <figcaption>Vandenyje</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/lt/venu/after.webp" width="720" height="720" alt="Išėjus: santrauka ir savijauta" loading="lazy" decoding="async">
+            <figcaption>Išėjus</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Daugiau saugumo patarimų">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Būkite saugūs</h2>
+          <p class="sec-lead">Šaltas vanduo yra rimtas dalykas. Tai bendri saugumo priminimai, ne medicininė konsultacija. Jūs sprendžiate, kada eiti ir kada išeiti.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Niekada neikite vieni</h3>
+              <p>Visada eikite su kuo nors, kas galėtų padėti ištikus bėdai, arba pasirūpinkite, kad jus stebėtų kas nors ant kranto.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Duokite kūnui laiko</h3>
+              <p>Jei šaltas vanduo jums nauja, pripraskite palaipsniui, o ne pradėkite ilgomis maudynėmis labai šaltame vandenyje.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Pirmąsias maudynes laikykite trumpas</h3>
+              <p>Daugelis pradeda trumpai vandenyje ir ilgina pamažu. Nėra laiko, kurį „privalote“ išlaikyti.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Išeikite, kai pajuntate</h3>
+              <p>Išeikite iš vandens, vos pajutę, kad laikas — stiprus drebėjimas, skausmas, tirpimas, sumišimas ar tiesiog jausmas, kad gana. Cold Dip niekada nesako išeiti ir niekada nenustato tikslo, kurį reikia įveikti. Paskutinis laikas – tik atskaita.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Po to sušilkite</h3>
+              <p>Išėję kuo greičiau nusisausinkite ir sušilkite. Šiltus drabužius pasiruoškite prieš įeidami.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Išėjus branduolio temperatūra dar kurį laiką gali kristi, kol vėsesnis kraujas grįžta iš odos ir galūnių. Tai dažnai vadinama afterdrop. Šilkite toliau, neskubėkite ir palaukite, kol gerai jausitės, prieš vairuodami ar važiuodami dviračiu.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ne medicinos priemonė</h3>
+              <p>Cold Dip yra įrašymo programa, ne medicinos priemonė, ir neduoda medicininių patarimų. Ji negali pasakyti, ar jums saugu eiti į šaltą vandenį. Jei turite sveikatos sutrikimų, esate nėščia arba abejojate, pirmiausia pasitarkite su specialistu.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1207,9 +1252,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Dabartinė versija</span>
             </div>
-            <p>Rangai nemokami ir skirti tik smagumui — niekas su niekuo nevaržosi: Pingvinas (1), Ruonis (5, 7 „Pro“ dienos nemokamai), Partizanas vėplys (15, kodas ciferblatui „Mors Komandos 2026/2027“), Veteranas vėplys (30, −30 % „Mors Level“ / „Dip Goals“, kodai netrukus) ir Legendinis vėplys (50, kodas auksiniam ciferblatui pasirinktinai: „Mors Legenda Król 2026/2027“ arba „Mors Legenda Posejdon 2026/2027“). Skaičiuojamos daugiausiai vienerios maudynės per dieną (sezonas rugsėjo 1 – gegužės 31), o tik saunos sesija nesiskaito. Tai trys atskiri sezoniniai ciferblatai, netrukus „Connect IQ“ parduotuvėje, diegiami nemokamai: uždirbkite juos rangu Cold Dip. Jie neįeina į 5,99 / 7,99 USD rinkinius, o nauji ciferblatai ateina kiekvieną sezoną.</p>
+            <p>Vandens temperatūrą dabar galima nustatyti žemiau 0°C. Laiko matavimas, pulsas ir išsaugojimas į „Garmin Connect“ lieka nemokami.</p>
             <p>Visi rekordai — šalčiausias vanduo ir ilgiausios maudynės, visų laikų ir šį sezoną — dabar priklauso „Pro“. Jie visiems ir toliau saugomi, o nemokama programa rodo „Naujas rekordas! Žr. „Pro““. Po trečiųjų maudynių vieną kartą pasirodo prašymas įvertinti. Laiko matavimas, pulsas ir išsaugojimas į „Garmin Connect“ lieka nemokami. Senesniuose ir nespalvotuose laikrodžiuose be „Pro“ rekordai lieka nemokami.</p>
-            <p>Vandens temperatūrą dabar galima nustatyti žemiau 0°C.</p>
+            <p>Rangai nemokami ir skirti tik smagumui — niekas su niekuo nevaržosi: Pingvinas (1), Ruonis (5, 7 „Pro“ dienos nemokamai), Partizanas vėplys (15, kodas ciferblatui „Mors Komandos 2026/2027“), Veteranas vėplys (30, −30 % „Mors Level“ / „Dip Goals“, kodai netrukus) ir Legendinis vėplys (50, kodas auksiniam ciferblatui pasirinktinai: „Mors Legenda Król 2026/2027“ arba „Mors Legenda Posejdon 2026/2027“). Skaičiuojamos daugiausiai vienerios maudynės per dieną (sezonas rugsėjo 1 – gegužės 31), o tik saunos sesija nesiskaito. Tai trys atskiri sezoniniai ciferblatai, netrukus „Connect IQ“ parduotuvėje, diegiami nemokamai: uždirbkite juos rangu Cold Dip. Jie neįeina į 5,99 / 7,99 USD rinkinius, o nauji ciferblatai ateina kiekvieną sezoną.</p>
           </li>
           <li>
             <div class="ch-head">

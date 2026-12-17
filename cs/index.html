@@ -162,7 +162,8 @@
     "Počasí z telefonu",
     "GPS mapa místa koupání",
     "Pocit, 1–5",
-    "Vlastní aktivita, ne plavání"
+    "Vlastní aktivita, ne plavání",
+    "Synchronizace se Stravou přes Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Kde jsou moje data v Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Otevřete aktivitu, přejděte na kartu „Statistiky“ a sjeďte do sekce „Connect IQ“. Tam je tep, teplota vody, počasí, pocit a časy fází. Dlaždice na obrazovce „Přehled“ nastavuje sám Garmin — aplikace je změnit nedokáže."
+        "text": "Otevřete aktivitu, přejděte na kartu „Statistiky“ a sjeďte do sekce „Connect IQ“. Tam je tep, teplota vody, počasí, pocit a časy fází. Dlaždice na obrazovce „Přehled“ nastavuje sám Garmin — aplikace je změnit nedokáže. Pokud je Garmin Connect propojený se Stravou, stejná aktivita se do Stravy synchronizuje automaticky."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Funguje to s aplikací Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ano, na Garminu. Cold Dip uloží každou relaci jako běžnou aktivitu do Garmin Connect. Pokud je Garmin Connect propojený se Stravou, každé otužování se do Stravy synchronizuje samo, s časem, tepem a GPS. Cold Dip se se Stravou sám nespojuje. Použije propojení, které už máš mezi Garmin Connect a Stravou."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Funguje bez telefonu?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ano. Záznam běží v hodinkách, telefon může zůstat v tašce. Bez telefonu nebude jen počasí, protože pochází z počasí Garmin v telefonu. Aktivita se synchronizuje do Garmin Connect, jakmile se hodinky znovu spojí s telefonem. Telefon potřebuješ k instalaci a k odemčení Pro."
+        "text": "Ano. Záznam běží v hodinkách, telefon může zůstat v tašce. Bez telefonu nebude jen počasí, protože pochází z počasí Garmin v telefonu. Aktivita se synchronizuje do Garmin Connect, jakmile se hodinky znovu spojí s telefonem. Telefon potřebuješ k instalaci a k odemčení Pro. Pokud je Garmin Connect propojený se Stravou, ponor jde i tam."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">NOVINKA</span>
           <span>Cold Dip je už na Wear OS</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Co je nového</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Stáhnout zdarma</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Zobrazit ciferníky</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Na této stránce">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Poběží na vašich hodinkách?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Co je nového</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Přehled sezóny, vlastní alarmy ve vodě, odznaky a série, sauna a kontrast, jednoduchý režim do rukavic, nápověda času a komplikace na ciferníku.</p>
+            <p class="pro-spotlight-unlock">7 dní zdarma, potom jednorázově 4,99 USD přes <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Co Pro umí</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animace: Cold Dip na hodinkách Garmin — na břehu, ve vodě, po výstupu, pocit a uložení"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Systémy</p>
-        <p class="platforms-lead">Aplikaci si teď můžete stáhnout na hodinky Garmin. Verze pro Amazfit (Zepp OS) je už dostupná v Zepp App Store. Wear OS už je dostupné, se 7 dny zdarma na vyzkoušení. Apple Watch je v App Store mimo EU, v EU brzy. Huawei se stále připravuje.</p>
+        <p class="platforms-lead">Garmin je zdarma na 130+ hodinkách s Connect IQ. Wear OS a Amazfit jsou dostupné. Apple Watch je v App Store mimo EU a v EU brzy. Suunto a Huawei jsou v plánu.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Dostupné nyní</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ hodinek · Connect IQ</span></span>
+              <span class="platforms-status">Zdarma</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Dostupné nyní v Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Brzy</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-cs">
               <span class="badge-new platforms-ribbon">NOVINKA</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Dostupné nyní</span>
+              <span class="platforms-status">Dostupné</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-cs.png" alt="Teď na Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Dostupné</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-cs">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">V App Store mimo EU. V EU brzy.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store mimo EU</span></span>
+              <span class="platforms-status">V EU brzy</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-cs.svg" alt="Stáhnout v App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto a Huawei <span class="platforms-note">Dej vědět</span></span>
+              <span class="platforms-status">V plánu</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Poběží na vašich hodinkách?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Podporováno"
+      data-i18n-copy="Kopírovat"
+      data-i18n-copied="Zkopírováno"
+      data-i18n-gmail="Napsat přes Gmail"
+      data-i18n-more="Ještě {n} shod — napište trochu víc, abyste seznam zúžili."
+      data-i18n-not-found="Tento model v seznamu podporovaných není."
+      data-i18n-not-found-body="Cold Dip běží jen na hodinkách Garmin s Connect IQ 3.0 nebo novějším."
+      data-i18n-legacy="Tohle jsou starší hodinky s Connect IQ 1.x nebo 2.x, proto na nich Cold Dip nemůže běžet. Chybí jim funkce, které aplikace potřebuje, a také nemají dost paměti."
+      data-i18n-ask="Zeptat se, zda lze váš model přidat"
+      data-i18n-ask-subject="Cold Dip – jsou tyto hodinky podporované?"
+      data-i18n-empty="Začněte psát název modelu a zjistíte, zda je podporován."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Jen bezplatná aplikace">
+      <div class="wrap">
+        <h2 class="sec-title">Poběží na vašich hodinkách?</h2>
+        <p class="sec-lead">Vyhledej svůj model. Seznam zahrnuje 133 hodinek v Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Model hodinek</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="např. Venu 2 Plus nebo Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Velmi staré hodinky s Connect IQ 1.x, například Forerunner 920XT, nelze podporovat. Pro potřebuje novější hodinky — vyhledej svůj model a ověř to.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Další aplikace autora">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Vlastní aktivita, ne plavání</h3>
-            <p>Vše se v Garmin Connect uloží jako vlastní aktivita, ne jako plavání.</p>
+            <p>Vše se v Garmin Connect uloží jako vlastní aktivita, ne jako plavání. Pokud je Garmin Connect propojený se Stravou, ponor se synchronizuje i tam, s časem, tepem a GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Zobrazit všechny kroky">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Jak na to</h2>
-        <p class="sec-lead">Pár věcí, na které se lidé po instalaci často ptají.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip na hodinkách Garmin od startu po uloženou aktivitu"></video>
-            <figcaption>Nahráno v simulátoru Garmin (Venu 2 Plus), čas je zrychlený.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Podívejte se za 1 minutu</h3>
-            <ol>
-            <li>Otevřete Cold Dip na břehu. Nastavte teplotu vody tlačítky − / + a stiskněte START (horní tlačítko).</li>
-            <li><b>Na břehu</b>: čas běží, zatímco se chystáte. Při vstupu do vody stiskněte horní tlačítko.</li>
-            <li><b>Ve vodě</b>: čas ve vodě, čas do cíle, tep a teplota vody. Při výstupu stiskněte horní tlačítko.</li>
-            <li>Tlačítko Zpět během aktivity otevře běžnou nabídku.</li>
-            <li><b>Po výstupu</b>: čas od výstupu a odpočet afterdropu (zahřívání). Horní tlačítko → <b>Ukončit</b>.</li>
-            <li><b>Pocit</b>: horní tlačítko mění hodnocení, dolní = OK.</li>
-            <li><b>Souhrn</b> → <b>Uložit</b>. Aktivita se odešle do Garmin Connect.</li>
-            <li>Možnosti: na úvodní obrazovce klepněte na horní část displeje nebo podržte tlačítko menu → <b>Menu</b>: Profil, Kontrolní seznam, Vibrace a zvuk, Nastavení cíle.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Jak aplikaci nainstaluji?</h3></summary>
-            <p class="answer">Na Garminu ji nainstalujte v aplikaci Connect IQ Store v telefonu. Wear OS je na Google Play, se 7 dny zdarma na vyzkoušení. Apple Watch je v <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-cs">App Store</a> mimo EU, v EU brzy. Na hodinkách najdete Cold Dip (Otužování) v seznamu aktivit / aplikací.</p>
-          </details>
-          <details>
-            <summary><h3>Jak nastavím teplotu vody?</h3></summary>
-            <p class="answer">V profilu „Díra v ledu“ ji nastavíte tlačítky − / + na úvodní obrazovce. V ostatních profilech přes menu: „Tepl. vody ručně“. Pokud ve vodě vidíte „--°C“, teplota ještě není nastavená.</p>
-          </details>
-          <details>
-            <summary><h3>Kde jsou moje data v Garmin Connect?</h3></summary>
-            <p class="answer">Otevřete aktivitu, přejděte na kartu „Statistiky“ a sjeďte do sekce „Connect IQ“. Tam je tep, teplota vody, počasí, pocit a časy fází. Dlaždice na obrazovce „Přehled“ nastavuje sám Garmin — aplikace je změnit nedokáže.</p>
-          </details>
-          <details>
-            <summary><h3>Měří hodinky tělesnou teplotu?</h3></summary>
-            <p class="answer">Ne. Hodinky tělesnou teplotu změřit nedokážou. Snímač ukazuje teplotu samotných hodinek, kterou ovlivňuje kůže i vzduch. V Cold Dip zadáváte teplotu vody ručně.</p>
-          </details>
-          <details>
-            <summary><h3>A kalorie?</h3></summary>
-            <p class="answer">Kalorie odhadují hodinky podle tepu, Cold Dip je nepočítá.</p>
-          </details>
-          <details>
-            <summary><h3>Funguje bez telefonu?</h3></summary>
-            <p class="answer">Ano. Záznam běží v hodinkách, telefon může zůstat v tašce. Bez telefonu nebude jen počasí, protože pochází z počasí Garmin v telefonu. Aktivita se synchronizuje do Garmin Connect, jakmile se hodinky znovu spojí s telefonem. Telefon potřebuješ k instalaci a k odemčení Pro.</p>
-          </details>
-          <details>
-            <summary><h3>Jak se měří teplota vody?</h3></summary>
-            <p class="answer">Hodinky samy teplotu vody nezměří — jejich senzor měří teplotu hodinek, ohřátých kůží a vzduchem. V Cold Dip nastavíš teplotu vody tlačítky − / + (nebo v menu) a po výstupu z vody se na ni aplikace zeptá. Pokud máš spárovaný senzor Garmin Tempe, aplikace použije jeho údaj. Senzor hodinek ani teplota vzduchu se nikdy nevydávají za teplotu vody.</p>
-          </details>
-          <details>
-            <summary><h3>Co přináší Pro?</h3></summary>
-            <p class="answer">Pro je volitelné a aplikace zůstává zdarma. Pro přidává saunu, studenou sprchu, vedený kontrast a dechovou přípravu, vlastní alarmy, statistiky sezóny, rekordy za celou dobu i za sezónu (nejstudenější voda, nejdelší vstup), odznaky a denní sérii, další obrazovky a motivy, zjednodušený režim vhodný do rukavic, nápovědu času podle teploty vody (jen vodítko, nikdy limit) a graf tepu. Jednorázově 4,99 USD po 7 dnech zkušební doby zdarma. <a href="#pro">Všechny funkce Pro</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Jak funguje odemykací kód KiezelPay?</h3></summary>
-            <p class="answer">Platby zajišťuje KiezelPay. Když si chceš Pro nechat, hodinky ukážou 6místný kód. Zadej ho na <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (u placených ciferníků: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) a zaplať jednou. Měj telefon poblíž s Garmin Connect a zapnutým Bluetooth — hodinky se odemknou přes toto spojení, obvykle do 5 minut.</p>
-          </details>
-          <details>
-            <summary><h3>Jak koupím Pro?</h3></summary>
-            <p class="answer">Otevři Cold Dip na hodinkách a vyber profil Pro, nebo otevři Pro v nabídce. Na hodinkách se objeví 6místný kód. Zadej ho na <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> a zaplať kartou nebo přes PayPal — jednorázově 4,99 USD (plus DPH, pokud platí). Měj telefon poblíž, s Garmin Connect a Bluetooth: Pro se odemkne přes toto připojení, obvykle během několika minut. Nejdřív si můžeš Pro 7 dní vyzkoušet zdarma.</p>
-          </details>
-          <details>
-            <summary><h3>Které hodinky jsou podporované?</h3></summary>
-            <p class="answer">Přes 130 hodinek Garmin s Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover a další. Pro vyžaduje Connect IQ 4 nebo novější. Velmi staré modely, například Forerunner 920XT, podporované nejsou. <a href="#watches">Ověř svůj model</a>.</p>
-          </details>
-          <details>
-            <summary><h3>A Amazfit, Huawei, Wear OS a Apple Watch?</h3></summary>
-            <p class="answer">Verze pro Amazfit (Zepp OS) je už dostupná v Zepp App Store — otevřete aplikaci Zepp, přejděte do App Store a vyhledejte „Cold Dip“. Wear OS (Samsung Galaxy Watch, Pixel Watch) je na <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, se 7 dny zdarma na vyzkoušení. Apple Watch je v <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-cs">App Store</a> mimo EU, v EU brzy. Huawei se stále připravuje — zatím bez termínu. <a href="#notify">Chci upozornění</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Podporováno"
-      data-i18n-copy="Kopírovat"
-      data-i18n-copied="Zkopírováno"
-      data-i18n-gmail="Napsat přes Gmail"
-      data-i18n-more="Ještě {n} shod — napište trochu víc, abyste seznam zúžili."
-      data-i18n-not-found="Tento model v seznamu podporovaných není."
-      data-i18n-not-found-body="Cold Dip běží jen na hodinkách Garmin s Connect IQ 3.0 nebo novějším."
-      data-i18n-legacy="Tohle jsou starší hodinky s Connect IQ 1.x nebo 2.x, proto na nich Cold Dip nemůže běžet. Chybí jim funkce, které aplikace potřebuje, a také nemají dost paměti."
-      data-i18n-ask="Zeptat se, zda lze váš model přidat"
-      data-i18n-ask-subject="Cold Dip – jsou tyto hodinky podporované?"
-      data-i18n-empty="Začněte psát název modelu a zjistíte, zda je podporován."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Jen bezplatná aplikace">
-      <div class="wrap">
-        <h2 class="sec-title">Poběží na vašich hodinkách?</h2>
-        <p class="sec-lead">Vyhledej svůj model. Seznam zahrnuje 133 hodinek v Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Model hodinek</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="např. Venu 2 Plus nebo Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Velmi staré hodinky s Connect IQ 1.x, například Forerunner 920XT, nelze podporovat. Pro potřebuje novější hodinky — vyhledej svůj model a ověř to.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Co říkají otužilci</h2>
-        <p class="sec-lead">Průměrné hodnocení 4,3 ★ z 38 recenzí v Connect IQ Store a přes 1000 stažení.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Super, první otužování s aplikací mám za sebou, funguje! Přesně tohle jsem potřebovala! Díky <small>(Přeloženo z polštiny)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Skvělá aplikace. Vyzkoušená při otužování. Všechno funguje dobře <small>(Přeloženo z polštiny)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Funguje i na starším Garminu, za což velký potlesk autorovi <small>(Přeloženo z polštiny)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Skvělá věc!💙 <small>(Přeloženo z polštiny)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Všechna hodnocení v Connect IQ</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Na hodinkách</h2>
-        <p class="sec-lead">Jedno otužování od startu po uložení — skutečné obrazovky ze simulátoru Garmin.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animace: Cold Dip na hodinkách Garmin — na břehu, ve vodě, po výstupu, pocit a uložení"></video>
-            <figcaption>Skutečný záznam ze simulátoru Garmin (Venu 2 Plus), čas zrychlený.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/cs/venu/start.webp" width="474" height="720" alt="Úvodní obrazovka: GPS, počasí a teplota vody před vstupem" loading="lazy" decoding="async">
-            <figcaption>Před vstupem</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/cs/venu/water.webp" width="474" height="720" alt="Ve vodě: čas a tep" loading="lazy" decoding="async">
-            <figcaption>Ve vodě</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/cs/venu/after.webp" width="474" height="720" alt="Po výstupu: shrnutí a pocit" loading="lazy" decoding="async">
-            <figcaption>Po výstupu</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Další bezpečnostní rady">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Bezpečnost</h2>
-          <p class="sec-lead">Studená voda je vážná věc. Jsou to obecná bezpečnostní připomenutí, ne lékařská rada. Vy rozhodujete, kdy vejít a kdy vyjít.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Nikdy nechoďte sami</h3>
-              <p>Vždy jděte s někým, kdo může pomoct, kdyby se něco stalo, nebo se ujistěte, že vás někdo na břehu hlídá.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Dejte tělu čas</h3>
-              <p>Pokud se studenou vodou teprve začínáte, zvykejte si postupně, místo abyste hned zůstávali dlouho ve velmi studené vodě.</p>
-            </article>
-            <article class="safety-item">
-              <h3>První vstupy nechte krátké</h3>
-              <p>Mnozí začínají jen krátkou dobou ve vodě a teprve pomalu ji prodlužují. Neexistuje čas, který byste „měli“ vydržet.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Vyjděte, když to cítíte</h3>
-              <p>Opusťte vodu, jakmile cítíte, že je čas — při silném třesu, bolesti, znecitlivění, zmatení, nebo prostě když máte dost. Cold Dip vám nikdy neřekne, abyste vyšli, a nestanovuje čas, který je třeba překonat. Poslední čas je jen orientační bod.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Po výstupu se zahřejte</h3>
-              <p>Po výstupu z vody se co nejdřív osušte a zahřejte. Teplé oblečení mějte připravené ještě před vstupem.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Po výstupu může teplota jádra ještě chvíli klesat, když se chladnější krev vrací z kůže a končetin. Často se tomu říká afterdrop. Dál se zahřívejte, nespěchejte a počkejte, až se opravdu budete cítit dobře, než usednete do auta nebo na kolo.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Není to zdravotnický prostředek</h3>
-              <p>Cold Dip je aplikace pro záznam aktivity, nikoli zdravotnický prostředek, a neposkytuje lékařské rady. Nemůže vám říct, zda je pro vás vstup do studené vody bezpečný. Máte-li zdravotní potíže, jste těhotná, nebo si nejste jistí, nejdřív se poraďte s kvalifikovanou osobou.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Zobrazit všechny funkce Pro a srovnání">
+<section id="pro" class="pro-band" data-mfold="Zobrazit všechny funkce Pro a srovnání">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Již brzy v obchodě Connect IQ</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Tip na čas není lékařská rada a neznamená, že je sezení bezpečné. Studená voda a sauna nesou riziko. Poraď se s lékařem, nikdy nechoď sám a řiď se vlastním úsudkem. Celou dobu rozhoduješ ty.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Zobrazit všechny kroky">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Jak na to</h2>
+        <p class="sec-lead">Pár věcí, na které se lidé po instalaci často ptají.</p>
+        <div class="quick-start">
+          <h3>První otužování ve 4 krocích</h3>
+          <ol class="quick-steps">
+            <li><b>Otevři</b> Cold Dip v seznamu aktivit na hodinkách.</li>
+            <li><b>Nastav teplotu vody</b> před vstupem nebo po něm. Teplota vzduchu přijde z telefonu.</li>
+            <li><b>Stiskni START</b>, když vstupuješ do vody. Aplikace měří čas, tep a alarmy.</li>
+            <li><b>Stiskni STOP a Uložit</b> po výstupu. Ponor se sám uloží do Garmin Connect a do Stravy, pokud je Garmin Connect připojený.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip na hodinkách Garmin od startu po uloženou aktivitu"></video>
+            <figcaption>Nahráno v simulátoru Garmin (Venu 2 Plus), čas je zrychlený.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Podívejte se za 1 minutu</h3>
+            <ol>
+            <li>Otevřete Cold Dip na břehu. Nastavte teplotu vody tlačítky − / + a stiskněte START (horní tlačítko).</li>
+            <li><b>Na břehu</b>: čas běží, zatímco se chystáte. Při vstupu do vody stiskněte horní tlačítko.</li>
+            <li><b>Ve vodě</b>: čas ve vodě, čas do cíle, tep a teplota vody. Při výstupu stiskněte horní tlačítko.</li>
+            <li>Tlačítko Zpět během aktivity otevře běžnou nabídku.</li>
+            <li><b>Po výstupu</b>: čas od výstupu a odpočet afterdropu (zahřívání). Horní tlačítko → <b>Ukončit</b>.</li>
+            <li><b>Pocit</b>: horní tlačítko mění hodnocení, dolní = OK.</li>
+            <li><b>Souhrn</b> → <b>Uložit</b>. Aktivita se odešle do Garmin Connect. Pokud je Garmin Connect propojený se Stravou, synchronizuje se i tam.</li>
+            <li>Možnosti: na úvodní obrazovce klepněte na horní část displeje nebo podržte tlačítko menu → <b>Menu</b>: Profil, Kontrolní seznam, Vibrace a zvuk, Nastavení cíle.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Jak aplikaci nainstaluji?</h3></summary>
+            <p class="answer">Na Garminu ji nainstalujte v aplikaci Connect IQ Store v telefonu. Wear OS je na Google Play, se 7 dny zdarma na vyzkoušení. Apple Watch je v <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-cs">App Store</a> mimo EU, v EU brzy. Na hodinkách najdete Cold Dip (Otužování) v seznamu aktivit / aplikací.</p>
+          </details>
+          <details>
+            <summary><h3>Jak nastavím teplotu vody?</h3></summary>
+            <p class="answer">V profilu „Díra v ledu“ ji nastavíte tlačítky − / + na úvodní obrazovce. V ostatních profilech přes menu: „Tepl. vody ručně“. Pokud ve vodě vidíte „--°C“, teplota ještě není nastavená.</p>
+          </details>
+          <details>
+            <summary><h3>Kde jsou moje data v Garmin Connect?</h3></summary>
+            <p class="answer">Otevřete aktivitu, přejděte na kartu „Statistiky“ a sjeďte do sekce „Connect IQ“. Tam je tep, teplota vody, počasí, pocit a časy fází. Dlaždice na obrazovce „Přehled“ nastavuje sám Garmin — aplikace je změnit nedokáže. Pokud je Garmin Connect propojený se Stravou, stejná aktivita se do Stravy synchronizuje automaticky.</p>
+          </details>
+          <details>
+            <summary><h3>Funguje to s aplikací Strava?</h3></summary>
+            <p class="answer">Ano, na Garminu. Cold Dip uloží každou relaci jako běžnou aktivitu do Garmin Connect. Pokud je Garmin Connect propojený se Stravou, každé otužování se do Stravy synchronizuje samo, s časem, tepem a GPS. Cold Dip se se Stravou sám nespojuje. Použije propojení, které už máš mezi Garmin Connect a Stravou.</p>
+          </details>
+          <details>
+            <summary><h3>Měří hodinky tělesnou teplotu?</h3></summary>
+            <p class="answer">Ne. Hodinky tělesnou teplotu změřit nedokážou. Snímač ukazuje teplotu samotných hodinek, kterou ovlivňuje kůže i vzduch. V Cold Dip zadáváte teplotu vody ručně.</p>
+          </details>
+          <details>
+            <summary><h3>A kalorie?</h3></summary>
+            <p class="answer">Kalorie odhadují hodinky podle tepu, Cold Dip je nepočítá.</p>
+          </details>
+          <details>
+            <summary><h3>Funguje bez telefonu?</h3></summary>
+            <p class="answer">Ano. Záznam běží v hodinkách, telefon může zůstat v tašce. Bez telefonu nebude jen počasí, protože pochází z počasí Garmin v telefonu. Aktivita se synchronizuje do Garmin Connect, jakmile se hodinky znovu spojí s telefonem. Telefon potřebuješ k instalaci a k odemčení Pro. Pokud je Garmin Connect propojený se Stravou, ponor jde i tam.</p>
+          </details>
+          <details>
+            <summary><h3>Jak se měří teplota vody?</h3></summary>
+            <p class="answer">Hodinky samy teplotu vody nezměří — jejich senzor měří teplotu hodinek, ohřátých kůží a vzduchem. V Cold Dip nastavíš teplotu vody tlačítky − / + (nebo v menu) a po výstupu z vody se na ni aplikace zeptá. Pokud máš spárovaný senzor Garmin Tempe, aplikace použije jeho údaj. Senzor hodinek ani teplota vzduchu se nikdy nevydávají za teplotu vody.</p>
+          </details>
+          <details>
+            <summary><h3>Co přináší Pro?</h3></summary>
+            <p class="answer">Pro je volitelné a aplikace zůstává zdarma. Pro přidává saunu, studenou sprchu, vedený kontrast a dechovou přípravu, vlastní alarmy, statistiky sezóny, rekordy za celou dobu i za sezónu (nejstudenější voda, nejdelší vstup), odznaky a denní sérii, další obrazovky a motivy, zjednodušený režim vhodný do rukavic, nápovědu času podle teploty vody (jen vodítko, nikdy limit) a graf tepu. Jednorázově 4,99 USD po 7 dnech zkušební doby zdarma. <a href="#pro">Všechny funkce Pro</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Jak funguje odemykací kód KiezelPay?</h3></summary>
+            <p class="answer">Platby zajišťuje KiezelPay. Když si chceš Pro nechat, hodinky ukážou 6místný kód. Zadej ho na <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (u placených ciferníků: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) a zaplať jednou. Měj telefon poblíž s Garmin Connect a zapnutým Bluetooth — hodinky se odemknou přes toto spojení, obvykle do 5 minut.</p>
+          </details>
+          <details>
+            <summary><h3>Jak koupím Pro?</h3></summary>
+            <p class="answer">Otevři Cold Dip na hodinkách a vyber profil Pro, nebo otevři Pro v nabídce. Na hodinkách se objeví 6místný kód. Zadej ho na <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> a zaplať kartou nebo přes PayPal — jednorázově 4,99 USD (plus DPH, pokud platí). Měj telefon poblíž, s Garmin Connect a Bluetooth: Pro se odemkne přes toto připojení, obvykle během několika minut. Nejdřív si můžeš Pro 7 dní vyzkoušet zdarma.</p>
+          </details>
+          <details>
+            <summary><h3>Které hodinky jsou podporované?</h3></summary>
+            <p class="answer">Přes 130 hodinek Garmin s Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover a další. Pro vyžaduje Connect IQ 4 nebo novější. Velmi staré modely, například Forerunner 920XT, podporované nejsou. <a href="#watches">Ověř svůj model</a>.</p>
+          </details>
+          <details>
+            <summary><h3>A Amazfit, Huawei, Wear OS a Apple Watch?</h3></summary>
+            <p class="answer">Verze pro Amazfit (Zepp OS) je už dostupná v Zepp App Store — otevřete aplikaci Zepp, přejděte do App Store a vyhledejte „Cold Dip“. Wear OS (Samsung Galaxy Watch, Pixel Watch) je na <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, se 7 dny zdarma na vyzkoušení. Apple Watch je v <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-cs">App Store</a> mimo EU, v EU brzy. Huawei se stále připravuje — zatím bez termínu. <a href="#notify">Chci upozornění</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Co říkají otužilci</h2>
+        <p class="sec-lead">Průměrné hodnocení 4,3 ★ z 38 recenzí v Connect IQ Store a přes 1000 stažení.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Super, první otužování s aplikací mám za sebou, funguje! Přesně tohle jsem potřebovala! Díky <small>(Přeloženo z polštiny)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Skvělá aplikace. Vyzkoušená při otužování. Všechno funguje dobře <small>(Přeloženo z polštiny)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Funguje i na starším Garminu, za což velký potlesk autorovi <small>(Přeloženo z polštiny)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Skvělá věc!💙 <small>(Přeloženo z polštiny)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/cs-CZ/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Všechna hodnocení v Connect IQ</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Na hodinkách</h2>
+        <p class="sec-lead">Jedno otužování od startu po uložení — skutečné obrazovky ze simulátoru Garmin.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animace: Cold Dip na hodinkách Garmin — na břehu, ve vodě, po výstupu, pocit a uložení"></video>
+            <figcaption>Skutečný záznam ze simulátoru Garmin (Venu 2 Plus), čas zrychlený.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/cs/venu/start.webp" width="474" height="720" alt="Úvodní obrazovka: GPS, počasí a teplota vody před vstupem" loading="lazy" decoding="async">
+            <figcaption>Před vstupem</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/cs/venu/water.webp" width="474" height="720" alt="Ve vodě: čas a tep" loading="lazy" decoding="async">
+            <figcaption>Ve vodě</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/cs/venu/after.webp" width="474" height="720" alt="Po výstupu: shrnutí a pocit" loading="lazy" decoding="async">
+            <figcaption>Po výstupu</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Další bezpečnostní rady">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Bezpečnost</h2>
+          <p class="sec-lead">Studená voda je vážná věc. Jsou to obecná bezpečnostní připomenutí, ne lékařská rada. Vy rozhodujete, kdy vejít a kdy vyjít.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Nikdy nechoďte sami</h3>
+              <p>Vždy jděte s někým, kdo může pomoct, kdyby se něco stalo, nebo se ujistěte, že vás někdo na břehu hlídá.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Dejte tělu čas</h3>
+              <p>Pokud se studenou vodou teprve začínáte, zvykejte si postupně, místo abyste hned zůstávali dlouho ve velmi studené vodě.</p>
+            </article>
+            <article class="safety-item">
+              <h3>První vstupy nechte krátké</h3>
+              <p>Mnozí začínají jen krátkou dobou ve vodě a teprve pomalu ji prodlužují. Neexistuje čas, který byste „měli“ vydržet.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Vyjděte, když to cítíte</h3>
+              <p>Opusťte vodu, jakmile cítíte, že je čas — při silném třesu, bolesti, znecitlivění, zmatení, nebo prostě když máte dost. Cold Dip vám nikdy neřekne, abyste vyšli, a nestanovuje čas, který je třeba překonat. Poslední čas je jen orientační bod.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Po výstupu se zahřejte</h3>
+              <p>Po výstupu z vody se co nejdřív osušte a zahřejte. Teplé oblečení mějte připravené ještě před vstupem.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Po výstupu může teplota jádra ještě chvíli klesat, když se chladnější krev vrací z kůže a končetin. Často se tomu říká afterdrop. Dál se zahřívejte, nespěchejte a počkejte, až se opravdu budete cítit dobře, než usednete do auta nebo na kolo.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Není to zdravotnický prostředek</h3>
+              <p>Cold Dip je aplikace pro záznam aktivity, nikoli zdravotnický prostředek, a neposkytuje lékařské rady. Nemůže vám říct, zda je pro vás vstup do studené vody bezpečný. Máte-li zdravotní potíže, jste těhotná, nebo si nejste jistí, nejdřív se poraďte s kvalifikovanou osobou.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Aktuální verze</span>
             </div>
-            <p>Hodnosti jsou zdarma, jen pro radost — nikdo s nikým nezávodí: Tučňák (1), Tuleň (5, 7 dní Pro zdarma), Partyzánský mrož (15, kód na ciferník Mors Komandos 2026/2027), Mrož veterán (30, −30 % na Mors Level / Dip Goals, kódy brzy) a Mrož legenda (50, kód na zlatý ciferník podle výběru: Mors Legenda Król 2026/2027 nebo Mors Legenda Posejdon 2026/2027). Počítá se nejvýš 1 ponor denně (sezóna 1. září – 31. května) a samotná sauna bez vstupu do vody se nepočítá. Jde o tři samostatné sezónní ciferníky, brzy v obchodě Connect IQ, ke stažení zdarma: získáš je hodností v Cold Dip. Nejsou součástí balíčků za 5,99 / 7,99 USD a v dalších sezónách přijdou nové ciferníky.</p>
+            <p>Teplotu vody teď nastavíš i pod 0°C. Měření času, tep a ukládání do Garmin Connect zůstávají zdarma.</p>
             <p>Všechny rekordy — nejstudenější voda a nejdelší vstup, za celou dobu i za sezónu — jsou teď v Pro. U všech se dál ukládají a ve verzi zdarma se ukáže „Nový rekord! Zobraz v Pro“. Jednorázová prosba o hodnocení se objeví po 3. vstupu. Měření vstupu, tep a ukládání do Garmin Connect zůstávají zdarma. Na starších a černobílých hodinkách bez Pro zůstávají rekordy zdarma.</p>
-            <p>Teplotu vody lze nyní nastavit pod 0°C.</p>
+            <p>Hodnosti jsou zdarma, jen pro radost — nikdo s nikým nezávodí: Tučňák (1), Tuleň (5, 7 dní Pro zdarma), Partyzánský mrož (15, kód na ciferník Mors Komandos 2026/2027), Mrož veterán (30, −30 % na Mors Level / Dip Goals, kódy brzy) a Mrož legenda (50, kód na zlatý ciferník podle výběru: Mors Legenda Król 2026/2027 nebo Mors Legenda Posejdon 2026/2027). Počítá se nejvýš 1 ponor denně (sezóna 1. září – 31. května) a samotná sauna bez vstupu do vody se nepočítá. Jde o tři samostatné sezónní ciferníky, brzy v obchodě Connect IQ, ke stažení zdarma: získáš je hodností v Cold Dip. Nejsou součástí balíčků za 5,99 / 7,99 USD a v dalších sezónách přijdou nové ciferníky.</p>
           </li>
           <li>
             <div class="ch-head">

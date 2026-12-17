@@ -162,7 +162,8 @@
     "Погода с телефона",
     "GPS-карта места купания",
     "Самочувствие, 1–5",
-    "Отдельная активность, не плавание"
+    "Отдельная активность, не плавание",
+    "Синхронизация со Strava через Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Где мои данные в Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Откройте активность, перейдите во вкладку «Статистика» и прокрутите до раздела «Connect IQ». Там будут пульс, температура воды, погода, самочувствие и время этапов. Плитки на экране «Обзор» задаёт сам Garmin — приложение не может их изменить."
+        "text": "Откройте активность, перейдите во вкладку «Статистика» и прокрутите до раздела «Connect IQ». Там будут пульс, температура воды, погода, самочувствие и время этапов. Плитки на экране «Обзор» задаёт сам Garmin — приложение не может их изменить. Если Garmin Connect подключён к Strava, та же активность синхронизируется со Strava автоматически."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Это работает со Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Да, на Garmin. Cold Dip сохраняет каждую сессию как обычную активность в Garmin Connect. Если Garmin Connect подключён к Strava, каждое погружение само синхронизируется со Strava, со временем, пульсом и GPS. Cold Dip сам к Strava не подключается. Он использует связь, которую вы уже настроили между Garmin Connect и Strava."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Работает ли без телефона?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Да. Запись идёт на часах, телефон может остаться в сумке. Без телефона не будет только погоды, потому что она берётся из погоды Garmin на телефоне. Активность синхронизируется с Garmin Connect, когда часы снова подключатся к телефону. Телефон нужен для установки и для разблокировки Pro."
+        "text": "Да. Запись идёт на часах, телефон может остаться в сумке. Без телефона не будет только погоды, потому что она берётся из погоды Garmin на телефоне. Активность синхронизируется с Garmin Connect, когда часы снова подключатся к телефону. Телефон нужен для установки и для разблокировки Pro. Если Garmin Connect подключён к Strava, погружение уходит и туда."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">НОВИНКА</span>
           <span>Cold Dip уже на Wear OS</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Что нового</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Скачать бесплатно</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Смотреть циферблаты</a>
+          </div>
+          <nav class="hero-jumps" aria-label="На этой странице">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Будет ли работать на ваших часах?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Что нового</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Обзор сезона, свои сигналы в воде, значки и серии, сауна и контраст, простой режим для перчаток, подсказка времени и осложнения на циферблате.</p>
+            <p class="pro-spotlight-unlock">7 дней бесплатно, затем разово 4,99 USD через <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Что открывает Pro</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Анимация: Cold Dip на часах Garmin — на берегу, в воде, после выхода, самочувствие и сохранение"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Платформы</p>
-        <p class="platforms-lead">Приложение уже можно скачать на часы Garmin. Версия для Amazfit (Zepp OS) уже доступна в Zepp App Store. Wear OS уже доступна, с 7 днями бесплатной пробы. Apple Watch доступны в App Store за пределами ЕС, в ЕС — скоро. Huawei всё ещё в работе.</p>
+        <p class="platforms-lead">Garmin бесплатно на 130+ часах с Connect IQ. Wear OS и Amazfit доступны. Apple Watch есть в App Store за пределами ЕС, в ЕС — скоро. Suunto и Huawei в планах.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Уже доступно</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ часов · Connect IQ</span></span>
+              <span class="platforms-status">Бесплатно</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Уже доступно в Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Скоро</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-ru">
               <span class="badge-new platforms-ribbon">НОВИНКА</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Уже доступно</span>
+              <span class="platforms-status">Доступно</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-ru.png" alt="Доступно в Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Доступно</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-ru">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">В App Store за пределами ЕС. В ЕС — скоро.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store за пределами ЕС</span></span>
+              <span class="platforms-status">В ЕС скоро</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-ru.svg" alt="Загрузить в App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto и Huawei <span class="platforms-note">Сообщить мне</span></span>
+              <span class="platforms-status">В планах</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Будет ли работать на ваших часах?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Поддерживается"
+      data-i18n-copy="Копировать"
+      data-i18n-copied="Скопировано"
+      data-i18n-gmail="Написать через Gmail"
+      data-i18n-more="Ещё {n} совпадений — введите чуть больше, чтобы сузить список."
+      data-i18n-not-found="Этой модели нет в списке поддерживаемых."
+      data-i18n-not-found-body="Cold Dip работает только на часах Garmin с Connect IQ 3.0 или новее."
+      data-i18n-legacy="Это более старые часы с Connect IQ 1.x или 2.x, поэтому Cold Dip на них не запустится. Не хватает функций, на которых построено приложение, и недостаточно памяти."
+      data-i18n-ask="Спросить, можно ли добавить вашу модель"
+      data-i18n-ask-subject="Cold Dip – поддерживаются ли эти часы?"
+      data-i18n-empty="Начните вводить название модели, чтобы проверить поддержку."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Только бесплатное приложение">
+      <div class="wrap">
+        <h2 class="sec-title">Будет ли работать на ваших часах?</h2>
+        <p class="sec-lead">Найдите свою модель. Список включает 133 модели в Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Модель часов</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="например, Venu 2 Plus или Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Очень старые часы с Connect IQ 1.x, например Forerunner 920XT, не поддерживаются. Pro нужен более новый аппарат — найдите свою модель, чтобы проверить.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Другие приложения автора">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Отдельная активность, не плавание</h3>
-            <p>Всё сохраняется в Garmin Connect как отдельная активность, а не как плавание.</p>
+            <p>Всё сохраняется в Garmin Connect как отдельная активность, а не как плавание. Если Garmin Connect подключён к Strava, погружение синхронизируется и туда, со временем, пульсом и GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Показать все шаги">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Как пользоваться</h2>
-        <p class="sec-lead">Несколько вещей, о которых чаще всего спрашивают после установки.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Видео: Cold Dip на часах Garmin от старта до сохранённой активности"></video>
-            <figcaption>Записано в симуляторе Garmin (Venu 2 Plus), время ускорено.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Смотрите за 1 минуту</h3>
-            <ol>
-            <li>Откройте Cold Dip на берегу. Задайте температуру воды кнопками − / + и нажмите START (верхняя кнопка).</li>
-            <li><b>На берегу</b>: время идёт, пока вы готовитесь. Нажмите верхнюю кнопку, когда входите в воду.</li>
-            <li><b>В воде</b>: время в воде, время до цели, пульс и температура воды. Нажмите верхнюю кнопку, когда выходите.</li>
-            <li>Кнопка «Назад» во время занятия открывает обычное меню.</li>
-            <li><b>После выхода</b>: время после выхода и отсчёт afterdrop (согревание). Верхняя кнопка → <b>Завершить</b>.</li>
-            <li><b>Самочувствие</b>: верхняя кнопка меняет оценку, нижняя = OK.</li>
-            <li><b>Итоги</b> → <b>Сохранить</b>. Активность уходит в Garmin Connect.</li>
-            <li>Настройки: на стартовом экране коснитесь верхней части экрана или удерживайте кнопку меню → <b>Меню</b>: Профиль, Чек-лист, Вибрация и звук, Настройки цели.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Как установить приложение?</h3></summary>
-            <p class="answer">На Garmin установите его через приложение Connect IQ Store на телефоне. Wear OS — в Google Play, с 7 днями бесплатной пробы. Apple Watch доступны в <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-ru">App Store</a> за пределами ЕС, в ЕС — скоро. На часах Cold Dip («Моржевание») будет в списке активностей / приложений.</p>
-          </details>
-          <details>
-            <summary><h3>Как задать температуру воды?</h3></summary>
-            <p class="answer">В профиле «Прорубь» её задают кнопками − / + на стартовом экране. В остальных профилях — через меню: «Темп. воды вручную». Если в воде видно «--°C», температура ещё не задана.</p>
-          </details>
-          <details>
-            <summary><h3>Где мои данные в Garmin Connect?</h3></summary>
-            <p class="answer">Откройте активность, перейдите во вкладку «Статистика» и прокрутите до раздела «Connect IQ». Там будут пульс, температура воды, погода, самочувствие и время этапов. Плитки на экране «Обзор» задаёт сам Garmin — приложение не может их изменить.</p>
-          </details>
-          <details>
-            <summary><h3>Часы измеряют температуру тела?</h3></summary>
-            <p class="answer">Нет. Часы не умеют измерять температуру тела. Датчик показывает температуру самих часов, на которую влияют кожа и воздух. В Cold Dip температуру воды вы вводите вручную.</p>
-          </details>
-          <details>
-            <summary><h3>А калории?</h3></summary>
-            <p class="answer">Калории оценивают сами часы по пульсу, Cold Dip их не считает.</p>
-          </details>
-          <details>
-            <summary><h3>Работает ли без телефона?</h3></summary>
-            <p class="answer">Да. Запись идёт на часах, телефон может остаться в сумке. Без телефона не будет только погоды, потому что она берётся из погоды Garmin на телефоне. Активность синхронизируется с Garmin Connect, когда часы снова подключатся к телефону. Телефон нужен для установки и для разблокировки Pro.</p>
-          </details>
-          <details>
-            <summary><h3>Как измеряется температура воды?</h3></summary>
-            <p class="answer">Часы сами не могут измерить температуру воды — их датчик показывает температуру самих часов, нагретых кожей и воздухом. В Cold Dip температуру воды задаёшь кнопками − / + (или в меню), а после выхода из воды приложение спросит её. Если у тебя сопряжён датчик Garmin Tempe, приложение использует его показания. Датчик часов и температура воздуха никогда не выдаются за температуру воды.</p>
-          </details>
-          <details>
-            <summary><h3>Что даёт Pro?</h3></summary>
-            <p class="answer">Pro — по желанию, приложение остаётся бесплатным. Pro добавляет сауну, холодный душ, контраст с подсказками и подготовку дыханием, свои сигналы, статистику сезона, рекорды за всё время и за сезон (самая холодная вода, самый длинный заход), значки и ежедневную серию, дополнительные экраны и темы, упрощённый режим, удобный в перчатках, подсказку времени по температуре воды (подсказка, никогда не лимит) и график пульса. Разово 4,99 USD после 7 дней бесплатного пробного периода. <a href="#pro">Все функции Pro</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Как работает код разблокировки KiezelPay?</h3></summary>
-            <p class="answer">Оплата идёт через KiezelPay. Когда захочешь оставить Pro, на часах появится 6-значный код. Введи его на <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (для платных циферблатов: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) и заплати один раз. Держи телефон рядом с Garmin Connect и включённым Bluetooth — часы разблокируются через это соединение, обычно в течение 5 минут.</p>
-          </details>
-          <details>
-            <summary><h3>Как купить Pro?</h3></summary>
-            <p class="answer">Откройте Cold Dip на часах и выберите профиль Pro либо пункт Pro в меню. На часах появится 6-значный код. Введите его на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> и оплатите картой или через PayPal — разовый платёж 4,99 USD (плюс НДС, если применимо). Держите телефон рядом, с Garmin Connect и Bluetooth: Pro разблокируется через это соединение, обычно за несколько минут. Сначала можно 7 дней бесплатно пробовать Pro.</p>
-          </details>
-          <details>
-            <summary><h3>Какие часы поддерживаются?</h3></summary>
-            <p class="answer">Более 130 часов Garmin с Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover и другие. Для Pro нужен Connect IQ 4 или новее. Очень старые модели, например Forerunner 920XT, не поддерживаются. <a href="#watches">Проверь свою модель</a>.</p>
-          </details>
-          <details>
-            <summary><h3>А Amazfit, Huawei, Wear OS и Apple Watch?</h3></summary>
-            <p class="answer">Версия для Amazfit (Zepp OS) уже доступна в Zepp App Store — откройте приложение Zepp, перейдите в App Store и найдите «Cold Dip». Wear OS (Samsung Galaxy Watch, Pixel Watch) — в <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, с 7 днями бесплатной пробы. Apple Watch доступны в <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-ru">App Store</a> за пределами ЕС, в ЕС — скоро. Huawei всё ещё в работе — сроков пока нет. <a href="#notify">Получить уведомление</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Поддерживается"
-      data-i18n-copy="Копировать"
-      data-i18n-copied="Скопировано"
-      data-i18n-gmail="Написать через Gmail"
-      data-i18n-more="Ещё {n} совпадений — введите чуть больше, чтобы сузить список."
-      data-i18n-not-found="Этой модели нет в списке поддерживаемых."
-      data-i18n-not-found-body="Cold Dip работает только на часах Garmin с Connect IQ 3.0 или новее."
-      data-i18n-legacy="Это более старые часы с Connect IQ 1.x или 2.x, поэтому Cold Dip на них не запустится. Не хватает функций, на которых построено приложение, и недостаточно памяти."
-      data-i18n-ask="Спросить, можно ли добавить вашу модель"
-      data-i18n-ask-subject="Cold Dip – поддерживаются ли эти часы?"
-      data-i18n-empty="Начните вводить название модели, чтобы проверить поддержку."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Только бесплатное приложение">
-      <div class="wrap">
-        <h2 class="sec-title">Будет ли работать на ваших часах?</h2>
-        <p class="sec-lead">Найдите свою модель. Список включает 133 модели в Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Модель часов</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="например, Venu 2 Plus или Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Очень старые часы с Connect IQ 1.x, например Forerunner 920XT, не поддерживаются. Pro нужен более новый аппарат — найдите свою модель, чтобы проверить.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Что говорят моржи</h2>
-        <p class="sec-lead">Средняя оценка 4,3 ★ по 38 отзывам в Connect IQ Store и более 1000 загрузок.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Супер, первое моржевание с приложением позади, работает! Это то, что мне было нужно! Спасибо <small>(Перевод с польского)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Отличное приложение. Проверено во время моржевания. Всё работает хорошо <small>(Перевод с польского)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Работает даже на старом Garmin — большие аплодисменты автору <small>(Перевод с польского)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Классная штука!💙 <small>(Перевод с польского)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Все отзывы в Connect IQ</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">На часах</h2>
-        <p class="sec-lead">Одно погружение от старта до сохранения — настоящие экраны из симулятора Garmin.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Анимация: Cold Dip на часах Garmin — на берегу, в воде, после выхода, самочувствие и сохранение"></video>
-            <figcaption>Настоящая запись из симулятора Garmin (Venu 2 Plus), время ускорено.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/ru/venu/start.webp" width="474" height="720" alt="Стартовый экран: GPS, погода и температура воды перед входом" loading="lazy" decoding="async">
-            <figcaption>Перед входом</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/ru/venu/water.webp" width="474" height="720" alt="В воде: время и пульс" loading="lazy" decoding="async">
-            <figcaption>В воде</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/ru/venu/after.webp" width="474" height="720" alt="После выхода: итог и самочувствие" loading="lazy" decoding="async">
-            <figcaption>После выхода</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Ещё советы по безопасности">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Безопасность</h2>
-          <p class="sec-lead">Холодная вода — это серьёзно. Это общие напоминания о безопасности, а не медицинская рекомендация. Вы сами решаете, когда входить и когда выходить.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Никогда не входите в воду в одиночку</h3>
-              <p>Всегда идите с тем, кто сможет помочь, если что-то случится, или убедитесь, что за вами кто-то следит с берега.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Дайте телу время</h3>
-              <p>Если вы только начинаете, привыкайте к холоду постепенно, а не оставайтесь сразу надолго в очень холодной воде.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Первые заходы делайте короткими</h3>
-              <p>Многие начинают с короткого времени в воде и лишь потом постепенно его увеличивают. Нет времени, которое «нужно» выдержать.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Выходите, когда чувствуете, что пора</h3>
-              <p>Выходите из воды, как только чувствуете, что нужно: при сильной дрожи, боли, онемении, спутанности или просто когда уже достаточно. Cold Dip никогда не говорит выходить и не ставит время, которое нужно побить. Последний результат — только ориентир.</p>
-            </article>
-            <article class="safety-item">
-              <h3>После выхода согрейтесь</h3>
-              <p>Как можно скорее вытритесь и согрейтесь, выйдя из воды. Тёплую одежду держите наготове ещё до входа.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>После выхода температура внутри тела может ещё некоторое время снижаться, когда более холодная кровь возвращается из кожи и конечностей. Это часто называют afterdrop. Продолжайте согреваться, не торопитесь и подождите, пока вам действительно станет хорошо, прежде чем садиться за руль или на велосипед.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Это не медицинское изделие</h3>
-              <p>Cold Dip — приложение для записи активности, а не медицинское изделие, и не даёт медицинских рекомендаций. Оно не может сказать, безопасно ли вам входить в холодную воду. Если у вас есть заболевание, вы беременны или сомневаетесь, сначала поговорите с квалифицированным специалистом.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Показать все функции Pro и сравнение">
+<section id="pro" class="pro-band" data-mfold="Показать все функции Pro и сравнение">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Скоро в магазине Connect IQ</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Подсказка времени — не медицинская рекомендация и не означает, что сессия безопасна. Холодная вода и сауна связаны с риском. Проконсультируйтесь с врачом, никогда не входите в воду в одиночку и полагайтесь на собственное суждение. Решение всегда за вами.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Показать все шаги">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Как пользоваться</h2>
+        <p class="sec-lead">Несколько вещей, о которых чаще всего спрашивают после установки.</p>
+        <div class="quick-start">
+          <h3>Первое погружение за 4 шага</h3>
+          <ol class="quick-steps">
+            <li><b>Откройте</b> Cold Dip в списке активностей на часах.</li>
+            <li><b>Задайте температуру воды</b> до входа или после. Температура воздуха приходит с телефона.</li>
+            <li><b>Нажмите START</b>, когда входите в воду. Приложение считает время, пульс и сигналы.</li>
+            <li><b>Нажмите STOP и Сохранить</b> после выхода. Заход сам уходит в Garmin Connect и в Strava, если Garmin Connect к ней подключён.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Видео: Cold Dip на часах Garmin от старта до сохранённой активности"></video>
+            <figcaption>Записано в симуляторе Garmin (Venu 2 Plus), время ускорено.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Смотрите за 1 минуту</h3>
+            <ol>
+            <li>Откройте Cold Dip на берегу. Задайте температуру воды кнопками − / + и нажмите START (верхняя кнопка).</li>
+            <li><b>На берегу</b>: время идёт, пока вы готовитесь. Нажмите верхнюю кнопку, когда входите в воду.</li>
+            <li><b>В воде</b>: время в воде, время до цели, пульс и температура воды. Нажмите верхнюю кнопку, когда выходите.</li>
+            <li>Кнопка «Назад» во время занятия открывает обычное меню.</li>
+            <li><b>После выхода</b>: время после выхода и отсчёт afterdrop (согревание). Верхняя кнопка → <b>Завершить</b>.</li>
+            <li><b>Самочувствие</b>: верхняя кнопка меняет оценку, нижняя = OK.</li>
+            <li><b>Итоги</b> → <b>Сохранить</b>. Активность уходит в Garmin Connect. Если Garmin Connect подключён к Strava, она синхронизируется и туда.</li>
+            <li>Настройки: на стартовом экране коснитесь верхней части экрана или удерживайте кнопку меню → <b>Меню</b>: Профиль, Чек-лист, Вибрация и звук, Настройки цели.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Как установить приложение?</h3></summary>
+            <p class="answer">На Garmin установите его через приложение Connect IQ Store на телефоне. Wear OS — в Google Play, с 7 днями бесплатной пробы. Apple Watch доступны в <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-ru">App Store</a> за пределами ЕС, в ЕС — скоро. На часах Cold Dip («Моржевание») будет в списке активностей / приложений.</p>
+          </details>
+          <details>
+            <summary><h3>Как задать температуру воды?</h3></summary>
+            <p class="answer">В профиле «Прорубь» её задают кнопками − / + на стартовом экране. В остальных профилях — через меню: «Темп. воды вручную». Если в воде видно «--°C», температура ещё не задана.</p>
+          </details>
+          <details>
+            <summary><h3>Где мои данные в Garmin Connect?</h3></summary>
+            <p class="answer">Откройте активность, перейдите во вкладку «Статистика» и прокрутите до раздела «Connect IQ». Там будут пульс, температура воды, погода, самочувствие и время этапов. Плитки на экране «Обзор» задаёт сам Garmin — приложение не может их изменить. Если Garmin Connect подключён к Strava, та же активность синхронизируется со Strava автоматически.</p>
+          </details>
+          <details>
+            <summary><h3>Это работает со Strava?</h3></summary>
+            <p class="answer">Да, на Garmin. Cold Dip сохраняет каждую сессию как обычную активность в Garmin Connect. Если Garmin Connect подключён к Strava, каждое погружение само синхронизируется со Strava, со временем, пульсом и GPS. Cold Dip сам к Strava не подключается. Он использует связь, которую вы уже настроили между Garmin Connect и Strava.</p>
+          </details>
+          <details>
+            <summary><h3>Часы измеряют температуру тела?</h3></summary>
+            <p class="answer">Нет. Часы не умеют измерять температуру тела. Датчик показывает температуру самих часов, на которую влияют кожа и воздух. В Cold Dip температуру воды вы вводите вручную.</p>
+          </details>
+          <details>
+            <summary><h3>А калории?</h3></summary>
+            <p class="answer">Калории оценивают сами часы по пульсу, Cold Dip их не считает.</p>
+          </details>
+          <details>
+            <summary><h3>Работает ли без телефона?</h3></summary>
+            <p class="answer">Да. Запись идёт на часах, телефон может остаться в сумке. Без телефона не будет только погоды, потому что она берётся из погоды Garmin на телефоне. Активность синхронизируется с Garmin Connect, когда часы снова подключатся к телефону. Телефон нужен для установки и для разблокировки Pro. Если Garmin Connect подключён к Strava, погружение уходит и туда.</p>
+          </details>
+          <details>
+            <summary><h3>Как измеряется температура воды?</h3></summary>
+            <p class="answer">Часы сами не могут измерить температуру воды — их датчик показывает температуру самих часов, нагретых кожей и воздухом. В Cold Dip температуру воды задаёшь кнопками − / + (или в меню), а после выхода из воды приложение спросит её. Если у тебя сопряжён датчик Garmin Tempe, приложение использует его показания. Датчик часов и температура воздуха никогда не выдаются за температуру воды.</p>
+          </details>
+          <details>
+            <summary><h3>Что даёт Pro?</h3></summary>
+            <p class="answer">Pro — по желанию, приложение остаётся бесплатным. Pro добавляет сауну, холодный душ, контраст с подсказками и подготовку дыханием, свои сигналы, статистику сезона, рекорды за всё время и за сезон (самая холодная вода, самый длинный заход), значки и ежедневную серию, дополнительные экраны и темы, упрощённый режим, удобный в перчатках, подсказку времени по температуре воды (подсказка, никогда не лимит) и график пульса. Разово 4,99 USD после 7 дней бесплатного пробного периода. <a href="#pro">Все функции Pro</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Как работает код разблокировки KiezelPay?</h3></summary>
+            <p class="answer">Оплата идёт через KiezelPay. Когда захочешь оставить Pro, на часах появится 6-значный код. Введи его на <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (для платных циферблатов: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) и заплати один раз. Держи телефон рядом с Garmin Connect и включённым Bluetooth — часы разблокируются через это соединение, обычно в течение 5 минут.</p>
+          </details>
+          <details>
+            <summary><h3>Как купить Pro?</h3></summary>
+            <p class="answer">Откройте Cold Dip на часах и выберите профиль Pro либо пункт Pro в меню. На часах появится 6-значный код. Введите его на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> и оплатите картой или через PayPal — разовый платёж 4,99 USD (плюс НДС, если применимо). Держите телефон рядом, с Garmin Connect и Bluetooth: Pro разблокируется через это соединение, обычно за несколько минут. Сначала можно 7 дней бесплатно пробовать Pro.</p>
+          </details>
+          <details>
+            <summary><h3>Какие часы поддерживаются?</h3></summary>
+            <p class="answer">Более 130 часов Garmin с Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover и другие. Для Pro нужен Connect IQ 4 или новее. Очень старые модели, например Forerunner 920XT, не поддерживаются. <a href="#watches">Проверь свою модель</a>.</p>
+          </details>
+          <details>
+            <summary><h3>А Amazfit, Huawei, Wear OS и Apple Watch?</h3></summary>
+            <p class="answer">Версия для Amazfit (Zepp OS) уже доступна в Zepp App Store — откройте приложение Zepp, перейдите в App Store и найдите «Cold Dip». Wear OS (Samsung Galaxy Watch, Pixel Watch) — в <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, с 7 днями бесплатной пробы. Apple Watch доступны в <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-ru">App Store</a> за пределами ЕС, в ЕС — скоро. Huawei всё ещё в работе — сроков пока нет. <a href="#notify">Получить уведомление</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Что говорят моржи</h2>
+        <p class="sec-lead">Средняя оценка 4,3 ★ по 38 отзывам в Connect IQ Store и более 1000 загрузок.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Супер, первое моржевание с приложением позади, работает! Это то, что мне было нужно! Спасибо <small>(Перевод с польского)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Отличное приложение. Проверено во время моржевания. Всё работает хорошо <small>(Перевод с польского)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Работает даже на старом Garmin — большие аплодисменты автору <small>(Перевод с польского)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Классная штука!💙 <small>(Перевод с польского)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/ru-RU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Все отзывы в Connect IQ</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">На часах</h2>
+        <p class="sec-lead">Одно погружение от старта до сохранения — настоящие экраны из симулятора Garmin.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Анимация: Cold Dip на часах Garmin — на берегу, в воде, после выхода, самочувствие и сохранение"></video>
+            <figcaption>Настоящая запись из симулятора Garmin (Venu 2 Plus), время ускорено.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/ru/venu/start.webp" width="474" height="720" alt="Стартовый экран: GPS, погода и температура воды перед входом" loading="lazy" decoding="async">
+            <figcaption>Перед входом</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/ru/venu/water.webp" width="474" height="720" alt="В воде: время и пульс" loading="lazy" decoding="async">
+            <figcaption>В воде</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/ru/venu/after.webp" width="474" height="720" alt="После выхода: итог и самочувствие" loading="lazy" decoding="async">
+            <figcaption>После выхода</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Ещё советы по безопасности">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Безопасность</h2>
+          <p class="sec-lead">Холодная вода — это серьёзно. Это общие напоминания о безопасности, а не медицинская рекомендация. Вы сами решаете, когда входить и когда выходить.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Никогда не входите в воду в одиночку</h3>
+              <p>Всегда идите с тем, кто сможет помочь, если что-то случится, или убедитесь, что за вами кто-то следит с берега.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Дайте телу время</h3>
+              <p>Если вы только начинаете, привыкайте к холоду постепенно, а не оставайтесь сразу надолго в очень холодной воде.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Первые заходы делайте короткими</h3>
+              <p>Многие начинают с короткого времени в воде и лишь потом постепенно его увеличивают. Нет времени, которое «нужно» выдержать.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Выходите, когда чувствуете, что пора</h3>
+              <p>Выходите из воды, как только чувствуете, что нужно: при сильной дрожи, боли, онемении, спутанности или просто когда уже достаточно. Cold Dip никогда не говорит выходить и не ставит время, которое нужно побить. Последний результат — только ориентир.</p>
+            </article>
+            <article class="safety-item">
+              <h3>После выхода согрейтесь</h3>
+              <p>Как можно скорее вытритесь и согрейтесь, выйдя из воды. Тёплую одежду держите наготове ещё до входа.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>После выхода температура внутри тела может ещё некоторое время снижаться, когда более холодная кровь возвращается из кожи и конечностей. Это часто называют afterdrop. Продолжайте согреваться, не торопитесь и подождите, пока вам действительно станет хорошо, прежде чем садиться за руль или на велосипед.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Это не медицинское изделие</h3>
+              <p>Cold Dip — приложение для записи активности, а не медицинское изделие, и не даёт медицинских рекомендаций. Оно не может сказать, безопасно ли вам входить в холодную воду. Если у вас есть заболевание, вы беременны или сомневаетесь, сначала поговорите с квалифицированным специалистом.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Текущая версия</span>
             </div>
-            <p>Ранги бесплатны, просто для удовольствия — никто ни с кем не соревнуется: Пингвин (1), Тюлень (5, 7 дней Pro бесплатно), Морж-партизан (15, код на циферблат Mors Komandos 2026/2027), Морж-ветеран (30, −30 % на Mors Level / Dip Goals, коды скоро) и Морж-легенда (50, код на золотой циферблат на выбор: Mors Legenda Król 2026/2027 или Mors Legenda Posejdon 2026/2027). Засчитывается не больше одного захода в день (сезон 1 сентября – 31 мая), а одна сауна без входа в воду не считается. Это три отдельных сезонных циферблата, скоро в магазине Connect IQ, бесплатно: их получают за ранг в Cold Dip. Они не входят в пакеты за 5,99 / 7,99 USD, а в следующих сезонах появятся новые циферблаты.</p>
+            <p>Температуру воды теперь можно задать ниже 0°C. Замер времени, пульс и запись в Garmin Connect остаются бесплатными.</p>
             <p>Все рекорды — самая холодная вода и самый длинный заход, за всё время и за сезон — теперь в Pro. Они по-прежнему сохраняются у всех, а бесплатное приложение показывает «Новый рекорд! Смотри в Pro». Однократная просьба об оценке появляется после 3-го захода. Замер захода, пульс и запись в Garmin Connect остаются бесплатными. На старых и чёрно-белых часах без Pro рекорды остаются бесплатными.</p>
-            <p>Температуру воды теперь можно задать ниже 0°C.</p>
+            <p>Ранги бесплатны, просто для удовольствия — никто ни с кем не соревнуется: Пингвин (1), Тюлень (5, 7 дней Pro бесплатно), Морж-партизан (15, код на циферблат Mors Komandos 2026/2027), Морж-ветеран (30, −30 % на Mors Level / Dip Goals, коды скоро) и Морж-легенда (50, код на золотой циферблат на выбор: Mors Legenda Król 2026/2027 или Mors Legenda Posejdon 2026/2027). Засчитывается не больше одного захода в день (сезон 1 сентября – 31 мая), а одна сауна без входа в воду не считается. Это три отдельных сезонных циферблата, скоро в магазине Connect IQ, бесплатно: их получают за ранг в Cold Dip. Они не входят в пакеты за 5,99 / 7,99 USD, а в следующих сезонах появятся новые циферблаты.</p>
           </li>
           <li>
             <div class="ch-head">
