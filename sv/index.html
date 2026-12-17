@@ -162,7 +162,8 @@
     "Väder från telefonen",
     "GPS-karta över badplatsen",
     "Känsla, 1–5",
-    "Egen aktivitet, inte simning"
+    "Egen aktivitet, inte simning",
+    "Synkas till Strava via Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Var finns mina data i Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Öppna aktiviteten, gå till fliken ”Statistik” och scrolla ner till avsnittet ”Connect IQ”. Där finns puls, vattentemperatur, väder, känsla och tiderna för varje fas. Rutorna på skärmen ”Översikt” sätts av Garmin — appen kan inte ändra dem."
+        "text": "Öppna aktiviteten, gå till fliken ”Statistik” och scrolla ner till avsnittet ”Connect IQ”. Där finns puls, vattentemperatur, väder, känsla och tiderna för varje fas. Rutorna på skärmen ”Översikt” sätts av Garmin — appen kan inte ändra dem. Om Garmin Connect är kopplat till Strava synkas samma aktivitet till Strava automatiskt."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Fungerar den med Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, på Garmin. Cold Dip sparar varje pass som en vanlig aktivitet i Garmin Connect. Om Garmin Connect är kopplat till Strava synkas varje dopp till Strava automatiskt, med tid, puls och GPS. Cold Dip kopplar inte själv till Strava. Den använder länken du redan har mellan Garmin Connect och Strava."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Fungerar den utan telefon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. Inspelningen sker i klockan, så telefonen kan ligga kvar i väskan. Utan telefon missar du bara vädret, eftersom det kommer från Garmins väder i telefonen. Aktiviteten synkas till Garmin Connect nästa gång klockan ansluter till telefonen. Telefonen behövs för att installera appen och låsa upp Pro."
+        "text": "Ja. Inspelningen sker i klockan, så telefonen kan ligga kvar i väskan. Utan telefon missar du bara vädret, eftersom det kommer från Garmins väder i telefonen. Aktiviteten synkas till Garmin Connect nästa gång klockan ansluter till telefonen. Telefonen behövs för att installera appen och låsa upp Pro. Om Garmin Connect är kopplat till Strava går doppet dit också."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">NYTT</span>
           <span>Cold Dip finns nu till Wear OS</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Vad är nytt</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Ladda ner gratis</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Se urtavlorna</a>
+          </div>
+          <nav class="hero-jumps" aria-label="På den här sidan">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Fungerar den på din klocka?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Vad är nytt</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Säsongsöversikt, egna larm i vattnet, märken och dagliga sviter, bastu och kontrast, ett enkelt läge för handskar, ett tidsförslag och komplikationer på urtavlan.</p>
+            <p class="pro-spotlight-unlock">7 dagar gratis, sedan 4,99 USD en gång via <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Se vad Pro låser upp</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animering: Cold Dip på en Garmin-klocka — på land, i vattnet, efter doppet, välmående och sparat"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Plattformar</p>
-        <p class="platforms-lead">Appen kan laddas ner på Garmin-klockor idag. Amazfit-versionen (Zepp OS) finns redan i Zepp App Store. Wear OS finns nu, med 7 dagars gratis provperiod. Apple Watch finns i App Store utanför EU, och kommer snart i EU. Huawei är fortfarande på väg.</p>
+        <p class="platforms-lead">Garmin är gratis på 130+ Connect IQ-klockor. Wear OS och Amazfit finns. Apple Watch finns i App Store utanför EU och kommer snart i EU. Suunto och Huawei är planerade.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Tillgänglig nu</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ klockor · Connect IQ</span></span>
+              <span class="platforms-status">Gratis</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Tillgänglig nu i Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Snart</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-sv">
               <span class="badge-new platforms-ribbon">NYTT</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Tillgänglig nu</span>
+              <span class="platforms-status">Tillgänglig</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-sv.png" alt="Hämta den på Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Tillgänglig</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-sv">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">I App Store utanför EU. Kommer snart i EU.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store utanför EU</span></span>
+              <span class="platforms-status">Snart i EU</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-sv.svg" alt="Hämta i App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto och Huawei <span class="platforms-note">Meddela mig</span></span>
+              <span class="platforms-status">Planerat</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Fungerar den på din klocka?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Stöds"
+      data-i18n-copy="Kopiera"
+      data-i18n-copied="Kopierat"
+      data-i18n-gmail="Skriv via Gmail"
+      data-i18n-more="{n} träffar till — skriv lite mer för att begränsa listan."
+      data-i18n-not-found="Den här modellen finns inte på listan över stödda klockor."
+      data-i18n-not-found-body="Cold Dip körs bara på Garmin-klockor med Connect IQ 3.0 eller senare."
+      data-i18n-legacy="Det här är en äldre klocka med Connect IQ 1.x eller 2.x, så Cold Dip kan inte köras på den. Den saknar funktionerna appen behöver, och det finns inte tillräckligt med minne."
+      data-i18n-ask="Fråga om din modell kan läggas till"
+      data-i18n-ask-subject="Cold Dip – stöds den här klockan?"
+      data-i18n-empty="Börja skriva ett modellnamn för att se om den stöds."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Bara den kostnadsfria appen">
+      <div class="wrap">
+        <h2 class="sec-title">Fungerar den på din klocka?</h2>
+        <p class="sec-lead">Sök efter din modell. Listan omfattar de 133 klockorna i Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Klockmodell</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="t.ex. Venu 2 Plus eller Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Mycket gamla klockor med Connect IQ 1.x, som Forerunner 920XT, kan inte stödjas. Pro behöver en nyare klocka — sök efter din modell för att kontrollera.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Fler appar av samma skapare">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Egen aktivitet, inte simning</h3>
-            <p>Allt sparas i Garmin Connect som en egen aktivitet, inte som simning.</p>
+            <p>Allt sparas i Garmin Connect som en egen aktivitet, inte som simning. Om Garmin Connect är kopplat till Strava synkas doppet dit också, med tid, puls och GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Visa alla steg">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Så använder du den</h2>
-        <p class="sec-lead">Några saker folk ofta frågar om efter installationen.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip på en Garmin-klocka från start till sparad aktivitet"></video>
-            <figcaption>Inspelat i Garmins simulator (Venu 2 Plus), tiden är snabbspolad.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Se på 1 minut</h3>
-            <ol>
-            <li>Öppna Cold Dip på land. Ställ in vattentemperaturen med − / + och tryck START (översta knappen).</li>
-            <li><b>På land</b>: tiden går medan du gör dig redo. Tryck på översta knappen när du går i vattnet.</li>
-            <li><b>I vattnet</b>: tid i vattnet, tid till målet, puls och vattentemperatur. Tryck på översta knappen när du går upp.</li>
-            <li>Bakåt-knappen öppnar den vanliga menyn under passet.</li>
-            <li><b>Efter badet</b>: tid sedan du gick upp och nedräkning för afterdrop (uppvärmning). Översta knappen → <b>Avsluta</b>.</li>
-            <li><b>Känsla</b>: översta knappen ändrar betyget, nedersta = OK.</li>
-            <li><b>Sammanfattning</b> → <b>Spara</b>. Aktiviteten skickas till Garmin Connect.</li>
-            <li>Inställningar: tryck på övre delen av startskärmen eller håll in menyknappen → <b>Meny</b>: Profil, Checklista, Vibration och ljud, Målinställningar.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Hur installerar jag appen?</h3></summary>
-            <p class="answer">På Garmin installerar du den från Connect IQ Store-appen i telefonen. Wear OS finns på Google Play, med 7 dagars gratis provperiod. Apple Watch finns i <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-sv">App Store</a> utanför EU, och kommer snart i EU. På klockan hittar du Cold Dip (Vinterbad) i listan över aktiviteter / appar.</p>
-          </details>
-          <details>
-            <summary><h3>Hur ställer jag in vattentemperaturen?</h3></summary>
-            <p class="answer">I profilen ”Vak” ställer du in den med knapparna − / + på startskärmen. I andra profiler görs det via menyn: ”Vattentemp. manuellt”. Om du ser ”--°C” i vattnet har temperaturen inte ställts in ännu.</p>
-          </details>
-          <details>
-            <summary><h3>Var finns mina data i Garmin Connect?</h3></summary>
-            <p class="answer">Öppna aktiviteten, gå till fliken ”Statistik” och scrolla ner till avsnittet ”Connect IQ”. Där finns puls, vattentemperatur, väder, känsla och tiderna för varje fas. Rutorna på skärmen ”Översikt” sätts av Garmin — appen kan inte ändra dem.</p>
-          </details>
-          <details>
-            <summary><h3>Mäter klockan kroppstemperatur?</h3></summary>
-            <p class="answer">Nej. Klockan kan inte mäta kroppstemperatur. Sensorn visar klockans egen temperatur, som påverkas av huden och luften. I Cold Dip skriver du in vattentemperaturen manuellt.</p>
-          </details>
-          <details>
-            <summary><h3>Hur är det med kalorier?</h3></summary>
-            <p class="answer">Kalorierna uppskattas av klockan utifrån pulsen, de räknas inte av Cold Dip.</p>
-          </details>
-          <details>
-            <summary><h3>Fungerar den utan telefon?</h3></summary>
-            <p class="answer">Ja. Inspelningen sker i klockan, så telefonen kan ligga kvar i väskan. Utan telefon missar du bara vädret, eftersom det kommer från Garmins väder i telefonen. Aktiviteten synkas till Garmin Connect nästa gång klockan ansluter till telefonen. Telefonen behövs för att installera appen och låsa upp Pro.</p>
-          </details>
-          <details>
-            <summary><h3>Hur mäts vattentemperaturen?</h3></summary>
-            <p class="answer">Klockan kan inte mäta vattentemperaturen själv — sensorn mäter klockan, som värms av huden och luften. I Cold Dip ställer du in vattentemperaturen med − / + (eller i menyn), och när du gått upp frågar appen efter den. Har du en parkopplad Garmin Tempe-sensor använder appen dess värde. Klocksensorn och lufttemperaturen visas aldrig som vattentemperatur.</p>
-          </details>
-          <details>
-            <summary><h3>Vad ger Pro?</h3></summary>
-            <p class="answer">Pro är valfritt och appen förblir gratis. Pro ger bastu, kall dusch, guidad kontrast och andningsförberedelse, egna larm, säsongsstatistik, rekord genom tiderna och för säsongen (kallaste vattnet, längsta passet), märken och dagliga sviter, extra skärmar och teman, ett enkelt läge som funkar med handskar, en tidsledtråd efter vattentemperatur (en ledtråd, aldrig en gräns) och en pulsgraf. Engångspris 4,99 USD efter 7 dagars gratis provperiod. <a href="#pro">Se alla Pro-funktioner</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Hur fungerar KiezelPays upplåsningskod?</h3></summary>
-            <p class="answer">Betalningen sker via KiezelPay. När du vill behålla Pro visar klockan en 6-siffrig kod. Ange den på <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (för betalda urtavlor: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) och betala en gång. Ha telefonen nära med Garmin Connect och Bluetooth på — klockan låses upp via den anslutningen, oftast inom 5 minuter.</p>
-          </details>
-          <details>
-            <summary><h3>Hur köper jag Pro?</h3></summary>
-            <p class="answer">Öppna Cold Dip på klockan och välj en Pro-profil, eller öppna Pro i menyn. En 6-siffrig kod visas på klockan. Ange den på <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> och betala med kort eller PayPal — ett engångsköp på 4,99 USD (plus moms, om det tillkommer). Håll telefonen i närheten, med Garmin Connect och Bluetooth: Pro låses upp via den anslutningen, vanligtvis inom några minuter. Du kan prova Pro gratis i 7 dagar först.</p>
-          </details>
-          <details>
-            <summary><h3>Vilka klockor stöds?</h3></summary>
-            <p class="answer">Över 130 Garmin-klockor med Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover med flera. Pro kräver Connect IQ 4 eller nyare. Mycket gamla modeller som Forerunner 920XT stöds inte. <a href="#watches">Kolla din modell</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Och Amazfit, Huawei, Wear OS och Apple Watch?</h3></summary>
-            <p class="answer">En version för Amazfit (Zepp OS) finns redan i Zepp App Store — öppna Zepp-appen, gå till App Store och sök efter “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) finns på <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, med 7 dagars gratis provperiod. Apple Watch finns i <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-sv">App Store</a> utanför EU, och kommer snart i EU. Huawei är fortfarande på gång — inget datum än. <a href="#notify">Få besked</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Stöds"
-      data-i18n-copy="Kopiera"
-      data-i18n-copied="Kopierat"
-      data-i18n-gmail="Skriv via Gmail"
-      data-i18n-more="{n} träffar till — skriv lite mer för att begränsa listan."
-      data-i18n-not-found="Den här modellen finns inte på listan över stödda klockor."
-      data-i18n-not-found-body="Cold Dip körs bara på Garmin-klockor med Connect IQ 3.0 eller senare."
-      data-i18n-legacy="Det här är en äldre klocka med Connect IQ 1.x eller 2.x, så Cold Dip kan inte köras på den. Den saknar funktionerna appen behöver, och det finns inte tillräckligt med minne."
-      data-i18n-ask="Fråga om din modell kan läggas till"
-      data-i18n-ask-subject="Cold Dip – stöds den här klockan?"
-      data-i18n-empty="Börja skriva ett modellnamn för att se om den stöds."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Bara den kostnadsfria appen">
-      <div class="wrap">
-        <h2 class="sec-title">Fungerar den på din klocka?</h2>
-        <p class="sec-lead">Sök efter din modell. Listan omfattar de 133 klockorna i Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Klockmodell</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="t.ex. Venu 2 Plus eller Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Mycket gamla klockor med Connect IQ 1.x, som Forerunner 920XT, kan inte stödjas. Pro behöver en nyare klocka — sök efter din modell för att kontrollera.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Vad vinterbadare säger</h2>
-        <p class="sec-lead">Snittbetyg 4,3 ★ från 38 omdömen i Connect IQ Store och över 1000 nedladdningar.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Super, mitt första vinterdopp med appen är gjort, den fungerar! Precis vad jag behövde! Tack <small>(Översatt från polska)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Fantastisk app. Testad vid vinterbad. Allt fungerar bra <small>(Översatt från polska)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Fungerar till och med på en äldre Garmin — stora applåder till skaparen <small>(Översatt från polska)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Toppen!💙 <small>(Översatt från polska)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Läs alla recensioner i Connect IQ</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">På klockan</h2>
-        <p class="sec-lead">Ett dopp från start till sparat — riktiga skärmar från Garmin-simulatorn.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animering: Cold Dip på en Garmin-klocka — på land, i vattnet, efter doppet, välmående och sparat"></video>
-            <figcaption>Riktig inspelning från Garmin-simulatorn (Venu 2 Plus), tiden uppsnabbad.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/sv/venu/start.webp" width="474" height="720" alt="Startskärm: GPS, väder och vattentemperatur innan du går i" loading="lazy" decoding="async">
-            <figcaption>Innan du går i</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/sv/venu/water.webp" width="474" height="720" alt="I vattnet: tid och puls" loading="lazy" decoding="async">
-            <figcaption>I vattnet</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/sv/venu/after.webp" width="474" height="720" alt="Efter badet: sammanfattning och känsla" loading="lazy" decoding="async">
-            <figcaption>Efter badet</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Fler säkerhetsråd">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Säkerhet</h2>
-          <p class="sec-lead">Kallt vatten är allvar. Det här är allmänna säkerhetspåminnelser, inte medicinska råd. Du bestämmer när du går i och när du går upp.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Gå aldrig i ensam</h3>
-              <p>Gå alltid tillsammans med någon som kan hjälpa om något händer, eller se till att någon på land håller koll på dig.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Ge kroppen tid</h3>
-              <p>Om du är ny i kallt vatten, vänj dig successivt i stället för att börja med ett långt bad i mycket kallt vatten.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Håll de första baden korta</h3>
-              <p>Många börjar med bara kort tid i vattnet och ökar långsamt. Det finns ingen tid du “bör” hålla ut.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Gå upp när du känner det</h3>
-              <p>Lämna vattnet så snart du känner att du bör — kraftiga frossa, smärta, domningar, förvirring, eller bara en känsla av att det räcker. Cold Dip säger aldrig åt dig att gå upp, och sätter aldrig en måltid. Din senaste tid är bara en referens.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Värm upp efteråt</h3>
-              <p>Torka dig och värm upp så snart du kan efter att du gått upp. Ha varma kläder redo innan du går i.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>När du har gått upp kan kroppstemperaturen i kärnan fortsätta sjunka en stund när kallare blod kommer tillbaka från hud och armar och ben. Det kallas ofta afterdrop. Fortsätt värma upp, ta det lugnt och vänta tills du mår bra innan du kör eller cyklar.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Inte en medicinteknisk produkt</h3>
-              <p>Cold Dip är en registreringsapp, inte en medicinteknisk produkt, och ger inte medicinska råd. Den kan inte säga om det är säkert för dig att gå i kallt vatten. Har du ett hälsotillstånd, är du gravid, eller är du osäker, tala först med en kvalificerad yrkesperson.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Visa alla Pro-funktioner och jämförelse">
+<section id="pro" class="pro-band" data-mfold="Visa alla Pro-funktioner och jämförelse">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Kommer snart till Connect IQ Store</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Tidstipset är inte ett medicinskt råd och betyder inte att ett pass är säkert. Kallt vatten och bastu innebär risker. Rådfråga en läkare, gå aldrig ensam och använd ditt eget omdöme. Du har kontrollen hela tiden.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Visa alla steg">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Så använder du den</h2>
+        <p class="sec-lead">Några saker folk ofta frågar om efter installationen.</p>
+        <div class="quick-start">
+          <h3>Första vinterdoppet i 4 steg</h3>
+          <ol class="quick-steps">
+            <li><b>Öppna</b> Cold Dip från aktivitetslistan på klockan.</li>
+            <li><b>Ställ in vattentemperaturen</b> innan du går i, eller efteråt. Lufttemperaturen kommer från telefonen.</li>
+            <li><b>Tryck på START</b> när du går i vattnet. Appen följer tid, puls och larm.</li>
+            <li><b>Tryck på STOP och Spara</b> när du går upp. Doppet synkas till Garmin Connect, och till Strava om Garmin Connect är anslutet.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip på en Garmin-klocka från start till sparad aktivitet"></video>
+            <figcaption>Inspelat i Garmins simulator (Venu 2 Plus), tiden är snabbspolad.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Se på 1 minut</h3>
+            <ol>
+            <li>Öppna Cold Dip på land. Ställ in vattentemperaturen med − / + och tryck START (översta knappen).</li>
+            <li><b>På land</b>: tiden går medan du gör dig redo. Tryck på översta knappen när du går i vattnet.</li>
+            <li><b>I vattnet</b>: tid i vattnet, tid till målet, puls och vattentemperatur. Tryck på översta knappen när du går upp.</li>
+            <li>Bakåt-knappen öppnar den vanliga menyn under passet.</li>
+            <li><b>Efter badet</b>: tid sedan du gick upp och nedräkning för afterdrop (uppvärmning). Översta knappen → <b>Avsluta</b>.</li>
+            <li><b>Känsla</b>: översta knappen ändrar betyget, nedersta = OK.</li>
+            <li><b>Sammanfattning</b> → <b>Spara</b>. Aktiviteten skickas till Garmin Connect. Om Garmin Connect är kopplat till Strava synkas den dit också.</li>
+            <li>Inställningar: tryck på övre delen av startskärmen eller håll in menyknappen → <b>Meny</b>: Profil, Checklista, Vibration och ljud, Målinställningar.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Hur installerar jag appen?</h3></summary>
+            <p class="answer">På Garmin installerar du den från Connect IQ Store-appen i telefonen. Wear OS finns på Google Play, med 7 dagars gratis provperiod. Apple Watch finns i <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-sv">App Store</a> utanför EU, och kommer snart i EU. På klockan hittar du Cold Dip (Vinterbad) i listan över aktiviteter / appar.</p>
+          </details>
+          <details>
+            <summary><h3>Hur ställer jag in vattentemperaturen?</h3></summary>
+            <p class="answer">I profilen ”Vak” ställer du in den med knapparna − / + på startskärmen. I andra profiler görs det via menyn: ”Vattentemp. manuellt”. Om du ser ”--°C” i vattnet har temperaturen inte ställts in ännu.</p>
+          </details>
+          <details>
+            <summary><h3>Var finns mina data i Garmin Connect?</h3></summary>
+            <p class="answer">Öppna aktiviteten, gå till fliken ”Statistik” och scrolla ner till avsnittet ”Connect IQ”. Där finns puls, vattentemperatur, väder, känsla och tiderna för varje fas. Rutorna på skärmen ”Översikt” sätts av Garmin — appen kan inte ändra dem. Om Garmin Connect är kopplat till Strava synkas samma aktivitet till Strava automatiskt.</p>
+          </details>
+          <details>
+            <summary><h3>Fungerar den med Strava?</h3></summary>
+            <p class="answer">Ja, på Garmin. Cold Dip sparar varje pass som en vanlig aktivitet i Garmin Connect. Om Garmin Connect är kopplat till Strava synkas varje dopp till Strava automatiskt, med tid, puls och GPS. Cold Dip kopplar inte själv till Strava. Den använder länken du redan har mellan Garmin Connect och Strava.</p>
+          </details>
+          <details>
+            <summary><h3>Mäter klockan kroppstemperatur?</h3></summary>
+            <p class="answer">Nej. Klockan kan inte mäta kroppstemperatur. Sensorn visar klockans egen temperatur, som påverkas av huden och luften. I Cold Dip skriver du in vattentemperaturen manuellt.</p>
+          </details>
+          <details>
+            <summary><h3>Hur är det med kalorier?</h3></summary>
+            <p class="answer">Kalorierna uppskattas av klockan utifrån pulsen, de räknas inte av Cold Dip.</p>
+          </details>
+          <details>
+            <summary><h3>Fungerar den utan telefon?</h3></summary>
+            <p class="answer">Ja. Inspelningen sker i klockan, så telefonen kan ligga kvar i väskan. Utan telefon missar du bara vädret, eftersom det kommer från Garmins väder i telefonen. Aktiviteten synkas till Garmin Connect nästa gång klockan ansluter till telefonen. Telefonen behövs för att installera appen och låsa upp Pro. Om Garmin Connect är kopplat till Strava går doppet dit också.</p>
+          </details>
+          <details>
+            <summary><h3>Hur mäts vattentemperaturen?</h3></summary>
+            <p class="answer">Klockan kan inte mäta vattentemperaturen själv — sensorn mäter klockan, som värms av huden och luften. I Cold Dip ställer du in vattentemperaturen med − / + (eller i menyn), och när du gått upp frågar appen efter den. Har du en parkopplad Garmin Tempe-sensor använder appen dess värde. Klocksensorn och lufttemperaturen visas aldrig som vattentemperatur.</p>
+          </details>
+          <details>
+            <summary><h3>Vad ger Pro?</h3></summary>
+            <p class="answer">Pro är valfritt och appen förblir gratis. Pro ger bastu, kall dusch, guidad kontrast och andningsförberedelse, egna larm, säsongsstatistik, rekord genom tiderna och för säsongen (kallaste vattnet, längsta passet), märken och dagliga sviter, extra skärmar och teman, ett enkelt läge som funkar med handskar, en tidsledtråd efter vattentemperatur (en ledtråd, aldrig en gräns) och en pulsgraf. Engångspris 4,99 USD efter 7 dagars gratis provperiod. <a href="#pro">Se alla Pro-funktioner</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Hur fungerar KiezelPays upplåsningskod?</h3></summary>
+            <p class="answer">Betalningen sker via KiezelPay. När du vill behålla Pro visar klockan en 6-siffrig kod. Ange den på <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (för betalda urtavlor: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) och betala en gång. Ha telefonen nära med Garmin Connect och Bluetooth på — klockan låses upp via den anslutningen, oftast inom 5 minuter.</p>
+          </details>
+          <details>
+            <summary><h3>Hur köper jag Pro?</h3></summary>
+            <p class="answer">Öppna Cold Dip på klockan och välj en Pro-profil, eller öppna Pro i menyn. En 6-siffrig kod visas på klockan. Ange den på <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> och betala med kort eller PayPal — ett engångsköp på 4,99 USD (plus moms, om det tillkommer). Håll telefonen i närheten, med Garmin Connect och Bluetooth: Pro låses upp via den anslutningen, vanligtvis inom några minuter. Du kan prova Pro gratis i 7 dagar först.</p>
+          </details>
+          <details>
+            <summary><h3>Vilka klockor stöds?</h3></summary>
+            <p class="answer">Över 130 Garmin-klockor med Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover med flera. Pro kräver Connect IQ 4 eller nyare. Mycket gamla modeller som Forerunner 920XT stöds inte. <a href="#watches">Kolla din modell</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Och Amazfit, Huawei, Wear OS och Apple Watch?</h3></summary>
+            <p class="answer">En version för Amazfit (Zepp OS) finns redan i Zepp App Store — öppna Zepp-appen, gå till App Store och sök efter “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) finns på <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, med 7 dagars gratis provperiod. Apple Watch finns i <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-sv">App Store</a> utanför EU, och kommer snart i EU. Huawei är fortfarande på gång — inget datum än. <a href="#notify">Få besked</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Vad vinterbadare säger</h2>
+        <p class="sec-lead">Snittbetyg 4,3 ★ från 38 omdömen i Connect IQ Store och över 1000 nedladdningar.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Super, mitt första vinterdopp med appen är gjort, den fungerar! Precis vad jag behövde! Tack <small>(Översatt från polska)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Fantastisk app. Testad vid vinterbad. Allt fungerar bra <small>(Översatt från polska)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Fungerar till och med på en äldre Garmin — stora applåder till skaparen <small>(Översatt från polska)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Toppen!💙 <small>(Översatt från polska)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/sv-SE/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Läs alla recensioner i Connect IQ</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">På klockan</h2>
+        <p class="sec-lead">Ett dopp från start till sparat — riktiga skärmar från Garmin-simulatorn.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animering: Cold Dip på en Garmin-klocka — på land, i vattnet, efter doppet, välmående och sparat"></video>
+            <figcaption>Riktig inspelning från Garmin-simulatorn (Venu 2 Plus), tiden uppsnabbad.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/sv/venu/start.webp" width="474" height="720" alt="Startskärm: GPS, väder och vattentemperatur innan du går i" loading="lazy" decoding="async">
+            <figcaption>Innan du går i</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/sv/venu/water.webp" width="474" height="720" alt="I vattnet: tid och puls" loading="lazy" decoding="async">
+            <figcaption>I vattnet</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/sv/venu/after.webp" width="474" height="720" alt="Efter badet: sammanfattning och känsla" loading="lazy" decoding="async">
+            <figcaption>Efter badet</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Fler säkerhetsråd">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Säkerhet</h2>
+          <p class="sec-lead">Kallt vatten är allvar. Det här är allmänna säkerhetspåminnelser, inte medicinska råd. Du bestämmer när du går i och när du går upp.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Gå aldrig i ensam</h3>
+              <p>Gå alltid tillsammans med någon som kan hjälpa om något händer, eller se till att någon på land håller koll på dig.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Ge kroppen tid</h3>
+              <p>Om du är ny i kallt vatten, vänj dig successivt i stället för att börja med ett långt bad i mycket kallt vatten.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Håll de första baden korta</h3>
+              <p>Många börjar med bara kort tid i vattnet och ökar långsamt. Det finns ingen tid du “bör” hålla ut.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Gå upp när du känner det</h3>
+              <p>Lämna vattnet så snart du känner att du bör — kraftiga frossa, smärta, domningar, förvirring, eller bara en känsla av att det räcker. Cold Dip säger aldrig åt dig att gå upp, och sätter aldrig en måltid. Din senaste tid är bara en referens.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Värm upp efteråt</h3>
+              <p>Torka dig och värm upp så snart du kan efter att du gått upp. Ha varma kläder redo innan du går i.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>När du har gått upp kan kroppstemperaturen i kärnan fortsätta sjunka en stund när kallare blod kommer tillbaka från hud och armar och ben. Det kallas ofta afterdrop. Fortsätt värma upp, ta det lugnt och vänta tills du mår bra innan du kör eller cyklar.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Inte en medicinteknisk produkt</h3>
+              <p>Cold Dip är en registreringsapp, inte en medicinteknisk produkt, och ger inte medicinska råd. Den kan inte säga om det är säkert för dig att gå i kallt vatten. Har du ett hälsotillstånd, är du gravid, eller är du osäker, tala först med en kvalificerad yrkesperson.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Aktuell version</span>
             </div>
-            <p>Rangerna är gratis, bara för skojs skull — ingen tävlar mot någon: Pingvin (1), Säl (5, 7 dagar Pro gratis), Gerillavalross (15, en kod till urtavlan Mors Komandos 2026/2027), Veteranvalross (30, −30 % på Mors Level / Dip Goals, koder kommer snart) och Legendvalross (50, en kod till en guldurtavla efter val: Mors Legenda Król 2026/2027 eller Mors Legenda Posejdon 2026/2027). Högst ett dopp per dag räknas (säsong 1 september – 31 maj), och ett pass bara i bastun räknas inte. Det är tre separata urtavlor för säsongen, snart i Connect IQ-butiken, gratis att installera: de förtjänas med en rang i Cold Dip. De ingår inte i paketen för 5,99 / 7,99 USD, och nya urtavlor kommer varje säsong.</p>
+            <p>Du kan nu ställa in vattentemperaturen under 0°C. Tidtagning, puls och sparande i Garmin Connect förblir gratis.</p>
             <p>Alla rekord — kallaste vattnet och längsta passet, genom tiderna och för säsongen — ingår nu i Pro. De sparas fortfarande för alla, och den kostnadsfria appen visar “Nytt rekord! Se det i Pro”. En engångsförfrågan om betyg visas efter det 3:e doppet. Tidtagning, puls och sparande i Garmin Connect förblir gratis. På äldre och svartvita klockor utan Pro förblir rekorden gratis.</p>
-            <p>Vattentemperaturen kan nu ställas in under 0°C.</p>
+            <p>Rangerna är gratis, bara för skojs skull — ingen tävlar mot någon: Pingvin (1), Säl (5, 7 dagar Pro gratis), Gerillavalross (15, en kod till urtavlan Mors Komandos 2026/2027), Veteranvalross (30, −30 % på Mors Level / Dip Goals, koder kommer snart) och Legendvalross (50, en kod till en guldurtavla efter val: Mors Legenda Król 2026/2027 eller Mors Legenda Posejdon 2026/2027). Högst ett dopp per dag räknas (säsong 1 september – 31 maj), och ett pass bara i bastun räknas inte. Det är tre separata urtavlor för säsongen, snart i Connect IQ-butiken, gratis att installera: de förtjänas med en rang i Cold Dip. De ingår inte i paketen för 5,99 / 7,99 USD, och nya urtavlor kommer varje säsong.</p>
           </li>
           <li>
             <div class="ch-head">

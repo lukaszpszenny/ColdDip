@@ -162,7 +162,8 @@
     "Weer vanaf je telefoon",
     "GPS-kaart van je dip",
     "Hoe je je voelde, 1–5",
-    "Opgeslagen als een eigen activiteit"
+    "Opgeslagen als een eigen activiteit",
+    "Synchronisatie met Strava via Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Waar staan mijn gegevens in Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Open de activiteit, ga naar het tabblad Statistieken en scroll naar het gedeelte “Connect IQ”. Hartslag, watertemperatuur, weer, hoe je je voelde en de fasetijden staan daar allemaal. De tegels op het overzichtsscherm stelt Garmin in — de app kan ze niet wijzigen."
+        "text": "Open de activiteit, ga naar het tabblad Statistieken en scroll naar het gedeelte “Connect IQ”. Hartslag, watertemperatuur, weer, hoe je je voelde en de fasetijden staan daar allemaal. De tegels op het overzichtsscherm stelt Garmin in — de app kan ze niet wijzigen. Als Garmin Connect met Strava is gekoppeld, synchroniseert dezelfde activiteit automatisch met Strava."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Werkt het met Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Ja, op Garmin. Cold Dip slaat elke sessie op als een gewone activiteit in Garmin Connect. Als Garmin Connect met Strava is gekoppeld, synchroniseert elke koude duik automatisch met Strava, met tijd, hartslag en GPS. Cold Dip maakt zelf geen verbinding met Strava. Het gebruikt de koppeling die je al hebt tussen Garmin Connect en Strava."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Werkt hij zonder mijn telefoon?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Ja. De registratie draait op het horloge, dus je telefoon kan in je tas blijven. Zonder telefoon mis je alleen het weer, omdat dat van het Garmin-weer op de telefoon komt. De activiteit synchroniseert met Garmin Connect de volgende keer dat het horloge met je telefoon verbindt. Je hebt de telefoon nodig om de app te installeren en om Pro te ontgrendelen."
+        "text": "Ja. De registratie draait op het horloge, dus je telefoon kan in je tas blijven. Zonder telefoon mis je alleen het weer, omdat dat van het Garmin-weer op de telefoon komt. De activiteit synchroniseert met Garmin Connect de volgende keer dat het horloge met je telefoon verbindt. Je hebt de telefoon nodig om de app te installeren en om Pro te ontgrendelen. Als Garmin Connect met Strava is gekoppeld, gaat de duik ook daarheen."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">NIEUW</span>
           <span>Cold Dip is er nu voor Wear OS</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Wat is nieuw</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Gratis downloaden</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Bekijk de wijzerplaten</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Op deze pagina">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Werkt hij op jouw horloge?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Wat is nieuw</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Seizoensoverzicht, eigen alarmen in het water, badges en reeksen, sauna en contrast, een eenvoudige modus voor handschoenen, een tijdsuggestie en complicaties op de wijzerplaat.</p>
+            <p class="pro-spotlight-unlock">7 dagen gratis, daarna eenmalig 4,99 USD via <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Bekijk wat Pro opent</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animatie: Cold Dip op een Garmin-horloge — aan de wal, in het water, na het uitstappen, hoe je je voelt en opslaan"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Platforms</p>
-        <p class="platforms-lead">Cold Dip is vandaag beschikbaar op Garmin-horloges. De Amazfit-versie (Zepp OS) is al beschikbaar in de Zepp App Store. Wear OS is nu beschikbaar, met 7 dagen gratis proberen. Apple Watch is beschikbaar in de App Store buiten de EU, en binnenkort in de EU. Huawei is nog onderweg.</p>
+        <p class="platforms-lead">Garmin is gratis op 130+ Connect IQ-horloges. Wear OS en Amazfit zijn beschikbaar. Apple Watch staat in de App Store buiten de EU en komt binnenkort in de EU. Suunto en Huawei zijn gepland.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Nu beschikbaar</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ horloges · Connect IQ</span></span>
+              <span class="platforms-status">Gratis</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Nu beschikbaar in de Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Binnenkort</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-nl">
               <span class="badge-new platforms-ribbon">NIEUW</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Nu beschikbaar</span>
+              <span class="platforms-status">Beschikbaar</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-nl.png" alt="Ontdek het op Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Beschikbaar</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-nl">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">In de App Store buiten de EU. In de EU binnenkort.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store buiten de EU</span></span>
+              <span class="platforms-status">Binnenkort in de EU</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-nl.svg" alt="Download in de App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto en Huawei <span class="platforms-note">Houd me op de hoogte</span></span>
+              <span class="platforms-status">Gepland</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Werkt hij op jouw horloge?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Ondersteund"
+      data-i18n-copy="Kopieer"
+      data-i18n-copied="Gekopieerd"
+      data-i18n-gmail="Schrijf via Gmail"
+      data-i18n-more="{n} meer resultaten — typ iets meer om de lijst te beperken."
+      data-i18n-not-found="Dit model staat niet op de lijst met ondersteunde horloges."
+      data-i18n-not-found-body="Cold Dip werkt alleen op Garmin-horloges met Connect IQ 3.0 of nieuwer."
+      data-i18n-legacy="Dit is een ouder horloge met Connect IQ 1.x of 2.x, dus Cold Dip kan er niet op draaien. Het mist de functies die de app nodig heeft, en er is niet genoeg geheugen."
+      data-i18n-ask="Vraag of je model kan worden toegevoegd"
+      data-i18n-ask-subject="Cold Dip – wordt dit horloge ondersteund?"
+      data-i18n-empty="Begin een modelnaam te typen om te zien of het wordt ondersteund."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Alleen de gratis app">
+      <div class="wrap">
+        <h2 class="sec-title">Werkt hij op jouw horloge?</h2>
+        <p class="sec-lead">Zoek je model. De lijst komt overeen met de 133 horloges in Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Horlogemodel</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="bijv. Venu 2 Plus of Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Zeer oude Connect IQ 1.x-horloges, zoals de Forerunner 920XT, kunnen niet worden ondersteund. Pro heeft een nieuwer horloge nodig — zoek je model om te zien of het erbij zit.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Andere apps van de maker">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Opgeslagen als een eigen activiteit</h3>
-            <p>Alles wordt in Garmin Connect opgeslagen als een eigen activiteit, niet als een zwemronde.</p>
+            <p>Alles wordt in Garmin Connect opgeslagen als een eigen activiteit, niet als een zwemronde. Als Garmin Connect aan Strava is gekoppeld, synchroniseert de duik ook daarheen, met tijd, hartslag en GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Toon alle stappen">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Hoe het werkt</h2>
-        <p class="sec-lead">Een paar dingen die mensen vaak vragen na het installeren.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip op een Garmin-horloge van start tot opgeslagen activiteit"></video>
-            <figcaption>Opgenomen in de Garmin-simulator (Venu 2 Plus), tijd versneld.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Bekijk het in 1 minuut</h3>
-            <ol>
-            <li>Open Cold Dip aan de wal. Stel de watertemperatuur in met − / + en druk op START (bovenste knop).</li>
-            <li><b>Aan de wal</b>: de timer loopt terwijl je je klaarmaakt. Druk op de bovenste knop als je het water in gaat.</li>
-            <li><b>In het water</b>: tijd in het water, tijd tot het referentiepunt, hartslag en watertemperatuur. Druk op de bovenste knop als je eruit stapt.</li>
-            <li>De Terug-knop tijdens de sessie opent het normale menu.</li>
-            <li><b>Na het uitstappen</b>: tijd sinds je eruit stapte en de afterdrop-aftelling (opwarming). Bovenste knop → <b>Afronden</b>.</li>
-            <li><b>Gevoel</b>: de bovenste knop verandert de beoordeling, de onderste knop = OK.</li>
-            <li><b>Overzicht</b> → <b>Opslaan</b>. De activiteit gaat naar Garmin Connect.</li>
-            <li>Opties: op het startscherm tik je boven op het scherm of houd je de menuknop ingedrukt → <b>Menu</b>: Profiel, Checklist, Trilling en geluid, Doelinstellingen.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Hoe installeer ik hem?</h3></summary>
-            <p class="answer">Op Garmin installeer je hem via de Connect IQ Store-app op je telefoon. Wear OS staat in Google Play, met 7 dagen gratis proberen. Apple Watch is beschikbaar in de <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-nl">App Store</a> buiten de EU, en binnenkort in de EU. Op het horloge vind je Cold Dip in de lijst met activiteiten / apps.</p>
-          </details>
-          <details>
-            <summary><h3>Hoe stel ik de watertemperatuur in?</h3></summary>
-            <p class="answer">In het profiel “Wak” gebruik je de knoppen − / + op het startscherm. In andere profielen stel je het in via het menu: “Handmatige watertemp.” Als je “--°C” in het water ziet, is de temperatuur nog niet ingesteld.</p>
-          </details>
-          <details>
-            <summary><h3>Waar staan mijn gegevens in Garmin Connect?</h3></summary>
-            <p class="answer">Open de activiteit, ga naar het tabblad Statistieken en scroll naar het gedeelte “Connect IQ”. Hartslag, watertemperatuur, weer, hoe je je voelde en de fasetijden staan daar allemaal. De tegels op het overzichtsscherm stelt Garmin in — de app kan ze niet wijzigen.</p>
-          </details>
-          <details>
-            <summary><h3>Meet het horloge de lichaamstemperatuur?</h3></summary>
-            <p class="answer">Nee. Het horloge kan de lichaamstemperatuur niet meten. De sensor leest de temperatuur van het horloge zelf, beïnvloed door je huid en de lucht. De watertemperatuur in Cold Dip voer je handmatig in.</p>
-          </details>
-          <details>
-            <summary><h3>En calorieën?</h3></summary>
-            <p class="answer">Calorieën worden door het horloge geschat op basis van de hartslag, niet berekend door Cold Dip.</p>
-          </details>
-          <details>
-            <summary><h3>Werkt hij zonder mijn telefoon?</h3></summary>
-            <p class="answer">Ja. De registratie draait op het horloge, dus je telefoon kan in je tas blijven. Zonder telefoon mis je alleen het weer, omdat dat van het Garmin-weer op de telefoon komt. De activiteit synchroniseert met Garmin Connect de volgende keer dat het horloge met je telefoon verbindt. Je hebt de telefoon nodig om de app te installeren en om Pro te ontgrendelen.</p>
-          </details>
-          <details>
-            <summary><h3>Hoe wordt de watertemperatuur gemeten?</h3></summary>
-            <p class="answer">Het horloge kan de watertemperatuur niet zelf meten — de ingebouwde sensor leest het horloge, opgewarmd door je huid en de lucht. In Cold Dip stel je de watertemperatuur in met − / + (of in het menu), en nadat je eruit stapt vraagt de app ernaar. Als je een gekoppelde Garmin Tempe-sensor hebt, gebruikt de app die meting. De horlogesensor en de luchttemperatuur worden nooit als watertemperatuur voorgesteld.</p>
-          </details>
-          <details>
-            <summary><h3>Wat levert Pro me op?</h3></summary>
-            <p class="answer">Pro is optioneel en de app blijft gratis. Pro voegt sauna, koude douche, begeleid contrast en ademvoorbereiding toe, eigen meldingen, seizoensstatistieken, records aller tijden en dit seizoen (koudste water, langste dip), badges en dagelijkse reeksen, extra schermen en thema's, een handschoenvriendelijke eenvoudige modus, een tijdhint op basis van de watertemperatuur (een hint, nooit een limiet) en een hartslaggrafiek. Het kost eenmalig $4.99 na een gratis proef van 7 dagen. <a href="#pro">Bekijk alle Pro-functies</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Hoe werkt de KiezelPay-ontgrendelcode?</h3></summary>
-            <p class="answer">Betalingen lopen via KiezelPay. Als je Pro wilt houden, toont het horloge een 6-cijferige code. Voer die in op <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (voor de betaalde wijzerplaten: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) en betaal één keer. Houd je telefoon in de buurt met Garmin Connect en Bluetooth aan — het horloge ontgrendelt via die verbinding, meestal binnen 5 minuten.</p>
-          </details>
-          <details>
-            <summary><h3>Hoe koop ik Pro?</h3></summary>
-            <p class="answer">Open Cold Dip op je horloge en kies een Pro-profiel, of open Pro in het menu. Er verschijnt een 6-cijferige code op het horloge. Voer die in op <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> en betaal met kaart of PayPal — een eenmalige betaling van $4.99 (plus btw, indien van toepassing). Houd je telefoon in de buurt, met Garmin Connect en Bluetooth: Pro wordt via die verbinding ontgrendeld, meestal binnen een paar minuten. Je kunt Pro eerst 7 dagen gratis uitproberen.</p>
-          </details>
-          <details>
-            <summary><h3>Welke horloges worden ondersteund?</h3></summary>
-            <p class="answer">Meer dan 130 Garmin-horloges met Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover en meer. Pro heeft Connect IQ 4 of nieuwer nodig. Zeer oude modellen zoals de Forerunner 920XT worden niet ondersteund. <a href="#watches">Controleer je model</a>.</p>
-          </details>
-          <details>
-            <summary><h3>En Amazfit, Huawei, Wear OS en Apple Watch?</h3></summary>
-            <p class="answer">Een versie voor Amazfit (Zepp OS) is al beschikbaar in de Zepp App Store — open de Zepp-app, ga naar de App Store en zoek op “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) staat in <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, met 7 dagen gratis proberen. Apple Watch is beschikbaar in de <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-nl">App Store</a> buiten de EU, en binnenkort in de EU. Huawei is nog in voorbereiding — nog geen datum. <a href="#notify">Ontvang een seintje</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Ondersteund"
-      data-i18n-copy="Kopieer"
-      data-i18n-copied="Gekopieerd"
-      data-i18n-gmail="Schrijf via Gmail"
-      data-i18n-more="{n} meer resultaten — typ iets meer om de lijst te beperken."
-      data-i18n-not-found="Dit model staat niet op de lijst met ondersteunde horloges."
-      data-i18n-not-found-body="Cold Dip werkt alleen op Garmin-horloges met Connect IQ 3.0 of nieuwer."
-      data-i18n-legacy="Dit is een ouder horloge met Connect IQ 1.x of 2.x, dus Cold Dip kan er niet op draaien. Het mist de functies die de app nodig heeft, en er is niet genoeg geheugen."
-      data-i18n-ask="Vraag of je model kan worden toegevoegd"
-      data-i18n-ask-subject="Cold Dip – wordt dit horloge ondersteund?"
-      data-i18n-empty="Begin een modelnaam te typen om te zien of het wordt ondersteund."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Alleen de gratis app">
-      <div class="wrap">
-        <h2 class="sec-title">Werkt hij op jouw horloge?</h2>
-        <p class="sec-lead">Zoek je model. De lijst komt overeen met de 133 horloges in Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Horlogemodel</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="bijv. Venu 2 Plus of Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Zeer oude Connect IQ 1.x-horloges, zoals de Forerunner 920XT, kunnen niet worden ondersteund. Pro heeft een nieuwer horloge nodig — zoek je model om te zien of het erbij zit.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Wat winterzwemmers zeggen</h2>
-        <p class="sec-lead">Gemiddelde beoordeling 4,3 ★ uit 38 beoordelingen in de Connect IQ Store en 1000+ downloads.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Super, mijn eerste ijsbad met de app zit erop, het werkt! Precies wat ik nodig had! Dank je <small>(Vertaald uit het Pools)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Geweldige app. Getest tijdens het winterzwemmen. Alles werkt goed <small>(Vertaald uit het Pools)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Werkt zelfs op een oudere Garmin — groot applaus voor de maker <small>(Vertaald uit het Pools)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Top spul!💙 <small>(Vertaald uit het Pools)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Lees alle beoordelingen in Connect IQ</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Op het horloge</h2>
-        <p class="sec-lead">Eén dip van start tot opslaan — echte schermen uit de Garmin-simulator.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animatie: Cold Dip op een Garmin-horloge — aan de wal, in het water, na het uitstappen, hoe je je voelt en opslaan"></video>
-            <figcaption>Echte opname uit de Garmin-simulator (Venu 2 Plus), tijd versneld.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/en/venu/start.webp" width="474" height="720" alt="Startscherm: GPS, weer en watertemperatuur voordat je erin gaat" loading="lazy" decoding="async">
-            <figcaption>Voordat je erin gaat</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/en/venu/water.webp" width="474" height="720" alt="In het water: tijd en hartslag" loading="lazy" decoding="async">
-            <figcaption>In het water</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/en/venu/after.webp" width="474" height="720" alt="Nadat je eruit stapt: overzicht en hoe je je voelt" loading="lazy" decoding="async">
-            <figcaption>Nadat je eruit stapt</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="Meer veiligheidstips">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Blijf veilig</h2>
-          <p class="sec-lead">Koud water is serieus. Dit zijn algemene veiligheidsherinneringen, geen medisch advies. Jij bepaalt wanneer je erin gaat en wanneer je eruit stapt.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Ga nooit alleen</h3>
-              <p>Ga altijd met iemand mee die kan helpen als je in de problemen komt, of zorg dat iemand aan de wal op je let.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Geef je lichaam de tijd</h3>
-              <p>Als je nieuw bent in koud water, wen er dan geleidelijk aan in plaats van te beginnen met een lange dip in heel koud water.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Houd de eerste dips kort</h3>
-              <p>Veel mensen beginnen met maar een korte tijd in het water en bouwen langzaam op. Er is geen tijd die je “moet” volhouden.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Stap eruit wanneer je het voelt</h3>
-              <p>Verlaat het water zodra je voelt dat het moet — hevig rillen, pijn, verdoving, verwarring, of gewoon het gevoel dat het genoeg is. Cold Dip zegt nooit dat je eruit moet, en zet nooit een doeltijd om te verbreken. Je laatste tijd is alleen een referentie.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Warm daarna op</h3>
-              <p>Word zo snel mogelijk droog en warm nadat je eruit stapt. Zorg dat warme kleren klaarliggen voordat je erin gaat.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Nadat je eruit stapt, kan je kerntemperatuur nog een tijd dalen terwijl koeler bloed terugkomt uit huid en ledematen. Dat heet vaak afterdrop. Blijf opwarmen, doe het rustig aan, en wacht tot je je goed voelt voordat je gaat rijden of fietsen.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Geen medisch hulpmiddel</h3>
-              <p>Cold Dip is een registratie-app, geen medisch hulpmiddel, en geeft geen medisch advies. Hij kan je niet vertellen of het veilig is om koud water in te gaan. Bij een gezondheidsklacht, zwangerschap of twijfel: praat eerst met een bevoegd professional.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Toon alle Pro-functies en vergelijking">
+<section id="pro" class="pro-band" data-mfold="Toon alle Pro-functies en vergelijking">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Binnenkort in de Connect IQ Store</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">De tijdhint is geen medisch advies en betekent niet dat een sessie veilig is. Koud water en sauna zijn riskant. Raadpleeg een arts, ga nooit alleen, en gebruik je eigen oordeel. Jij houdt de hele tijd de controle.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Toon alle stappen">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Hoe het werkt</h2>
+        <p class="sec-lead">Een paar dingen die mensen vaak vragen na het installeren.</p>
+        <div class="quick-start">
+          <h3>Eerste koude duik in 4 stappen</h3>
+          <ol class="quick-steps">
+            <li><b>Open</b> Cold Dip in de activiteitenlijst op je horloge.</li>
+            <li><b>Stel de watertemperatuur in</b> voor je erin gaat, of erna. De luchttemperatuur komt van je telefoon.</li>
+            <li><b>Druk op START</b> als je het water in gaat. De app volgt tijd, hartslag en alarmen.</li>
+            <li><b>Druk op STOP en Opslaan</b> als je eruit komt. De dip synchroniseert met Garmin Connect, en met Strava als Garmin Connect gekoppeld is.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Video: Cold Dip op een Garmin-horloge van start tot opgeslagen activiteit"></video>
+            <figcaption>Opgenomen in de Garmin-simulator (Venu 2 Plus), tijd versneld.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Bekijk het in 1 minuut</h3>
+            <ol>
+            <li>Open Cold Dip aan de wal. Stel de watertemperatuur in met − / + en druk op START (bovenste knop).</li>
+            <li><b>Aan de wal</b>: de timer loopt terwijl je je klaarmaakt. Druk op de bovenste knop als je het water in gaat.</li>
+            <li><b>In het water</b>: tijd in het water, tijd tot het referentiepunt, hartslag en watertemperatuur. Druk op de bovenste knop als je eruit stapt.</li>
+            <li>De Terug-knop tijdens de sessie opent het normale menu.</li>
+            <li><b>Na het uitstappen</b>: tijd sinds je eruit stapte en de afterdrop-aftelling (opwarming). Bovenste knop → <b>Afronden</b>.</li>
+            <li><b>Gevoel</b>: de bovenste knop verandert de beoordeling, de onderste knop = OK.</li>
+            <li><b>Overzicht</b> → <b>Opslaan</b>. De activiteit gaat naar Garmin Connect. Als Garmin Connect met Strava is gekoppeld, synchroniseert die ook daarheen.</li>
+            <li>Opties: op het startscherm tik je boven op het scherm of houd je de menuknop ingedrukt → <b>Menu</b>: Profiel, Checklist, Trilling en geluid, Doelinstellingen.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Hoe installeer ik hem?</h3></summary>
+            <p class="answer">Op Garmin installeer je hem via de Connect IQ Store-app op je telefoon. Wear OS staat in Google Play, met 7 dagen gratis proberen. Apple Watch is beschikbaar in de <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-nl">App Store</a> buiten de EU, en binnenkort in de EU. Op het horloge vind je Cold Dip in de lijst met activiteiten / apps.</p>
+          </details>
+          <details>
+            <summary><h3>Hoe stel ik de watertemperatuur in?</h3></summary>
+            <p class="answer">In het profiel “Wak” gebruik je de knoppen − / + op het startscherm. In andere profielen stel je het in via het menu: “Handmatige watertemp.” Als je “--°C” in het water ziet, is de temperatuur nog niet ingesteld.</p>
+          </details>
+          <details>
+            <summary><h3>Waar staan mijn gegevens in Garmin Connect?</h3></summary>
+            <p class="answer">Open de activiteit, ga naar het tabblad Statistieken en scroll naar het gedeelte “Connect IQ”. Hartslag, watertemperatuur, weer, hoe je je voelde en de fasetijden staan daar allemaal. De tegels op het overzichtsscherm stelt Garmin in — de app kan ze niet wijzigen. Als Garmin Connect met Strava is gekoppeld, synchroniseert dezelfde activiteit automatisch met Strava.</p>
+          </details>
+          <details>
+            <summary><h3>Werkt het met Strava?</h3></summary>
+            <p class="answer">Ja, op Garmin. Cold Dip slaat elke sessie op als een gewone activiteit in Garmin Connect. Als Garmin Connect met Strava is gekoppeld, synchroniseert elke koude duik automatisch met Strava, met tijd, hartslag en GPS. Cold Dip maakt zelf geen verbinding met Strava. Het gebruikt de koppeling die je al hebt tussen Garmin Connect en Strava.</p>
+          </details>
+          <details>
+            <summary><h3>Meet het horloge de lichaamstemperatuur?</h3></summary>
+            <p class="answer">Nee. Het horloge kan de lichaamstemperatuur niet meten. De sensor leest de temperatuur van het horloge zelf, beïnvloed door je huid en de lucht. De watertemperatuur in Cold Dip voer je handmatig in.</p>
+          </details>
+          <details>
+            <summary><h3>En calorieën?</h3></summary>
+            <p class="answer">Calorieën worden door het horloge geschat op basis van de hartslag, niet berekend door Cold Dip.</p>
+          </details>
+          <details>
+            <summary><h3>Werkt hij zonder mijn telefoon?</h3></summary>
+            <p class="answer">Ja. De registratie draait op het horloge, dus je telefoon kan in je tas blijven. Zonder telefoon mis je alleen het weer, omdat dat van het Garmin-weer op de telefoon komt. De activiteit synchroniseert met Garmin Connect de volgende keer dat het horloge met je telefoon verbindt. Je hebt de telefoon nodig om de app te installeren en om Pro te ontgrendelen. Als Garmin Connect met Strava is gekoppeld, gaat de duik ook daarheen.</p>
+          </details>
+          <details>
+            <summary><h3>Hoe wordt de watertemperatuur gemeten?</h3></summary>
+            <p class="answer">Het horloge kan de watertemperatuur niet zelf meten — de ingebouwde sensor leest het horloge, opgewarmd door je huid en de lucht. In Cold Dip stel je de watertemperatuur in met − / + (of in het menu), en nadat je eruit stapt vraagt de app ernaar. Als je een gekoppelde Garmin Tempe-sensor hebt, gebruikt de app die meting. De horlogesensor en de luchttemperatuur worden nooit als watertemperatuur voorgesteld.</p>
+          </details>
+          <details>
+            <summary><h3>Wat levert Pro me op?</h3></summary>
+            <p class="answer">Pro is optioneel en de app blijft gratis. Pro voegt sauna, koude douche, begeleid contrast en ademvoorbereiding toe, eigen meldingen, seizoensstatistieken, records aller tijden en dit seizoen (koudste water, langste dip), badges en dagelijkse reeksen, extra schermen en thema's, een handschoenvriendelijke eenvoudige modus, een tijdhint op basis van de watertemperatuur (een hint, nooit een limiet) en een hartslaggrafiek. Het kost eenmalig $4.99 na een gratis proef van 7 dagen. <a href="#pro">Bekijk alle Pro-functies</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Hoe werkt de KiezelPay-ontgrendelcode?</h3></summary>
+            <p class="answer">Betalingen lopen via KiezelPay. Als je Pro wilt houden, toont het horloge een 6-cijferige code. Voer die in op <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (voor de betaalde wijzerplaten: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) en betaal één keer. Houd je telefoon in de buurt met Garmin Connect en Bluetooth aan — het horloge ontgrendelt via die verbinding, meestal binnen 5 minuten.</p>
+          </details>
+          <details>
+            <summary><h3>Hoe koop ik Pro?</h3></summary>
+            <p class="answer">Open Cold Dip op je horloge en kies een Pro-profiel, of open Pro in het menu. Er verschijnt een 6-cijferige code op het horloge. Voer die in op <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> en betaal met kaart of PayPal — een eenmalige betaling van $4.99 (plus btw, indien van toepassing). Houd je telefoon in de buurt, met Garmin Connect en Bluetooth: Pro wordt via die verbinding ontgrendeld, meestal binnen een paar minuten. Je kunt Pro eerst 7 dagen gratis uitproberen.</p>
+          </details>
+          <details>
+            <summary><h3>Welke horloges worden ondersteund?</h3></summary>
+            <p class="answer">Meer dan 130 Garmin-horloges met Connect IQ: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover en meer. Pro heeft Connect IQ 4 of nieuwer nodig. Zeer oude modellen zoals de Forerunner 920XT worden niet ondersteund. <a href="#watches">Controleer je model</a>.</p>
+          </details>
+          <details>
+            <summary><h3>En Amazfit, Huawei, Wear OS en Apple Watch?</h3></summary>
+            <p class="answer">Een versie voor Amazfit (Zepp OS) is al beschikbaar in de Zepp App Store — open de Zepp-app, ga naar de App Store en zoek op “Cold Dip”. Wear OS (Samsung Galaxy Watch, Pixel Watch) staat in <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>, met 7 dagen gratis proberen. Apple Watch is beschikbaar in de <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-nl">App Store</a> buiten de EU, en binnenkort in de EU. Huawei is nog in voorbereiding — nog geen datum. <a href="#notify">Ontvang een seintje</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Wat winterzwemmers zeggen</h2>
+        <p class="sec-lead">Gemiddelde beoordeling 4,3 ★ uit 38 beoordelingen in de Connect IQ Store en 1000+ downloads.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Super, mijn eerste ijsbad met de app zit erop, het werkt! Precies wat ik nodig had! Dank je <small>(Vertaald uit het Pools)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Geweldige app. Getest tijdens het winterzwemmen. Alles werkt goed <small>(Vertaald uit het Pools)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Werkt zelfs op een oudere Garmin — groot applaus voor de maker <small>(Vertaald uit het Pools)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Top spul!💙 <small>(Vertaald uit het Pools)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/nl-NL/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Lees alle beoordelingen in Connect IQ</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Op het horloge</h2>
+        <p class="sec-lead">Eén dip van start tot opslaan — echte schermen uit de Garmin-simulator.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animatie: Cold Dip op een Garmin-horloge — aan de wal, in het water, na het uitstappen, hoe je je voelt en opslaan"></video>
+            <figcaption>Echte opname uit de Garmin-simulator (Venu 2 Plus), tijd versneld.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="474" height="720" alt="Startscherm: GPS, weer en watertemperatuur voordat je erin gaat" loading="lazy" decoding="async">
+            <figcaption>Voordat je erin gaat</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/water.webp" width="474" height="720" alt="In het water: tijd en hartslag" loading="lazy" decoding="async">
+            <figcaption>In het water</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/after.webp" width="474" height="720" alt="Nadat je eruit stapt: overzicht en hoe je je voelt" loading="lazy" decoding="async">
+            <figcaption>Nadat je eruit stapt</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="Meer veiligheidstips">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Blijf veilig</h2>
+          <p class="sec-lead">Koud water is serieus. Dit zijn algemene veiligheidsherinneringen, geen medisch advies. Jij bepaalt wanneer je erin gaat en wanneer je eruit stapt.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Ga nooit alleen</h3>
+              <p>Ga altijd met iemand mee die kan helpen als je in de problemen komt, of zorg dat iemand aan de wal op je let.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Geef je lichaam de tijd</h3>
+              <p>Als je nieuw bent in koud water, wen er dan geleidelijk aan in plaats van te beginnen met een lange dip in heel koud water.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Houd de eerste dips kort</h3>
+              <p>Veel mensen beginnen met maar een korte tijd in het water en bouwen langzaam op. Er is geen tijd die je “moet” volhouden.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Stap eruit wanneer je het voelt</h3>
+              <p>Verlaat het water zodra je voelt dat het moet — hevig rillen, pijn, verdoving, verwarring, of gewoon het gevoel dat het genoeg is. Cold Dip zegt nooit dat je eruit moet, en zet nooit een doeltijd om te verbreken. Je laatste tijd is alleen een referentie.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Warm daarna op</h3>
+              <p>Word zo snel mogelijk droog en warm nadat je eruit stapt. Zorg dat warme kleren klaarliggen voordat je erin gaat.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Nadat je eruit stapt, kan je kerntemperatuur nog een tijd dalen terwijl koeler bloed terugkomt uit huid en ledematen. Dat heet vaak afterdrop. Blijf opwarmen, doe het rustig aan, en wacht tot je je goed voelt voordat je gaat rijden of fietsen.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Geen medisch hulpmiddel</h3>
+              <p>Cold Dip is een registratie-app, geen medisch hulpmiddel, en geeft geen medisch advies. Hij kan je niet vertellen of het veilig is om koud water in te gaan. Bij een gezondheidsklacht, zwangerschap of twijfel: praat eerst met een bevoegd professional.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Huidige versie</span>
             </div>
-            <p>Rangen zijn gratis en alleen voor de pret — niemand racet tegen iemand: Pinguïn (1), Zeehond (5, 7 dagen Pro gratis), Guerrilla-walrus (15, een code voor de wijzerplaat Mors Komandos 2026/2027), Veteraan-walrus (30, −30% op Mors Level / Dip Goals, codes komen binnenkort) en Legende-walrus (50, een code voor een gouden wijzerplaat naar keuze: Mors Legenda Król 2026/2027 of Mors Legenda Posejdon 2026/2027). Hoogstens één dip per dag telt (seizoen 1 september – 31 mei), en een sessie alleen in de sauna telt niet. Dit zijn drie aparte seizoenswijzerplaten, binnenkort in de Connect IQ-winkel, gratis te installeren: verdien ze met een rang in Cold Dip. Ze zitten niet in de bundels van $5.99 / $7.99, en elke seizoen komen er nieuwe wijzerplaten.</p>
+            <p>Je kunt de watertemperatuur nu onder 0°C zetten. Tijdmeting, hartslag en opslaan naar Garmin Connect blijven gratis.</p>
             <p>Alle records — koudste water en langste dip, aller tijden en dit seizoen — horen nu bij Pro. Ze worden nog steeds voor iedereen opgeslagen, en de gratis app toont “Nieuw record! Bekijk het in Pro”. Een eenmalige vraag om een beoordeling verschijnt na je derde dip. Tijdmeting, hartslag en opslaan naar Garmin Connect blijven gratis. Op oudere en zwart-withorloges zonder Pro blijven records gratis.</p>
-            <p>De watertemperatuur kan nu onder 0°C worden gezet.</p>
+            <p>Rangen zijn gratis en alleen voor de pret — niemand racet tegen iemand: Pinguïn (1), Zeehond (5, 7 dagen Pro gratis), Guerrilla-walrus (15, een code voor de wijzerplaat Mors Komandos 2026/2027), Veteraan-walrus (30, −30% op Mors Level / Dip Goals, codes komen binnenkort) en Legende-walrus (50, een code voor een gouden wijzerplaat naar keuze: Mors Legenda Król 2026/2027 of Mors Legenda Posejdon 2026/2027). Hoogstens één dip per dag telt (seizoen 1 september – 31 mei), en een sessie alleen in de sauna telt niet. Dit zijn drie aparte seizoenswijzerplaten, binnenkort in de Connect IQ-winkel, gratis te installeren: verdien ze met een rang in Cold Dip. Ze zitten niet in de bundels van $5.99 / $7.99, en elke seizoen komen er nieuwe wijzerplaten.</p>
           </li>
           <li>
             <div class="ch-head">

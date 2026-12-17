@@ -162,7 +162,8 @@
     "Погода з телефону",
     "GPS-карта місця купання",
     "Самопочуття, 1–5",
-    "Окрема активність, не плавання"
+    "Окрема активність, не плавання",
+    "Синхронізація зі Strava через Garmin Connect"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Де мої дані в Garmin Connect?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Відкрийте активність, перейдіть на вкладку «Статистика» і прокрутіть до розділу «Connect IQ». Там будуть пульс, температура води, погода, самопочуття і час етапів. Плитки на екрані «Огляд» задає сам Garmin — застосунок не може їх змінити."
+        "text": "Відкрийте активність, перейдіть на вкладку «Статистика» і прокрутіть до розділу «Connect IQ». Там будуть пульс, температура води, погода, самопочуття і час етапів. Плитки на екрані «Огляд» задає сам Garmin — застосунок не може їх змінити. Якщо Garmin Connect під’єднано до Strava, та сама активність синхронізується зі Strava автоматично."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Чи працює це зі Strava?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Так, на Garmin. Cold Dip зберігає кожну сесію як звичайну активність у Garmin Connect. Якщо Garmin Connect під’єднано до Strava, кожне занурення саме синхронізується зі Strava, з часом, пульсом і GPS. Cold Dip сам до Strava не підключається. Він використовує зв’язок, який ви вже налаштували між Garmin Connect і Strava."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Чи працює без телефона?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Так. Запис іде на годиннику, тож телефон може лишитися в сумці. Без телефона не буде лише погоди, бо вона береться з погоди Garmin на телефоні. Активність синхронізується з Garmin Connect, коли годинник знову під’єднається до телефона. Телефон потрібен для встановлення і для розблокування Pro."
+        "text": "Так. Запис іде на годиннику, тож телефон може лишитися в сумці. Без телефона не буде лише погоди, бо вона береться з погоди Garmin на телефоні. Активність синхронізується з Garmin Connect, коли годинник знову під’єднається до телефона. Телефон потрібен для встановлення і для розблокування Pro. Якщо Garmin Connect під’єднано до Strava, занурення йде і туди."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">НОВИНКА</span>
           <span>Cold Dip уже на Wear OS</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Що нового</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Завантажити безкоштовно</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Дивитися циферблати</a>
+          </div>
+          <nav class="hero-jumps" aria-label="На цій сторінці">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Чи запрацює на вашому годиннику?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Що нового</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Огляд сезону, власні сигнали у воді, значки й серії, сауна і контраст, простий режим для рукавичок, підказка часу та комплікації циферблата.</p>
+            <p class="pro-spotlight-unlock">7 днів безкоштовно, потім одноразово 4,99 USD через <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a>.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Що відкриває Pro</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Анімація: Cold Dip на годиннику Garmin — на березі, у воді, після виходу, самопочуття і збереження"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Платформи</p>
-        <p class="platforms-lead">Застосунок уже можна завантажити на годинники Garmin. Версія для Amazfit (Zepp OS) уже доступна в Zepp App Store. Wear OS уже доступна, з 7 днями безкоштовної спроби. Apple Watch доступний в App Store поза межами ЄС, у ЄС — незабаром. Huawei досі в роботі.</p>
+        <p class="platforms-lead">Garmin безкоштовно на 130+ годинниках із Connect IQ. Wear OS і Amazfit доступні. Apple Watch є в App Store поза межами ЄС, у ЄС — незабаром. Suunto і Huawei у планах.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/en-US/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Вже доступно</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ годинників · Connect IQ</span></span>
+              <span class="platforms-status">Безкоштовно</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Уже доступно в Zepp App Store</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Незабаром</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-uk">
               <span class="badge-new platforms-ribbon">НОВИНКА</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Вже доступно</span>
+              <span class="platforms-status">Доступно</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-uk.png" alt="Завантажте з Google Play" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Доступно</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-uk">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">В App Store поза межами ЄС. У ЄС — незабаром.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store поза межами ЄС</span></span>
+              <span class="platforms-status">У ЄС незабаром</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-uk.svg" alt="Завантажити в App Store" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto і Huawei <span class="platforms-note">Повідомити мене</span></span>
+              <span class="platforms-status">У планах</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Чи запрацює на вашому годиннику?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Підтримується"
+      data-i18n-copy="Копіювати"
+      data-i18n-copied="Скопійовано"
+      data-i18n-gmail="Написати через Gmail"
+      data-i18n-more="Ще {n} збігів — введіть трохи більше, щоб звузити список."
+      data-i18n-not-found="Цієї моделі немає в списку підтримуваних."
+      data-i18n-not-found-body="Cold Dip працює лише на годинниках Garmin з Connect IQ 3.0 або новішим."
+      data-i18n-legacy="Це старіший годинник із Connect IQ 1.x або 2.x, тож Cold Dip на ньому не запуститься. Бракує функцій, на яких побудовано застосунок, і недостатньо пам’яті."
+      data-i18n-ask="Запитати, чи можна додати вашу модель"
+      data-i18n-ask-subject="Cold Dip – чи підтримується цей годинник?"
+      data-i18n-empty="Почніть вводити назву моделі, щоб перевірити підтримку."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Лише безкоштовний застосунок">
+      <div class="wrap">
+        <h2 class="sec-title">Чи запрацює на вашому годиннику?</h2>
+        <p class="sec-lead">Знайдіть свою модель. Список охоплює 133 моделі в Cold Dip.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Модель годинника</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="наприклад, Venu 2 Plus або Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Дуже старі годинники з Connect IQ 1.x, наприклад Forerunner 920XT, не підтримуються. Pro потрібен новіший пристрій — знайдіть свою модель, щоб перевірити.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="Інші застосунки автора">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Окрема активність, не плавання</h3>
-            <p>Усе зберігається в Garmin Connect як окрема активність, а не як плавання.</p>
+            <p>Усе зберігається в Garmin Connect як окрема активність, а не як плавання. Якщо Garmin Connect під’єднано до Strava, занурення синхронізується і туди, з часом, пульсом і GPS.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,10 +546,198 @@
       </div>
     </section>
 
+<section id="pro" class="pro-band" data-mfold="Показати всі функції Pro і порівняння">
+      <div class="wrap">
+        <div class="face-copy">
+          <span class="badge" data-pro-soon hidden>Незабаром у магазині Connect IQ</span>
+          <h2 class="sec-title">Cold Dip Pro <span class="pro-star">⭐ PRO</span></h2>
+          <p class="local-name">Необов’язкові доповнення до безкоштовного застосунку — платите, лише якщо вони вам потрібні</p>
+          <p class="sec-lead">Застосунок, яким ви вже користуєтеся, лишається безкоштовним. Pro — для тих, хто хоче більше від сезону: нові способи тренування, яснішу картину прогресу і простіший екран у воді.</p>
+          <p class="face-price">4,99 USD <small>одноразовий платіж, плюс ПДВ, якщо він нараховується · 7 днів безкоштовної спроби</small></p>
+          <p class="cta-row">
+            <a class="btn btn-pro" href="#pro-unlock">Спробуйте Pro безкоштовно 7 днів — потім 4,99 USD</a>
+            <a class="btn" data-pro-store hidden href="#">Оновити в Connect IQ</a>
+          </p>
+        </div>
+        <div class="pro-new">
+          <h3>Незабаром у Pro <span class="pro-star">⭐ PRO</span></h3>
+          <p class="pro-new-lead">З'являться в наступному оновленні Cold Dip. У застосунку їх поки немає.</p>
+          <ul>
+            <li><b>Крива адаптації.</b> Пульс першої хвилини за сезон — наприклад, на 12&nbsp;% спокійніше, ніж на початку.</li>
+            <li><b>Ваші цифри на циферблаті.</b> Серія, хвилини у воді цього сезону, остання температура води і поступ цілі. Комплікації Connect IQ.</li>
+            <li><b>Цілі сезону.</b> Смуга поступу і невелике святкування, наприклад 50 заходів або 200 хвилин.</li>
+            <li><b>Картка сезону.</b> Заходи, хвилини, найхолодніша вода, найдовший захід, найдовша серія й адаптація.</li>
+            <li><b>Таймер зігрівання.</b> Після виходу: пульс, нагадування і час, поки пульс не повернеться майже до початкового рівня. Ранній доступ у Pro. Лише запис, не медична порада.</li>
+            <li><b>Онлайн-щоденник.</b> Надсилайте заходи — незабаром.</li>
+            <li><b>Бонуси Pro.</b> Знижка на платні циферблати Cold Dip і код −50&nbsp;% для друга.</li>
+            <li><b>Ранній доступ.</b> Нові функції спершу отримують власники Pro.</li>
+            <li><b>Погода біля води.</b> Температура повітря, температура за відчуттями і вітер, збережені з кожним заходом.</li>
+          </ul>
+        </div>
+        <div class="pro-unlock" id="pro-unlock">
+          <h3>Як купити Pro</h3>
+          <p class="pro-buy-lead">Спочатку можна 7 днів безкоштовно спробувати Pro. Щоб залишити його назавжди, покупка робиться на годиннику через KiezelPay.</p>
+          <ol class="face-steps">
+            <li>Відкрийте Cold Dip на годиннику й виберіть профіль Pro або пункт Pro в меню.</li>
+            <li>На годиннику з’явиться 6-значний код.</li>
+            <li>Введіть його на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> і сплатіть карткою або через PayPal — одноразовий платіж 4,99 USD (плюс ПДВ, якщо застосовується). Оплату приймає KiezelPay.</li>
+            <li>Тримайте телефон поряд, із запущеним Garmin Connect і ввімкненим Bluetooth. Pro розблокується через це з’єднання, зазвичай за кілька хвилин. Якщо ви вже заплатили, а годинник не розблокувався, перезапустіть годинник.</li>
+          </ol>
+        </div>
+        <div class="pro-features">
+          <article class="card">
+            <h3>Сауна, контраст і нові режими <span class="pro-star">⭐ PRO</span></h3>
+            <p>Сауна з годинником на зап’ясті, холодний душ, керований контраст сауни та води або коротка підготовка диханням перед входом. Зміну етапу ви завжди підтверджуєте кнопкою.</p>
+          </article>
+          <article class="card">
+            <h3>Власні сигнали у воді <span class="pro-star">⭐ PRO</span></h3>
+            <p>Названі етапи й сповіщення в обраний вами час на додаток до безкоштовних сигналів щохвилини, в середині та 3-2-1, які лишаються як є.</p>
+          </article>
+          <article class="card">
+            <h3>Весь сезон як на долоні <span class="pro-star">⭐ PRO</span></h3>
+            <p>Загальний час у воді та в сауні, рекорди за весь час і за сезон (найхолодніша вода, найдовший захід) й історія до 200 заходів. Безкоштовний список і надалі показує останні 30.</p>
+          </article>
+          <article class="card">
+            <h3>Відзнаки та щоденні серії <span class="pro-star">⭐ PRO</span></h3>
+            <p>Тримайте серію 7, 14 або 30 днів і отримуйте відзнаки за 10, 25, 50 і 100 заходів, перший захід нижче 5°C, контрастну сесію та сауну плюс воду за один раз.</p>
+          </article>
+          <article class="card">
+            <h3>Додаткові екрани й колірні теми <span class="pro-star">⭐ PRO</span></h3>
+            <p>Великий таймер, сторінка пульсу й кіл і теми (крига, темна, високий контраст, сауна). Сторінку змінюєте кнопками вгору та вниз.</p>
+          </article>
+          <article class="card">
+            <h3>Простий режим, зручний у рукавицях <span class="pro-star">⭐ PRO</span></h3>
+            <p>Один великий таймер у воді, температура води і пульс. Одна кнопка для старту й зупинки. Без зайвих меню й екранів. Умикається в налаштуваннях після розблокування Pro.</p>
+          </article>
+          <article class="card">
+            <h3>Підказка часу — не обмеження <span class="pro-star">⭐ PRO</span></h3>
+            <p>Запропонований час за температурою води за поширеним клубним правилом (приблизно стільки хвилин, скільки °C, від 0:30 до 5:00). Це лише підказка: застосунок ніколи не закінчує сесію й ніколи не стверджує, що якийсь час безпечний.</p>
+          </article>
+          <article class="card">
+            <h3>Погляд і комплікації циферблата</h3>
+            <p>На новіших годинниках можна закріпити погляд і комплікації: щоденну серію, час останнього входження та хвилини сезону. Погляд там безкоштовний. Комплікаціям потрібен циферблат, який підтримує комплікації застосунків.</p>
+          </article>
+          <article class="card">
+            <h3>Картка входження для фото <span class="pro-star">⭐ PRO</span></h3>
+            <p>Після збереження входження проста картка показує час, температуру, самопочуття і серію. Сфотографуйте екран, щоб поділитися. Список історії лишається на годиннику, а в Garmin Connect і далі з’являється FIT-активність. Немає хмарного експорту й картинки для Instagram — Connect IQ сам фото не надішле.</p>
+          </article>
+          <article class="card">
+            <h3>Графік пульсу і відновлення <span class="pro-star">⭐ PRO</span></h3>
+            <p>Після входження побачите просту криву пульсу, пік і значення відновлення за 1 і 2 хвилини. Це лише підказка, не медична порада.</p>
+          </article>
+          <article class="card">
+            <h3>Збережені місця перед виходом з дому <span class="pro-star">⭐ PRO</span></h3>
+            <p>Збережіть місце входження з останньою температурою води, яку ви там записали. Коли ви поряд, стартовий екран може показати цей візит. Це не жива температура озера — у Connect IQ немає такого API.</p>
+          </article>
+        </div>
+        <div class="cmp-wrap">
+          <h3 class="sec-title" style="font-size:1.35rem;margin-bottom:16px;">Безкоштовно і Pro поруч</h3>
+          <table class="cmp">
+            <thead>
+              <tr>
+                <th scope="col">Що входить</th>
+                <th scope="col">Безкоштовно</th>
+                <th class="pro-col" scope="col">Pro <span class="pro-star">⭐ PRO</span></th>
+              </tr>
+            </thead>
+            <tbody>
+            <tr>
+              <th scope="row">Усе, що вже є в Cold Dip 1.0.3 — чотири профілі, історія 30 заходів, кероване дихання, GPS та інше</th>
+              <td class="is-yes">✓ Так</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Сауна, контраст і нові режими <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Власні сигнали у воді <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Весь сезон як на долоні <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Рекорди за весь час і за сезон — найхолодніша вода, найдовший захід <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Відзнаки та щоденні серії <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Додаткові екрани й колірні теми <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Простий режим, зручний у рукавицях <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Підказка часу — не обмеження <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Погляд і комплікації циферблата (новіші годинники)</th>
+              <td class="is-yes">На новіших годинниках</td>
+              <td class="is-yes">На новіших годинниках</td>
+            </tr>
+            <tr>
+              <th scope="row">Картка входження і список історії <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Графік пульсу і відновлення <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Збережені місця з останньою температурою води <span class="pro-star">⭐ PRO</span></th>
+              <td class="is-no">—</td>
+              <td class="is-yes">✓ Так</td>
+            </tr>
+            <tr>
+              <th scope="row">Ціна</th>
+              <td>Безкоштовно</td>
+              <td class="pro-col">7 днів спроби, потім 4,99 USD одноразово</td>
+            </tr>
+            </tbody>
+          </table>
+        </div>
+                <div class="pro-compat">
+          <h3>На яких годинниках працює Pro?</h3>
+          <p>Pro працює на новіших годинниках Garmin із Connect IQ 4 або новішим, зокрема Venu 2 / 3 / 4, Venu Sq 2, Venu X1, vívoactive 5 / 6, Forerunner 165 / 170 / 255 / 265 / 570 / 955 / 965 / 970, fēnix 7 / 8 / 9, epix (Gen 2), Instinct 3 AMOLED, Descent Mk3, Enduro 3 / 4, Approach S50 / S70 / S72 і MARQ (Gen 2) / (Gen 3). Він не працює на старіших або обмеженіших за пам’яттю моделях, як-от fēnix 5 / 6, перші Venu, vívoactive 3 / 4, Forerunner 55 / 245 / 645 / 945, Instinct 2, Instinct 3 Solar або Instinct E — безкоштовний застосунок на них і надалі працює. <a href="#watches">Перевірте свою модель у списку</a>.</p>
+        </div>
+        <p class="pro-note">У Garmin Connect сесія сауни зберігається як тренування або медитація, бо в Garmin немає типу активності «сауна».</p>
+        <p class="pro-disclaimer">Підказка часу — не медична порада і не означає, що сесія безпечна. Холодна вода і сауна пов’язані з ризиком. Проконсультуйтеся з лікарем, ніколи не заходьте у воду наодинці й покладайтеся на власне судження. Рішення завжди за вами.</p>
+      </div>
+    </section>
+
+
+
     <section id="howto" class="howto" data-mfold="Показати всі кроки">
       <div class="wrap" id="faq">
         <h2 class="sec-title">Як користуватися</h2>
         <p class="sec-lead">Кілька речей, про які найчастіше питають після встановлення.</p>
+        <div class="quick-start">
+          <h3>Перше занурення за 4 кроки</h3>
+          <ol class="quick-steps">
+            <li><b>Відкрийте</b> Cold Dip у списку активностей на годиннику.</li>
+            <li><b>Задайте температуру води</b> до входу або після. Температура повітря надходить із телефона.</li>
+            <li><b>Натисніть START</b>, коли заходите у воду. Застосунок рахує час, пульс і сигнали.</li>
+            <li><b>Натисніть STOP і Зберегти</b> після виходу. Захід сам іде в Garmin Connect і в Strava, якщо Garmin Connect до неї під’єднано.</li>
+          </ol>
+        </div>
         <!-- howto-video:start -->
         <div class="howto-video" id="how-to-video">
           <figure class="howto-player">
@@ -509,7 +753,7 @@
             <li>Кнопка «Назад» під час заняття відкриває звичайне меню.</li>
             <li><b>Після виходу</b>: час після виходу та відлік afterdrop (зігрівання). Верхня кнопка → <b>Завершити</b>.</li>
             <li><b>Самопочуття</b>: верхня кнопка змінює оцінку, нижня = OK.</li>
-            <li><b>Підсумок</b> → <b>Зберегти</b>. Активність надходить у Garmin Connect.</li>
+            <li><b>Підсумок</b> → <b>Зберегти</b>. Активність надходить у Garmin Connect. Якщо Garmin Connect під’єднано до Strava, вона синхронізується і туди.</li>
             <li>Налаштування: на стартовому екрані торкніться верхньої частини екрана або утримуйте кнопку меню → <b>Меню</b>: Профіль, Чек-лист, Вібрація і звук, Налаштування цілі.</li>
             </ol>
           </div>
@@ -526,7 +770,11 @@
           </details>
           <details>
             <summary><h3>Де мої дані в Garmin Connect?</h3></summary>
-            <p class="answer">Відкрийте активність, перейдіть на вкладку «Статистика» і прокрутіть до розділу «Connect IQ». Там будуть пульс, температура води, погода, самопочуття і час етапів. Плитки на екрані «Огляд» задає сам Garmin — застосунок не може їх змінити.</p>
+            <p class="answer">Відкрийте активність, перейдіть на вкладку «Статистика» і прокрутіть до розділу «Connect IQ». Там будуть пульс, температура води, погода, самопочуття і час етапів. Плитки на екрані «Огляд» задає сам Garmin — застосунок не може їх змінити. Якщо Garmin Connect під’єднано до Strava, та сама активність синхронізується зі Strava автоматично.</p>
+          </details>
+          <details>
+            <summary><h3>Чи працює це зі Strava?</h3></summary>
+            <p class="answer">Так, на Garmin. Cold Dip зберігає кожну сесію як звичайну активність у Garmin Connect. Якщо Garmin Connect під’єднано до Strava, кожне занурення саме синхронізується зі Strava, з часом, пульсом і GPS. Cold Dip сам до Strava не підключається. Він використовує зв’язок, який ви вже налаштували між Garmin Connect і Strava.</p>
           </details>
           <details>
             <summary><h3>Годинник вимірює температуру тіла?</h3></summary>
@@ -538,7 +786,7 @@
           </details>
           <details>
             <summary><h3>Чи працює без телефона?</h3></summary>
-            <p class="answer">Так. Запис іде на годиннику, тож телефон може лишитися в сумці. Без телефона не буде лише погоди, бо вона береться з погоди Garmin на телефоні. Активність синхронізується з Garmin Connect, коли годинник знову під’єднається до телефона. Телефон потрібен для встановлення і для розблокування Pro.</p>
+            <p class="answer">Так. Запис іде на годиннику, тож телефон може лишитися в сумці. Без телефона не буде лише погоди, бо вона береться з погоди Garmin на телефоні. Активність синхронізується з Garmin Connect, коли годинник знову під’єднається до телефона. Телефон потрібен для встановлення і для розблокування Pro. Якщо Garmin Connect під’єднано до Strava, занурення йде і туди.</p>
           </details>
           <details>
             <summary><h3>Як вимірюється температура води?</h3></summary>
@@ -568,35 +816,7 @@
       </div>
     </section>
 
-<section id="watches"
-      data-i18n-supported="Підтримується"
-      data-i18n-copy="Копіювати"
-      data-i18n-copied="Скопійовано"
-      data-i18n-gmail="Написати через Gmail"
-      data-i18n-more="Ще {n} збігів — введіть трохи більше, щоб звузити список."
-      data-i18n-not-found="Цієї моделі немає в списку підтримуваних."
-      data-i18n-not-found-body="Cold Dip працює лише на годинниках Garmin з Connect IQ 3.0 або новішим."
-      data-i18n-legacy="Це старіший годинник із Connect IQ 1.x або 2.x, тож Cold Dip на ньому не запуститься. Бракує функцій, на яких побудовано застосунок, і недостатньо пам’яті."
-      data-i18n-ask="Запитати, чи можна додати вашу модель"
-      data-i18n-ask-subject="Cold Dip – чи підтримується цей годинник?"
-      data-i18n-empty="Почніть вводити назву моделі, щоб перевірити підтримку."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Лише безкоштовний застосунок">
-      <div class="wrap">
-        <h2 class="sec-title">Чи запрацює на вашому годиннику?</h2>
-        <p class="sec-lead">Знайдіть свою модель. Список охоплює 133 моделі в Cold Dip.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Модель годинника</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="наприклад, Venu 2 Plus або Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Дуже старі годинники з Connect IQ 1.x, наприклад Forerunner 920XT, не підтримуються. Pro потрібен новіший пристрій — знайдіть свою модель, щоб перевірити.</p>
-        </div>
-      </div>
-    </section>
+
 
 
     <section id="reviews" class="reviews">
@@ -699,182 +919,7 @@
       </div>
     </section>
 
-    <section id="pro" class="pro-band" data-mfold="Показати всі функції Pro і порівняння">
-      <div class="wrap">
-        <div class="face-copy">
-          <span class="badge" data-pro-soon hidden>Незабаром у магазині Connect IQ</span>
-          <h2 class="sec-title">Cold Dip Pro <span class="pro-star">⭐ PRO</span></h2>
-          <p class="local-name">Необов’язкові доповнення до безкоштовного застосунку — платите, лише якщо вони вам потрібні</p>
-          <p class="sec-lead">Застосунок, яким ви вже користуєтеся, лишається безкоштовним. Pro — для тих, хто хоче більше від сезону: нові способи тренування, яснішу картину прогресу і простіший екран у воді.</p>
-          <p class="face-price">4,99 USD <small>одноразовий платіж, плюс ПДВ, якщо він нараховується · 7 днів безкоштовної спроби</small></p>
-          <p class="cta-row">
-            <a class="btn btn-pro" href="#pro-unlock">Спробуйте Pro безкоштовно 7 днів — потім 4,99 USD</a>
-            <a class="btn" data-pro-store hidden href="#">Оновити в Connect IQ</a>
-          </p>
-        </div>
-        <div class="pro-new">
-          <h3>Незабаром у Pro <span class="pro-star">⭐ PRO</span></h3>
-          <p class="pro-new-lead">З'являться в наступному оновленні Cold Dip. У застосунку їх поки немає.</p>
-          <ul>
-            <li><b>Крива адаптації.</b> Пульс першої хвилини за сезон — наприклад, на 12&nbsp;% спокійніше, ніж на початку.</li>
-            <li><b>Ваші цифри на циферблаті.</b> Серія, хвилини у воді цього сезону, остання температура води і поступ цілі. Комплікації Connect IQ.</li>
-            <li><b>Цілі сезону.</b> Смуга поступу і невелике святкування, наприклад 50 заходів або 200 хвилин.</li>
-            <li><b>Картка сезону.</b> Заходи, хвилини, найхолодніша вода, найдовший захід, найдовша серія й адаптація.</li>
-            <li><b>Таймер зігрівання.</b> Після виходу: пульс, нагадування і час, поки пульс не повернеться майже до початкового рівня. Ранній доступ у Pro. Лише запис, не медична порада.</li>
-            <li><b>Онлайн-щоденник.</b> Надсилайте заходи — незабаром.</li>
-            <li><b>Бонуси Pro.</b> Знижка на платні циферблати Cold Dip і код −50&nbsp;% для друга.</li>
-            <li><b>Ранній доступ.</b> Нові функції спершу отримують власники Pro.</li>
-            <li><b>Погода біля води.</b> Температура повітря, температура за відчуттями і вітер, збережені з кожним заходом.</li>
-          </ul>
-        </div>
-        <div class="pro-unlock" id="pro-unlock">
-          <h3>Як купити Pro</h3>
-          <p class="pro-buy-lead">Спочатку можна 7 днів безкоштовно спробувати Pro. Щоб залишити його назавжди, покупка робиться на годиннику через KiezelPay.</p>
-          <ol class="face-steps">
-            <li>Відкрийте Cold Dip на годиннику й виберіть профіль Pro або пункт Pro в меню.</li>
-            <li>На годиннику з’явиться 6-значний код.</li>
-            <li>Введіть його на <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> і сплатіть карткою або через PayPal — одноразовий платіж 4,99 USD (плюс ПДВ, якщо застосовується). Оплату приймає KiezelPay.</li>
-            <li>Тримайте телефон поряд, із запущеним Garmin Connect і ввімкненим Bluetooth. Pro розблокується через це з’єднання, зазвичай за кілька хвилин. Якщо ви вже заплатили, а годинник не розблокувався, перезапустіть годинник.</li>
-          </ol>
-        </div>
-        <div class="pro-features">
-          <article class="card">
-            <h3>Сауна, контраст і нові режими <span class="pro-star">⭐ PRO</span></h3>
-            <p>Сауна з годинником на зап’ясті, холодний душ, керований контраст сауни та води або коротка підготовка диханням перед входом. Зміну етапу ви завжди підтверджуєте кнопкою.</p>
-          </article>
-          <article class="card">
-            <h3>Власні сигнали у воді <span class="pro-star">⭐ PRO</span></h3>
-            <p>Названі етапи й сповіщення в обраний вами час на додаток до безкоштовних сигналів щохвилини, в середині та 3-2-1, які лишаються як є.</p>
-          </article>
-          <article class="card">
-            <h3>Весь сезон як на долоні <span class="pro-star">⭐ PRO</span></h3>
-            <p>Загальний час у воді та в сауні, рекорди за весь час і за сезон (найхолодніша вода, найдовший захід) й історія до 200 заходів. Безкоштовний список і надалі показує останні 30.</p>
-          </article>
-          <article class="card">
-            <h3>Відзнаки та щоденні серії <span class="pro-star">⭐ PRO</span></h3>
-            <p>Тримайте серію 7, 14 або 30 днів і отримуйте відзнаки за 10, 25, 50 і 100 заходів, перший захід нижче 5°C, контрастну сесію та сауну плюс воду за один раз.</p>
-          </article>
-          <article class="card">
-            <h3>Додаткові екрани й колірні теми <span class="pro-star">⭐ PRO</span></h3>
-            <p>Великий таймер, сторінка пульсу й кіл і теми (крига, темна, високий контраст, сауна). Сторінку змінюєте кнопками вгору та вниз.</p>
-          </article>
-          <article class="card">
-            <h3>Простий режим, зручний у рукавицях <span class="pro-star">⭐ PRO</span></h3>
-            <p>Один великий таймер у воді, температура води і пульс. Одна кнопка для старту й зупинки. Без зайвих меню й екранів. Умикається в налаштуваннях після розблокування Pro.</p>
-          </article>
-          <article class="card">
-            <h3>Підказка часу — не обмеження <span class="pro-star">⭐ PRO</span></h3>
-            <p>Запропонований час за температурою води за поширеним клубним правилом (приблизно стільки хвилин, скільки °C, від 0:30 до 5:00). Це лише підказка: застосунок ніколи не закінчує сесію й ніколи не стверджує, що якийсь час безпечний.</p>
-          </article>
-          <article class="card">
-            <h3>Погляд і ускладнення циферблата</h3>
-            <p>На новіших годинниках можна закріпити погляд і ускладнення: щоденну серію, час останнього входження та хвилини сезону. Погляд там безкоштовний. Ускладненням потрібен циферблат, який підтримує ускладнення застосунків.</p>
-          </article>
-          <article class="card">
-            <h3>Картка входження для фото <span class="pro-star">⭐ PRO</span></h3>
-            <p>Після збереження входження проста картка показує час, температуру, самопочуття і серію. Сфотографуйте екран, щоб поділитися. Список історії лишається на годиннику, а в Garmin Connect і далі з’являється FIT-активність. Немає хмарного експорту й картинки для Instagram — Connect IQ сам фото не надішле.</p>
-          </article>
-          <article class="card">
-            <h3>Графік пульсу і відновлення <span class="pro-star">⭐ PRO</span></h3>
-            <p>Після входження побачите просту криву пульсу, пік і значення відновлення за 1 і 2 хвилини. Це лише підказка, не медична порада.</p>
-          </article>
-          <article class="card">
-            <h3>Збережені місця перед виходом з дому <span class="pro-star">⭐ PRO</span></h3>
-            <p>Збережіть місце входження з останньою температурою води, яку ви там записали. Коли ви поряд, стартовий екран може показати цей візит. Це не жива температура озера — у Connect IQ немає такого API.</p>
-          </article>
-        </div>
-        <div class="cmp-wrap">
-          <h3 class="sec-title" style="font-size:1.35rem;margin-bottom:16px;">Безкоштовно і Pro поруч</h3>
-          <table class="cmp">
-            <thead>
-              <tr>
-                <th scope="col">Що входить</th>
-                <th scope="col">Безкоштовно</th>
-                <th class="pro-col" scope="col">Pro <span class="pro-star">⭐ PRO</span></th>
-              </tr>
-            </thead>
-            <tbody>
-            <tr>
-              <th scope="row">Усе, що вже є в Cold Dip 1.0.3 — чотири профілі, історія 30 заходів, кероване дихання, GPS та інше</th>
-              <td class="is-yes">✓ Так</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Сауна, контраст і нові режими <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Власні сигнали у воді <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Весь сезон як на долоні <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Рекорди за весь час і за сезон — найхолодніша вода, найдовший захід <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Відзнаки та щоденні серії <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Додаткові екрани й колірні теми <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Простий режим, зручний у рукавицях <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Підказка часу — не обмеження <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Погляд і ускладнення циферблата (новіші годинники)</th>
-              <td class="is-yes">На новіших годинниках</td>
-              <td class="is-yes">На новіших годинниках</td>
-            </tr>
-            <tr>
-              <th scope="row">Картка входження і список історії <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Графік пульсу і відновлення <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Збережені місця з останньою температурою води <span class="pro-star">⭐ PRO</span></th>
-              <td class="is-no">—</td>
-              <td class="is-yes">✓ Так</td>
-            </tr>
-            <tr>
-              <th scope="row">Ціна</th>
-              <td>Безкоштовно</td>
-              <td class="pro-col">7 днів спроби, потім 4,99 USD одноразово</td>
-            </tr>
-            </tbody>
-          </table>
-        </div>
-                <div class="pro-compat">
-          <h3>На яких годинниках працює Pro?</h3>
-          <p>Pro працює на новіших годинниках Garmin із Connect IQ 4 або новішим, зокрема Venu 2 / 3 / 4, Venu Sq 2, Venu X1, vívoactive 5 / 6, Forerunner 165 / 170 / 255 / 265 / 570 / 955 / 965 / 970, fēnix 7 / 8 / 9, epix (Gen 2), Instinct 3 AMOLED, Descent Mk3, Enduro 3 / 4, Approach S50 / S70 / S72 і MARQ (Gen 2) / (Gen 3). Він не працює на старіших або обмеженіших за пам’яттю моделях, як-от fēnix 5 / 6, перші Venu, vívoactive 3 / 4, Forerunner 55 / 245 / 645 / 945, Instinct 2, Instinct 3 Solar або Instinct E — безкоштовний застосунок на них і надалі працює. <a href="#watches">Перевірте свою модель у списку</a>.</p>
-        </div>
-        <p class="pro-note">У Garmin Connect сесія сауни зберігається як тренування або медитація, бо в Garmin немає типу активності «сауна».</p>
-        <p class="pro-disclaimer">Підказка часу — не медична порада і не означає, що сесія безпечна. Холодна вода і сауна пов’язані з ризиком. Проконсультуйтеся з лікарем, ніколи не заходьте у воду наодинці й покладайтеся на власне судження. Рішення завжди за вами.</p>
-      </div>
-    </section>
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Поточна версія</span>
             </div>
-            <p>Ранги безкоштовні, просто для задоволення — ніхто ні з ким не змагається: Пінгвін (1), Тюлень (5, 7 днів Pro безкоштовно), Морж-партизан (15, код на циферблат Mors Komandos 2026/2027), Морж-ветеран (30, −30 % на Mors Level / Dip Goals, коди незабаром) і Морж-легенда (50, код на золотий циферблат на вибір: Mors Legenda Król 2026/2027 або Mors Legenda Posejdon 2026/2027). Зараховується не більше одного заходу на день (сезон 1 вересня – 31 травня), а сама сауна без входу у воду не рахується. Це три окремі сезонні циферблати, незабаром у магазині Connect IQ, безкоштовно: їх здобувають рангом у Cold Dip. Вони не входять до пакетів за 5,99 / 7,99 USD, а в наступних сезонах з’являться нові циферблати.</p>
+            <p>Температуру води тепер можна встановити нижче 0°C. Вимір часу, пульс і запис у Garmin Connect лишаються безкоштовними.</p>
             <p>Усі рекорди — найхолодніша вода й найдовший захід, за весь час і за сезон — тепер у Pro. Вони й далі зберігаються в усіх, а безкоштовний застосунок показує «Новий рекорд! Дивись у Pro». Одноразове прохання про оцінку з’являється після 3-го заходу. Вимір заходу, пульс і запис у Garmin Connect лишаються безкоштовними. На старших і чорно-білих годинниках без Pro рекорди лишаються безкоштовними.</p>
-            <p>Температуру води тепер можна встановити нижче 0°C.</p>
+            <p>Ранги безкоштовні, просто для задоволення — ніхто ні з ким не змагається: Пінгвін (1), Тюлень (5, 7 днів Pro безкоштовно), Морж-партизан (15, код на циферблат Mors Komandos 2026/2027), Морж-ветеран (30, −30 % на Mors Level / Dip Goals, коди незабаром) і Морж-легенда (50, код на золотий циферблат на вибір: Mors Legenda Król 2026/2027 або Mors Legenda Posejdon 2026/2027). Зараховується не більше одного заходу на день (сезон 1 вересня – 31 травня), а сама сауна без входу у воду не рахується. Це три окремі сезонні циферблати, незабаром у магазині Connect IQ, безкоштовно: їх здобувають рангом у Cold Dip. Вони не входять до пакетів за 5,99 / 7,99 USD, а в наступних сезонах з’являться нові циферблати.</p>
           </li>
           <li>
             <div class="ch-head">

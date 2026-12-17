@@ -162,7 +162,8 @@
     "Időjárás a telefonról",
     "A merülésed GPS-térképe",
     "Közérzet, 1–5",
-    "Önálló tevékenységként mentve"
+    "Önálló tevékenységként mentve",
+    "Szinkron a Stravára a Garmin Connecten keresztül"
   ],
     "aggregateRating": {
     "@type": "AggregateRating",
@@ -199,7 +200,15 @@
       "name": "Hol vannak az adataim a Garmin Connectben?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a „Connect IQ” szakaszig. Ott van a pulzus, a vízhőmérséklet, az időjárás, a közérzeted és a fázisidők. Az Áttekintés csempéit a Garmin állítja — az app nem tudja őket megváltoztatni."
+        "text": "Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a „Connect IQ” szakaszig. Ott van a pulzus, a vízhőmérséklet, az időjárás, a közérzeted és a fázisidők. Az Áttekintés csempéit a Garmin állítja — az app nem tudja őket megváltoztatni. Ha a Garmin Connect össze van kötve a Stravával, ugyanaz a tevékenység automatikusan szinkronizálódik a Stravára."
+      }
+    },
+        {
+      "@type": "Question",
+      "name": "Működik a Stravával?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Igen, Garminon. A Cold Dip minden alkalmat rendes tevékenységként ment a Garmin Connectbe. Ha a Garmin Connect össze van kötve a Stravával, minden jeges fürdés automatikusan szinkronizálódik a Stravára, idővel, pulzussal és GPS-szel. A Cold Dip maga nem csatlakozik a Stravához. Azt a kapcsolatot használja, amit már beállítottál a Garmin Connect és a Strava között."
       }
     },
     {
@@ -223,7 +232,7 @@
       "name": "Működik telefon nélkül?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Igen. A rögzítés az órán fut, a telefon a táskádban maradhat. Telefon nélkül csak az időjárást veszíted el, mert az a telefonos Garmin időjárásából jön. A tevékenység akkor szinkronizál a Garmin Connectbe, amikor az óra legközelebb csatlakozik a telefonhoz. A telefon kell az app telepítéséhez és a Pro feloldásához."
+        "text": "Igen. A rögzítés az órán fut, a telefon a táskádban maradhat. Telefon nélkül csak az időjárást veszíted el, mert az a telefonos Garmin időjárásából jön. A tevékenység akkor szinkronizál a Garmin Connectbe, amikor az óra legközelebb csatlakozik a telefonhoz. A telefon kell az app telepítéséhez és a Pro feloldásához. Ha a Garmin Connect össze van kötve a Stravával, a merülés oda is átkerül."
       }
     },
     {
@@ -314,6 +323,7 @@
           <span class="badge-new">ÚJ</span>
           <span>A Cold Dip már elérhető Wear OS-en</span>
         </a>
+        <a class="announce-new" href="#changelog"><span class="badge-new">Újdonságok</span></a>
       </div>
     </aside>
     <section class="hero">
@@ -326,6 +336,17 @@
           <div class="cta-row">
             <a class="btn btn-xl" href="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank"><span class="btn-main">Ingyenes letöltés</span><small class="btn-sub">Connect IQ Store · Garmin</small></a>
             <a class="btn btn-ghost" href="#faces">Nézd a számlapokat</a>
+          </div>
+          <nav class="hero-jumps" aria-label="Ezen az oldalon">
+            <a class="hero-jump hero-jump-pro" href="#pro" data-gc-event="klik-pro">Cold Dip Pro</a>
+            <a class="hero-jump" href="#watches">Működik a te órádon?</a>
+            <a class="hero-jump hero-jump-new" href="#changelog"><span class="badge-new">Újdonságok</span></a>
+          </nav>
+          <div class="pro-spotlight">
+            <p class="pro-spotlight-kicker"><span class="pro-star">⭐ PRO</span> Cold Dip Pro</p>
+            <p>Szezonáttekintés, saját riasztások a vízben, jelvények és sorozatok, szauna és kontraszt, kesztyűbarát egyszerű mód, időjavaslat és számlap-komplikációk.</p>
+            <p class="pro-spotlight-unlock">7 nap ingyen, utána egyszeri 4,99 USD a <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">KiezelPay</a> felületén.</p>
+            <p class="pro-spotlight-actions"><a class="btn btn-pro" href="#pro" data-gc-event="klik-pro">Nézd meg, mit nyit a Pro</a></p>
           </div>
           <figure class="hero-media" data-hero-loop>
             <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" autoplay muted loop playsinline preload="metadata" aria-label="Animáció: Cold Dip egy Garmin órán — a parton, a vízben, kilépés után, közérzet és mentés"></video>
@@ -369,45 +390,80 @@
       </div>
     </section>
 
-    <section id="platforms" class="platforms-band" aria-labelledby="platforms-title">
+    <section id="platforms" class="platforms-band is-prominent" aria-labelledby="platforms-title">
       <div class="wrap">
         <p class="morslevel-kicker" id="platforms-title">Platformok</p>
-        <p class="platforms-lead">A Cold Dip ma már elérhető Garmin órákon. Az Amazfit (Zepp OS) változat már elérhető a Zepp App Store-ban. A Wear OS változat már elérhető, 7 napos ingyenes próbával. Az Apple Watch elérhető az App Store-ban az EU-n kívül, az EU-ban hamarosan. A Huawei még készül.</p>
+        <p class="platforms-lead">A Garmin ingyenes 130+ Connect IQ órán. A Wear OS és az Amazfit elérhető. Az Apple Watch az EU-n kívül van az App Store-ban, az EU-ban hamarosan. A Suunto és a Huawei tervezett.</p>
         <ul class="platforms-list">
           <li class="platforms-item is-live">
             <a href="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">
-              <span class="platforms-name">Garmin</span>
-              <span class="platforms-status">Elérhető most</span>
+              <span class="platforms-name">Garmin <span class="platforms-note">130+ óra · Connect IQ</span></span>
+              <span class="platforms-status">Ingyenes</span>
             </a>
-          </li>
-          <li class="platforms-item is-live">
-            <a href="amazfit.html">
-              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
-              <span class="platforms-status">Most elérhető a Zepp App Store-ban</span>
-            </a>
-          </li>
-          <li class="platforms-item is-soon">
-            <span class="platforms-name">Huawei</span>
-            <span class="platforms-status">Hamarosan</span>
           </li>
           <li class="platforms-item is-live is-new">
             <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank" data-gc-event="klik-wearos-colddip-hu">
               <span class="badge-new platforms-ribbon">ÚJ</span>
               <span class="platforms-name">Wear OS <span class="platforms-note">Samsung Galaxy Watch, Pixel Watch</span></span>
-              <span class="platforms-status">Elérhető most</span>
+              <span class="platforms-status">Elérhető</span>
               <img class="store-badge store-badge-play" src="../assets/img/badges/google-play-hu.png" alt="Szerezd meg a Google Playen" width="646" height="250">
             </a>
           </li>
           <li class="platforms-item is-live">
+            <a href="amazfit.html">
+              <span class="platforms-name">Amazfit <span class="platforms-note">Zepp OS</span></span>
+              <span class="platforms-status">Elérhető</span>
+            </a>
+          </li>
+          <li class="platforms-item is-live">
             <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-hu">
-              <span class="platforms-name">Apple Watch <span class="platforms-note">Az App Store-ban az EU-n kívül. Az EU-ban hamarosan.</span></span>
-              <span class="platforms-status">App Store</span>
+              <span class="platforms-name">Apple Watch <span class="platforms-note">App Store az EU-n kívül</span></span>
+              <span class="platforms-status">Az EU-ban hamarosan</span>
               <img class="store-badge store-badge-apple" src="../assets/img/badges/app-store-hu.svg" alt="Letöltés az App Store-ból" width="120" height="40">
             </a>
           </li>
+          <li class="platforms-item is-soon">
+            <a href="#notify">
+              <span class="platforms-name">Suunto és Huawei <span class="platforms-note">Szólj</span></span>
+              <span class="platforms-status">Tervezett</span>
+            </a>
+          </li>
         </ul>
+        <p class="platforms-check"><a class="btn btn-ghost" href="#watches">Működik a te órádon?</a></p>
       </div>
     </section>
+
+<section id="watches" class="watch-check"
+      data-i18n-supported="Támogatott"
+      data-i18n-copy="Másolás"
+      data-i18n-copied="Másolva"
+      data-i18n-gmail="Írj Gmailen keresztül"
+      data-i18n-more="Még {n} találat — írj be még egy kicsit, hogy szűkebb legyen a lista."
+      data-i18n-not-found="Ez a modell nincs a támogatott órák listáján."
+      data-i18n-not-found-body="A Cold Dip csak Connect IQ 3.0 vagy újabb Garmin órákon fut."
+      data-i18n-legacy="Ez egy régebbi Connect IQ 1.x vagy 2.x óra, ezért a Cold Dip nem futhat rajta. Nincsenek meg rajta az appnak szükséges funkciók, és nincs elég memória."
+      data-i18n-ask="Kérdezd meg, hogy a modelled hozzáadható-e"
+      data-i18n-ask-subject="Cold Dip – támogatott ez az óra?"
+      data-i18n-empty="Kezdd el beírni a modell nevét, hogy lásd, támogatott-e."
+      data-i18n-pro-yes="⭐ PRO"
+      data-i18n-pro-no="Csak az ingyenes alkalmazás">
+      <div class="wrap">
+        <h2 class="sec-title">Működik a te órádon?</h2>
+        <p class="sec-lead">Keresd a modelled. A lista a Cold Dip 133 órájával egyezik.</p>
+        <div class="checker">
+          <form role="search" action="#" method="get">
+            <div class="checker-field">
+              <label for="watch-q">Óramodell</label>
+              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="pl. Venu 2 Plus vagy Forerunner 265">
+            </div>
+          </form>
+          <div id="watch-results" class="watch-results" aria-live="polite"></div>
+          <p class="chk-note">Nagyon régi Connect IQ 1.x órák, például a Forerunner 920XT, nem támogathatók. A Prohoz újabb óra kell — keresd a modelled, hogy benne van-e.</p>
+        </div>
+      </div>
+    </section>
+
+
 
     <section id="sister" class="sister-band" aria-label="A szerző további alkalmazásai">
       <div class="wrap">
@@ -472,7 +528,7 @@
           <article class="card">
             <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg></div>
             <h3>Önálló tevékenységként mentve</h3>
-            <p>Minden a Garmin Connectben önálló tevékenységként mentődik, nem úszásként.</p>
+            <p>Minden a Garmin Connectben önálló tevékenységként mentődik, nem úszásként. Ha a Garmin Connect össze van kötve a Stravával, a merülés oda is szinkronizálódik, idővel, pulzussal és GPS-szel.</p>
           </article>
         </div>
         <div class="compat">
@@ -490,216 +546,7 @@
       </div>
     </section>
 
-    <section id="howto" class="howto" data-mfold="Minden lépés mutatása">
-      <div class="wrap" id="faq">
-        <h2 class="sec-title">Használat</h2>
-        <p class="sec-lead">Néhány dolog, amit telepítés után gyakran kérdeznek.</p>
-        <!-- howto-video:start -->
-        <div class="howto-video" id="how-to-video">
-          <figure class="howto-player">
-            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Videó: Cold Dip egy Garmin órán az indítástól a mentett tevékenységig"></video>
-            <figcaption>A Garmin-szimulátorban rögzítve (Venu 2 Plus), felgyorsított idővel.</figcaption>
-          </figure>
-          <div class="howto-steps">
-            <h3>Nézd meg 1 percben</h3>
-            <ol>
-            <li>Nyisd meg a Cold Dipet a parton. Állítsd be a vízhőmérsékletet a − / + gombbal, és nyomd meg az INDÍTÁST (felső gomb).</li>
-            <li><b>A parton</b>: az időmérő ketyeg, amíg készülődsz. Nyomd meg a felső gombot, amikor bemész a vízbe.</li>
-            <li><b>A vízben</b>: idő a vízben, idő a viszonyítási pontig, pulzus és vízhőmérséklet. Nyomd meg a felső gombot, amikor kilépsz.</li>
-            <li>A Vissza gomb az alkalom közben a szokásos menüt nyitja meg.</li>
-            <li><b>Kilépés után</b>: idő a kilépés óta, és afterdrop (felmelegedés) visszaszámlálás. Felső gomb → <b>Befejezés</b>.</li>
-            <li><b>Közérzet</b>: a felső gomb váltja az értékelést, az alsó gomb = OK.</li>
-            <li><b>Összefoglaló</b> → <b>Mentés</b>. A tevékenység a Garmin Connectbe kerül.</li>
-            <li>Beállítások: az indítóképernyőn koppints a kijelző tetejére, vagy tartsd lenyomva a menügombot → <b>Menü</b>: Profil, Ellenőrzőlista, Rezgés és hang, Célbeállítások.</li>
-            </ol>
-          </div>
-        </div>
-        <!-- howto-video:end -->
-                        <div class="faq">
-          <details>
-            <summary><h3>Hogyan telepítem?</h3></summary>
-            <p class="answer">Garminra a telefonod Connect IQ Store alkalmazásából telepítsd. A Wear OS a Google Playen érhető el, 7 napos ingyenes próbával. Az Apple Watch elérhető az <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-hu">App Store</a>-ban az EU-n kívül, az EU-ban hamarosan. Az órán a Cold Dipet a tevékenységek / appok listájában találod.</p>
-          </details>
-          <details>
-            <summary><h3>Hogyan állítom be a vízhőmérsékletet?</h3></summary>
-            <p class="answer">A „Lék” profilban az indítóképernyő − / + gombjait használd. Más profilokban a menüből állítsd: „Kézi vízhőm.” Ha a vízben „--°C” jelenik meg, a hőmérséklet még nincs beállítva.</p>
-          </details>
-          <details>
-            <summary><h3>Hol vannak az adataim a Garmin Connectben?</h3></summary>
-            <p class="answer">Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a „Connect IQ” szakaszig. Ott van a pulzus, a vízhőmérséklet, az időjárás, a közérzeted és a fázisidők. Az Áttekintés csempéit a Garmin állítja — az app nem tudja őket megváltoztatni.</p>
-          </details>
-          <details>
-            <summary><h3>Méri az óra a testhőmérsékletet?</h3></summary>
-            <p class="answer">Nem. Az óra nem tud testhőmérsékletet mérni. Az érzékelő magának az órának a hőmérsékletét olvassa, amelyet a bőröd és a levegő befolyásol. A Cold Dipben a vízhőmérsékletet kézzel adod meg.</p>
-          </details>
-          <details>
-            <summary><h3>Mi a helyzet a kalóriákkal?</h3></summary>
-            <p class="answer">A kalóriát az óra becsüli a pulzusból, a Cold Dip nem számolja.</p>
-          </details>
-          <details>
-            <summary><h3>Működik telefon nélkül?</h3></summary>
-            <p class="answer">Igen. A rögzítés az órán fut, a telefon a táskádban maradhat. Telefon nélkül csak az időjárást veszíted el, mert az a telefonos Garmin időjárásából jön. A tevékenység akkor szinkronizál a Garmin Connectbe, amikor az óra legközelebb csatlakozik a telefonhoz. A telefon kell az app telepítéséhez és a Pro feloldásához.</p>
-          </details>
-          <details>
-            <summary><h3>Hogyan mérik a vízhőmérsékletet?</h3></summary>
-            <p class="answer">Az óra önmagában nem tudja mérni a vízhőmérsékletet — a beépített érzékelő magát az órát olvassa, amelyet a bőröd és a levegő melegít. A Cold Dipben a vízhőmérsékletet a − / + gombbal (vagy a menüből) állítod be, és kilépés után az app rákérdez. Ha van párosított Garmin Tempe-érzékelőd, az app azt az értéket használja. Az óra érzékelőjét és a levegő hőmérsékletét soha nem adják vízhőmérsékletnek.</p>
-          </details>
-          <details>
-            <summary><h3>Mit ad a Pro?</h3></summary>
-            <p class="answer">A Pro opcionális, az app ingyenes marad. A Pro hozzáadja a szaunát, a hideg zuhanyt, az irányított kontrasztot és a légzéselőkészítést, a saját riasztásokat, a szezonstatisztikát, a minden idők és szezonrekordokat (leghidegebb víz, leghosszabb merülés), a jelvényeket és napi sorozatokat, az extra képernyőket és témákat, egy kesztyűbarát egyszerű módot, egy időtippet a vízhőmérséklet alapján (tipp, soha nem limit) és egy pulzusgrafikont. Egyszeri 4,99 USD a 7 napos ingyenes próba után. <a href="#pro">Az összes Pro funkció</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Hogyan működik a KiezelPay feloldókód?</h3></summary>
-            <p class="answer">A fizetés a KiezelPayen megy. Ha meg akarod tartani a Prót, az óra 6 számjegyű kódot mutat. Írd be ide: <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (a fizetős számlapokhoz: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) és fizess egyszer. Tartsd a telefont a közelben, a Garmin Connect és a Bluetooth legyen bekapcsolva — az óra ezen a kapcsolaton oldódik fel, általában 5 percen belül.</p>
-          </details>
-          <details>
-            <summary><h3>Hogyan vásárolom meg a Prót?</h3></summary>
-            <p class="answer">Nyisd meg a Cold Dipet az órán, és válassz egy Pro-profilt, vagy nyisd meg a Prót a menüben. Az órán megjelenik egy 6 számjegyű kód. Írd be ide: <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a>, és fizess kártyával vagy PayPallal — egyszeri 4,99 USD (plusz áfa, ha van). Tartsd a telefont a közelben, a Garmin Connecttel és Bluetooth-szal: a Pro ezen a kapcsolaton oldódik fel, általában néhány percen belül. Először 7 napig ingyen kipróbálhatod a Prót.</p>
-          </details>
-          <details>
-            <summary><h3>Mely órák támogatottak?</h3></summary>
-            <p class="answer">Több mint 130 Connect IQ-s Garmin óra: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover és mások. A Prohoz Connect IQ 4 vagy újabb kell. Nagyon régi modellek, például a Forerunner 920XT, nem támogatottak. <a href="#watches">Nézd meg a modelled</a>.</p>
-          </details>
-          <details>
-            <summary><h3>Mi a helyzet az Amazfittel, a Huaweivel, a Wear OS-sel és az Apple Watchcsal?</h3></summary>
-            <p class="answer">Az Amazfit (Zepp OS) változat már elérhető a Zepp App Store-ban — nyisd meg a Zepp alkalmazást, lépj be az App Store-ba, és keresd a „Cold Dip” nevet. A Wear OS (Samsung Galaxy Watch, Pixel Watch) a <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>en érhető el, 7 napos ingyenes próbával. Az Apple Watch elérhető az <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-hu">App Store</a>-ban az EU-n kívül, az EU-ban hamarosan. A Huawei még előkészítés alatt van — dátum még nincs. <a href="#notify">Értesítést kérek</a>.</p>
-          </details>
-        </div>
-      </div>
-    </section>
-
-<section id="watches"
-      data-i18n-supported="Támogatott"
-      data-i18n-copy="Másolás"
-      data-i18n-copied="Másolva"
-      data-i18n-gmail="Írj Gmailen keresztül"
-      data-i18n-more="Még {n} találat — írj be még egy kicsit, hogy szűkebb legyen a lista."
-      data-i18n-not-found="Ez a modell nincs a támogatott órák listáján."
-      data-i18n-not-found-body="A Cold Dip csak Connect IQ 3.0 vagy újabb Garmin órákon fut."
-      data-i18n-legacy="Ez egy régebbi Connect IQ 1.x vagy 2.x óra, ezért a Cold Dip nem futhat rajta. Nincsenek meg rajta az appnak szükséges funkciók, és nincs elég memória."
-      data-i18n-ask="Kérdezd meg, hogy a modelled hozzáadható-e"
-      data-i18n-ask-subject="Cold Dip – támogatott ez az óra?"
-      data-i18n-empty="Kezdd el beírni a modell nevét, hogy lásd, támogatott-e."
-      data-i18n-pro-yes="⭐ PRO"
-      data-i18n-pro-no="Csak az ingyenes alkalmazás">
-      <div class="wrap">
-        <h2 class="sec-title">Működik a te órádon?</h2>
-        <p class="sec-lead">Keresd a modelled. A lista a Cold Dip 133 órájával egyezik.</p>
-        <div class="checker">
-          <form role="search" action="#" method="get">
-            <div class="checker-field">
-              <label for="watch-q">Óramodell</label>
-              <input id="watch-q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="pl. Venu 2 Plus vagy Forerunner 265">
-            </div>
-          </form>
-          <div id="watch-results" class="watch-results" aria-live="polite"></div>
-          <p class="chk-note">Nagyon régi Connect IQ 1.x órák, például a Forerunner 920XT, nem támogathatók. A Prohoz újabb óra kell — keresd a modelled, hogy benne van-e.</p>
-        </div>
-      </div>
-    </section>
-
-
-    <section id="reviews" class="reviews">
-      <div class="wrap">
-        <h2 class="sec-title">Mit mondanak a jeges fürdőzők</h2>
-        <p class="sec-lead">Átlagos értékelés 4,3 ★ 38 értékelésből a Connect IQ Store-ban, és 1000+ letöltés.</p>
-        <div class="quotes quotes-4">
-          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
-            <p class="tr">Szuper, megvan az első merülésem az appal, működik! Pont erre volt szükségem! Köszi <small>(Lengyelből fordítva)</small></p>
-            <footer>Monika · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
-            <p class="tr">Remek app. Jeges fürdés közben tesztelve. Minden jól működik <small>(Lengyelből fordítva)</small></p>
-            <footer>Radek · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
-            <p class="tr">Még egy régebbi Garmint is bír — nagy taps a készítőnek <small>(Lengyelből fordítva)</small></p>
-            <footer>Pawel · Connect IQ Store</footer>
-          </blockquote>
-          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
-            <p class="quote-stars" aria-label="5/5">★★★★★</p>
-            <p lang="pl">„Świetna sprawa!💙”</p>
-            <p class="tr">Szuper dolog!💙 <small>(Lengyelből fordítva)</small></p>
-            <footer>Justyna · Connect IQ Store</footer>
-          </blockquote>
-        </div>
-        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Az összes értékelés a Connect IQ-ban</a></p>
-      </div>
-    </section>
-
-    <section id="gallery">
-      <div class="wrap">
-        <h2 class="sec-title">Az órán</h2>
-        <p class="sec-lead">Egy merülés az indítástól a mentésig — valódi képernyők a Garmin-szimulátorból.</p>
-        <div class="gallery-show">
-          <figure class="loop-figure">
-            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animáció: Cold Dip egy Garmin órán — a parton, a vízben, kilépés után, közérzet és mentés"></video>
-            <figcaption>Valódi Garmin-szimulátor felvétel (Venu 2 Plus), felgyorsított idővel.</figcaption>
-          </figure>
-          <div class="shot-row">
-          <figure>
-            <img src="../assets/img/gallery/en/venu/start.webp" width="474" height="720" alt="Indítóképernyő: GPS, időjárás és vízhőmérséklet belépés előtt" loading="lazy" decoding="async">
-            <figcaption>Belépés előtt</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/en/venu/water.webp" width="474" height="720" alt="A vízben: idő és pulzus" loading="lazy" decoding="async">
-            <figcaption>A vízben</figcaption>
-          </figure>
-          <figure>
-            <img src="../assets/img/gallery/en/venu/after.webp" width="474" height="720" alt="Kilépés után: összefoglaló és közérzet" loading="lazy" decoding="async">
-            <figcaption>Kilépés után</figcaption>
-          </figure>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="safety" class="howto" data-mfold="További biztonsági tanácsok">
-      <div class="wrap">
-        <div class="safety">
-          <h2 class="sec-title">Maradj biztonságban</h2>
-          <p class="sec-lead">A hideg víz komoly dolog. Ezek általános biztonsági emlékeztetők, nem orvosi tanács. Te döntöd el, mikor mész be, és mikor lépsz ki.</p>
-          <div class="safety-list">
-            <article class="safety-item">
-              <h3>Soha ne merülj egyedül</h3>
-              <p>Mindig menj valakivel, aki tud segíteni, ha bajba kerülsz, vagy legyen valaki a parton, aki figyel rád.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Adj időt a testednek</h3>
-              <p>Ha új vagy a hideg vízben, szoktasd magad fokozatosan, ne egy hosszú merüléssel nagyon hideg vízben kezdd.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Az első merülések legyenek rövidek</h3>
-              <p>Sokan csak rövid ideig merülnek először, és lassan építkeznek. Nincs idő, amit “ki kell bírnod”.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Lépj ki, amikor érzed</h3>
-              <p>Lépj ki a vízből, amint úgy érzed, itt az ideje — erős didergés, fájdalom, zsibbadás, zavartság, vagy egyszerűen az az érzés, hogy elég. A Cold Dip soha nem mondja, hogy lépj ki, és soha nem ad megdöntendő célidőt. Az előző időd csak viszonyítási pont.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Melegedj fel utána</h3>
-              <p>Száradj meg és melegedj fel, amint kiléptél. A meleg ruha legyen készen, mielőtt bemész.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Afterdrop</h3>
-              <p>Kilépés után a maghőmérséklet még egy ideig csökkenhet, ahogy a hűvösebb vér visszaáramlik a bőrből és a végtagokból. Ezt gyakran afterdropnak hívják. Melegedj tovább, lassan, és csak akkor vezess vagy kerékpározz, ha már jól érzed magad.</p>
-            </article>
-            <article class="safety-item">
-              <h3>Nem orvostechnikai eszköz</h3>
-              <p>A Cold Dip rögzítő alkalmazás, nem orvostechnikai eszköz, és nem ad orvosi tanácsot. Nem tudja megmondani, hogy biztonságos-e neked bemenni a hideg vízbe. Egészségügyi állapot, terhesség vagy bizonytalanság esetén először beszélj képzett szakemberrel.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section id="pro" class="pro-band" data-mfold="Összes Pro funkció és összehasonlítás">
+<section id="pro" class="pro-band" data-mfold="Összes Pro funkció és összehasonlítás">
       <div class="wrap">
         <div class="face-copy">
           <span class="badge" data-pro-soon hidden>Hamarosan a Connect IQ Store-ban</span>
@@ -875,6 +722,204 @@
         <p class="pro-disclaimer">Az időtipp nem orvosi tanács, és nem jelenti, hogy az alkalom biztonságos. A hideg víz és a szauna kockázatos. Kérdezz orvost, soha ne menj egyedül, és használd a saját ítélőképességed. Végig te irányítasz.</p>
       </div>
     </section>
+
+
+
+    <section id="howto" class="howto" data-mfold="Minden lépés mutatása">
+      <div class="wrap" id="faq">
+        <h2 class="sec-title">Használat</h2>
+        <p class="sec-lead">Néhány dolog, amit telepítés után gyakran kérdeznek.</p>
+        <div class="quick-start">
+          <h3>Az első jeges fürdés 4 lépésben</h3>
+          <ol class="quick-steps">
+            <li><b>Nyisd meg</b> a Cold Dipet az óra tevékenységei között.</li>
+            <li><b>Állítsd be a vízhőmérsékletet</b> belépés előtt vagy utána. A levegő hőmérséklete a telefonról jön.</li>
+            <li><b>Nyomj START-ot</b>, amikor a vízbe lépsz. Az app méri az időt, a pulzust és a riasztásokat.</li>
+            <li><b>Nyomj STOP-ot, majd Mentést</b>, amikor kijössz. A merülés magától a Garmin Connectbe kerül, és a Stravára is, ha a Garmin Connect össze van kötve vele.</li>
+          </ol>
+        </div>
+        <!-- howto-video:start -->
+        <div class="howto-video" id="how-to-video">
+          <figure class="howto-player">
+            <video src="../assets/video/howto-en.mp4" poster="../assets/video/howto-en.jpg" width="480" height="616" muted loop playsinline controls preload="none" aria-label="Videó: Cold Dip egy Garmin órán az indítástól a mentett tevékenységig"></video>
+            <figcaption>A Garmin-szimulátorban rögzítve (Venu 2 Plus), felgyorsított idővel.</figcaption>
+          </figure>
+          <div class="howto-steps">
+            <h3>Nézd meg 1 percben</h3>
+            <ol>
+            <li>Nyisd meg a Cold Dipet a parton. Állítsd be a vízhőmérsékletet a − / + gombbal, és nyomd meg az INDÍTÁST (felső gomb).</li>
+            <li><b>A parton</b>: az időmérő ketyeg, amíg készülődsz. Nyomd meg a felső gombot, amikor bemész a vízbe.</li>
+            <li><b>A vízben</b>: idő a vízben, idő a viszonyítási pontig, pulzus és vízhőmérséklet. Nyomd meg a felső gombot, amikor kilépsz.</li>
+            <li>A Vissza gomb az alkalom közben a szokásos menüt nyitja meg.</li>
+            <li><b>Kilépés után</b>: idő a kilépés óta, és afterdrop (felmelegedés) visszaszámlálás. Felső gomb → <b>Befejezés</b>.</li>
+            <li><b>Közérzet</b>: a felső gomb váltja az értékelést, az alsó gomb = OK.</li>
+            <li><b>Összefoglaló</b> → <b>Mentés</b>. A tevékenység a Garmin Connectbe kerül. Ha a Garmin Connect össze van kötve a Stravával, oda is szinkronizálódik.</li>
+            <li>Beállítások: az indítóképernyőn koppints a kijelző tetejére, vagy tartsd lenyomva a menügombot → <b>Menü</b>: Profil, Ellenőrzőlista, Rezgés és hang, Célbeállítások.</li>
+            </ol>
+          </div>
+        </div>
+        <!-- howto-video:end -->
+                        <div class="faq">
+          <details>
+            <summary><h3>Hogyan telepítem?</h3></summary>
+            <p class="answer">Garminra a telefonod Connect IQ Store alkalmazásából telepítsd. A Wear OS a Google Playen érhető el, 7 napos ingyenes próbával. Az Apple Watch elérhető az <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-hu">App Store</a>-ban az EU-n kívül, az EU-ban hamarosan. Az órán a Cold Dipet a tevékenységek / appok listájában találod.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan állítom be a vízhőmérsékletet?</h3></summary>
+            <p class="answer">A „Lék” profilban az indítóképernyő − / + gombjait használd. Más profilokban a menüből állítsd: „Kézi vízhőm.” Ha a vízben „--°C” jelenik meg, a hőmérséklet még nincs beállítva.</p>
+          </details>
+          <details>
+            <summary><h3>Hol vannak az adataim a Garmin Connectben?</h3></summary>
+            <p class="answer">Nyisd meg a tevékenységet, lépj a Statisztika fülre, és görgess a „Connect IQ” szakaszig. Ott van a pulzus, a vízhőmérséklet, az időjárás, a közérzeted és a fázisidők. Az Áttekintés csempéit a Garmin állítja — az app nem tudja őket megváltoztatni. Ha a Garmin Connect össze van kötve a Stravával, ugyanaz a tevékenység automatikusan szinkronizálódik a Stravára.</p>
+          </details>
+          <details>
+            <summary><h3>Működik a Stravával?</h3></summary>
+            <p class="answer">Igen, Garminon. A Cold Dip minden alkalmat rendes tevékenységként ment a Garmin Connectbe. Ha a Garmin Connect össze van kötve a Stravával, minden jeges fürdés automatikusan szinkronizálódik a Stravára, idővel, pulzussal és GPS-szel. A Cold Dip maga nem csatlakozik a Stravához. Azt a kapcsolatot használja, amit már beállítottál a Garmin Connect és a Strava között.</p>
+          </details>
+          <details>
+            <summary><h3>Méri az óra a testhőmérsékletet?</h3></summary>
+            <p class="answer">Nem. Az óra nem tud testhőmérsékletet mérni. Az érzékelő magának az órának a hőmérsékletét olvassa, amelyet a bőröd és a levegő befolyásol. A Cold Dipben a vízhőmérsékletet kézzel adod meg.</p>
+          </details>
+          <details>
+            <summary><h3>Mi a helyzet a kalóriákkal?</h3></summary>
+            <p class="answer">A kalóriát az óra becsüli a pulzusból, a Cold Dip nem számolja.</p>
+          </details>
+          <details>
+            <summary><h3>Működik telefon nélkül?</h3></summary>
+            <p class="answer">Igen. A rögzítés az órán fut, a telefon a táskádban maradhat. Telefon nélkül csak az időjárást veszíted el, mert az a telefonos Garmin időjárásából jön. A tevékenység akkor szinkronizál a Garmin Connectbe, amikor az óra legközelebb csatlakozik a telefonhoz. A telefon kell az app telepítéséhez és a Pro feloldásához. Ha a Garmin Connect össze van kötve a Stravával, a merülés oda is átkerül.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan mérik a vízhőmérsékletet?</h3></summary>
+            <p class="answer">Az óra önmagában nem tudja mérni a vízhőmérsékletet — a beépített érzékelő magát az órát olvassa, amelyet a bőröd és a levegő melegít. A Cold Dipben a vízhőmérsékletet a − / + gombbal (vagy a menüből) állítod be, és kilépés után az app rákérdez. Ha van párosított Garmin Tempe-érzékelőd, az app azt az értéket használja. Az óra érzékelőjét és a levegő hőmérsékletét soha nem adják vízhőmérsékletnek.</p>
+          </details>
+          <details>
+            <summary><h3>Mit ad a Pro?</h3></summary>
+            <p class="answer">A Pro opcionális, az app ingyenes marad. A Pro hozzáadja a szaunát, a hideg zuhanyt, az irányított kontrasztot és a légzéselőkészítést, a saját riasztásokat, a szezonstatisztikát, a minden idők és szezonrekordokat (leghidegebb víz, leghosszabb merülés), a jelvényeket és napi sorozatokat, az extra képernyőket és témákat, egy kesztyűbarát egyszerű módot, egy időtippet a vízhőmérséklet alapján (tipp, soha nem limit) és egy pulzusgrafikont. Egyszeri 4,99 USD a 7 napos ingyenes próba után. <a href="#pro">Az összes Pro funkció</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan működik a KiezelPay feloldókód?</h3></summary>
+            <p class="answer">A fizetés a KiezelPayen megy. Ha meg akarod tartani a Prót, az óra 6 számjegyű kódot mutat. Írd be ide: <a href="https://kzl.io/cold-dip-pro" rel="noopener" target="_blank">kzl.io/cold-dip-pro</a> (a fizetős számlapokhoz: <a href="https://kzl.io/code" rel="noopener" target="_blank">kzl.io/code</a>) és fizess egyszer. Tartsd a telefont a közelben, a Garmin Connect és a Bluetooth legyen bekapcsolva — az óra ezen a kapcsolaton oldódik fel, általában 5 percen belül.</p>
+          </details>
+          <details>
+            <summary><h3>Hogyan vásárolom meg a Prót?</h3></summary>
+            <p class="answer">Nyisd meg a Cold Dipet az órán, és válassz egy Pro-profilt, vagy nyisd meg a Prót a menüben. Az órán megjelenik egy 6 számjegyű kód. Írd be ide: <a href="https://kzl.io/cold-dip-pro" data-pro-unlock rel="noopener" target="_blank">kzl.io/cold-dip-pro</a>, és fizess kártyával vagy PayPallal — egyszeri 4,99 USD (plusz áfa, ha van). Tartsd a telefont a közelben, a Garmin Connecttel és Bluetooth-szal: a Pro ezen a kapcsolaton oldódik fel, általában néhány percen belül. Először 7 napig ingyen kipróbálhatod a Prót.</p>
+          </details>
+          <details>
+            <summary><h3>Mely órák támogatottak?</h3></summary>
+            <p class="answer">Több mint 130 Connect IQ-s Garmin óra: Forerunner, fēnix, epix, Enduro, Venu, vívoactive, Instinct 2 / 3 / E / Crossover és mások. A Prohoz Connect IQ 4 vagy újabb kell. Nagyon régi modellek, például a Forerunner 920XT, nem támogatottak. <a href="#watches">Nézd meg a modelled</a>.</p>
+          </details>
+          <details>
+            <summary><h3>Mi a helyzet az Amazfittel, a Huaweivel, a Wear OS-sel és az Apple Watchcsal?</h3></summary>
+            <p class="answer">Az Amazfit (Zepp OS) változat már elérhető a Zepp App Store-ban — nyisd meg a Zepp alkalmazást, lépj be az App Store-ba, és keresd a „Cold Dip” nevet. A Wear OS (Samsung Galaxy Watch, Pixel Watch) a <a href="https://play.google.com/store/apps/details?id=com.lukaszpszenny.colddip&amp;utm_source=colddip&amp;utm_medium=site&amp;utm_campaign=wearos" rel="noopener" target="_blank">Google Play</a>en érhető el, 7 napos ingyenes próbával. Az Apple Watch elérhető az <a href="https://apps.apple.com/app/cold-dip/id6842515593" rel="noopener" target="_blank" data-gc-event="klik-apple-colddip-hu">App Store</a>-ban az EU-n kívül, az EU-ban hamarosan. A Huawei még előkészítés alatt van — dátum még nincs. <a href="#notify">Értesítést kérek</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+
+
+
+    <section id="reviews" class="reviews">
+      <div class="wrap">
+        <h2 class="sec-title">Mit mondanak a jeges fürdőzők</h2>
+        <p class="sec-lead">Átlagos értékelés 4,3 ★ 38 értékelésből a Connect IQ Store-ban, és 1000+ letöltés.</p>
+        <div class="quotes quotes-4">
+          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Super, pierwsze morsowanie z apką za mną, działa! Tego mi było trzeba! Dzięki”</p>
+            <p class="tr">Szuper, megvan az első merülésem az appal, működik! Pont erre volt szükségem! Köszi <small>(Lengyelből fordítva)</small></p>
+            <footer>Monika · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Rewelacyjna apka. Przetestowana podczas morsowania. Wszystko działa dobrze”</p>
+            <p class="tr">Remek app. Jeges fürdés közben tesztelve. Minden jól működik <small>(Lengyelből fordítva)</small></p>
+            <footer>Radek · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Działa nawet na starszym Garminie za co duże brawa dla autora”</p>
+            <p class="tr">Még egy régebbi Garmint is bír — nagy taps a készítőnek <small>(Lengyelből fordítva)</small></p>
+            <footer>Pawel · Connect IQ Store</footer>
+          </blockquote>
+          <blockquote class="quote" cite="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0">
+            <p class="quote-stars" aria-label="5/5">★★★★★</p>
+            <p lang="pl">„Świetna sprawa!💙”</p>
+            <p class="tr">Szuper dolog!💙 <small>(Lengyelből fordítva)</small></p>
+            <footer>Justyna · Connect IQ Store</footer>
+          </blockquote>
+        </div>
+        <p class="cta-row reviews-more"><a class="btn btn-ghost" href="https://apps.garmin.com/hu-HU/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0" rel="noopener" target="_blank">Az összes értékelés a Connect IQ-ban</a></p>
+      </div>
+    </section>
+
+    <section id="gallery">
+      <div class="wrap">
+        <h2 class="sec-title">Az órán</h2>
+        <p class="sec-lead">Egy merülés az indítástól a mentésig — valódi képernyők a Garmin-szimulátorból.</p>
+        <div class="gallery-show">
+          <figure class="loop-figure">
+            <video class="loop-video" src="../assets/video/dip-loop-en.mp4" poster="../assets/video/dip-loop-en.jpg" width="300" height="386" muted loop playsinline preload="none" aria-label="Animáció: Cold Dip egy Garmin órán — a parton, a vízben, kilépés után, közérzet és mentés"></video>
+            <figcaption>Valódi Garmin-szimulátor felvétel (Venu 2 Plus), felgyorsított idővel.</figcaption>
+          </figure>
+          <div class="shot-row">
+          <figure>
+            <img src="../assets/img/gallery/en/venu/start.webp" width="474" height="720" alt="Indítóképernyő: GPS, időjárás és vízhőmérséklet belépés előtt" loading="lazy" decoding="async">
+            <figcaption>Belépés előtt</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/water.webp" width="474" height="720" alt="A vízben: idő és pulzus" loading="lazy" decoding="async">
+            <figcaption>A vízben</figcaption>
+          </figure>
+          <figure>
+            <img src="../assets/img/gallery/en/venu/after.webp" width="474" height="720" alt="Kilépés után: összefoglaló és közérzet" loading="lazy" decoding="async">
+            <figcaption>Kilépés után</figcaption>
+          </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" class="howto" data-mfold="További biztonsági tanácsok">
+      <div class="wrap">
+        <div class="safety">
+          <h2 class="sec-title">Maradj biztonságban</h2>
+          <p class="sec-lead">A hideg víz komoly dolog. Ezek általános biztonsági emlékeztetők, nem orvosi tanács. Te döntöd el, mikor mész be, és mikor lépsz ki.</p>
+          <div class="safety-list">
+            <article class="safety-item">
+              <h3>Soha ne merülj egyedül</h3>
+              <p>Mindig menj valakivel, aki tud segíteni, ha bajba kerülsz, vagy legyen valaki a parton, aki figyel rád.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Adj időt a testednek</h3>
+              <p>Ha új vagy a hideg vízben, szoktasd magad fokozatosan, ne egy hosszú merüléssel nagyon hideg vízben kezdd.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Az első merülések legyenek rövidek</h3>
+              <p>Sokan csak rövid ideig merülnek először, és lassan építkeznek. Nincs idő, amit “ki kell bírnod”.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Lépj ki, amikor érzed</h3>
+              <p>Lépj ki a vízből, amint úgy érzed, itt az ideje — erős didergés, fájdalom, zsibbadás, zavartság, vagy egyszerűen az az érzés, hogy elég. A Cold Dip soha nem mondja, hogy lépj ki, és soha nem ad megdöntendő célidőt. Az előző időd csak viszonyítási pont.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Melegedj fel utána</h3>
+              <p>Száradj meg és melegedj fel, amint kiléptél. A meleg ruha legyen készen, mielőtt bemész.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Afterdrop</h3>
+              <p>Kilépés után a maghőmérséklet még egy ideig csökkenhet, ahogy a hűvösebb vér visszaáramlik a bőrből és a végtagokból. Ezt gyakran afterdropnak hívják. Melegedj tovább, lassan, és csak akkor vezess vagy kerékpározz, ha már jól érzed magad.</p>
+            </article>
+            <article class="safety-item">
+              <h3>Nem orvostechnikai eszköz</h3>
+              <p>A Cold Dip rögzítő alkalmazás, nem orvostechnikai eszköz, és nem ad orvosi tanácsot. Nem tudja megmondani, hogy biztonságos-e neked bemenni a hideg vízbe. Egészségügyi állapot, terhesség vagy bizonytalanság esetén először beszélj képzett szakemberrel.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
 
     <section id="faces" class="faces-band">
       <div class="wrap faces-intro">
@@ -1210,9 +1255,9 @@
               <h3 class="ch-ver">1.2.0</h3>
               <span class="ch-flag is-current">Aktuális verzió</span>
             </div>
-            <p>A rangok ingyenesek, csak a játék kedvéért — senki nem versenyez senkivel: Pingvin (1), Fóka (5, 7 nap Pro ingyen), Partizán rozmár (15, kód a Mors Komandos 2026/2027 számlaphoz), Veterán rozmár (30, −30% a Mors Level / Dip Goals termékekre, a kódok hamarosan jönnek) és Legendás rozmár (50, kód egy arany számlapra választásod szerint: Mors Legenda Król 2026/2027 vagy Mors Legenda Posejdon 2026/2027). Napi legfeljebb egy merülés számít (szezon szeptember 1. – május 31.), a csak szaunás alkalom nem. Ezek három külön szezonális számlap, hamarosan a Connect IQ boltban, ingyen telepíthetők: a Cold Dip rangjával érdemeld ki őket. Nincsenek benne az 5,99 / 7,99 USD-os csomagokban, és minden szezonban jönnek újak.</p>
+            <p>A vízhőmérséklet mostantól 0°C alá is beállítható. Az időmérés, a pulzus és a mentés a Garmin Connectbe ingyenes marad.</p>
             <p>Minden rekord — leghidegebb víz és leghosszabb merülés, minden idők és ez a szezon — mostantól a Pro része. Továbbra is mindenkinél mentődnek, és az ingyenes app a „Új rekord! Lásd a Proban” feliratot mutatja. A harmadik merülés után egyszer megjelenik egy kérés értékelésre. Az időmérés, a pulzus és a Garmin Connectbe mentés ingyenes marad. A Pro nélküli régebbi és fekete-fehér órákon a rekordok ingyenesek maradnak.</p>
-            <p>A vízhőmérséklet mostantól 0°C alá is beállítható.</p>
+            <p>A rangok ingyenesek, csak a játék kedvéért — senki nem versenyez senkivel: Pingvin (1), Fóka (5, 7 nap Pro ingyen), Partizán rozmár (15, kód a Mors Komandos 2026/2027 számlaphoz), Veterán rozmár (30, −30% a Mors Level / Dip Goals termékekre, a kódok hamarosan jönnek) és Legendás rozmár (50, kód egy arany számlapra választásod szerint: Mors Legenda Król 2026/2027 vagy Mors Legenda Posejdon 2026/2027). Napi legfeljebb egy merülés számít (szezon szeptember 1. – május 31.), a csak szaunás alkalom nem. Ezek három külön szezonális számlap, hamarosan a Connect IQ boltban, ingyen telepíthetők: a Cold Dip rangjával érdemeld ki őket. Nincsenek benne az 5,99 / 7,99 USD-os csomagokban, és minden szezonban jönnek újak.</p>
           </li>
           <li>
             <div class="ch-head">
