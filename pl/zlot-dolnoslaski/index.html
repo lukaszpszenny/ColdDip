@@ -31,7 +31,7 @@
   <link rel="stylesheet" href="../../assets/css/style.css?v=20261209q">
   <link rel="stylesheet" href="../../assets/css/zlot-propozycja.css?v=20261205b">
   <style>
-    .zd-hero { padding: 2.4rem 0 1.2rem; }
+    .zlot-page .zd-hero { padding: 2.4rem 0 1.2rem; }
     .zd-hero-grid {
       display: grid; gap: 1.4rem 1.8rem; align-items: center;
     }
@@ -60,7 +60,7 @@
       margin-top: 1.15rem; padding: 0.85rem 1rem; border-radius: 12px;
       background: var(--bg-card); color: #b9c9d4; font-size: 0.95rem; max-width: 44rem;
     }
-    .zd-sec { padding: 1.6rem 0 2.4rem; }
+    .zlot-page .zd-sec { padding: 1.6rem 0 2.4rem; }
     .zd-variants .proposal-grid {
       max-width: 56rem; grid-template-columns: 1fr; gap: 1.2rem;
     }
@@ -71,7 +71,7 @@
       background: #F5E000; color: #07111c;
       font-size: 0.74rem; font-weight: 700; letter-spacing: 0.03em;
     }
-    .zd-badge { padding: 0.4rem 0 2.6rem; }
+    .zlot-page .zd-badge { padding: 0.4rem 0 2.6rem; }
     .zd-badge .badge-card { max-width: 28rem; }
     .zd-badge .badge-card img {
       display: block; width: 100%; height: auto; aspect-ratio: 1;
@@ -92,7 +92,7 @@
     .zd-promo-card .body { padding: 0.95rem 1.05rem 1.15rem; }
     .zd-promo-card h3 { margin: 0 0 0.35rem; font-size: 1.05rem; }
     .zd-promo-card p { margin: 0; color: #c5d5de; font-size: 0.94rem; line-height: 1.45; }
-    .zd-barter { padding: 0.4rem 0 2.6rem; }
+    .zlot-page .zd-barter { padding: 0.4rem 0 2.6rem; }
     .zd-barter-grid {
       display: grid; gap: 0.95rem; margin: 1.3rem auto 0; max-width: 56rem;
     }
@@ -157,8 +157,10 @@
       .zd-hero-grid { grid-template-columns: minmax(0, 1.05fr) minmax(18rem, 26rem); }
     }
     @media (max-width: 520px) {
-      .zd-lb { padding: 3.4rem 0.45rem 2.6rem; }
-      .zd-lb-nav { top: auto; bottom: 2.5rem; transform: none; }
+      .zd-lb { padding: 3.4rem 0.45rem 6.6rem; }
+      .zd-lb-img { max-height: min(64vh, 1080px); }
+      .zd-lb-cap { left: 3.5rem; right: 3.5rem; bottom: 4.15rem; }
+      .zd-lb-nav { top: auto; bottom: 0.65rem; transform: none; }
     }
   </style>
 </head>
