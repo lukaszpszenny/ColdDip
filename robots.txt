@@ -10,5 +10,6 @@ Disallow: /assets/img/zlot-gdansk/
 Disallow: /pl/kkm-spontan/
 Disallow: /assets/img/kkm-spontan/
 Disallow: /pl/zlot-mielno/
+Disallow: /pl/zlot-dolnoslaski/
 
 Sitemap: https://lukaszpszenny.github.io/ColdDip/sitemap.xml
