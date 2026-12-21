@@ -10,7 +10,7 @@ It is made by Łukasz Pszenny, an ice swimmer from Bydgoszcz, Poland. It is not 
 - Polish: https://lukaszpszenny.github.io/ColdDip/pl/
 - German: https://lukaszpszenny.github.io/ColdDip/de/
 - Garmin Connect IQ Store: https://apps.garmin.com/apps/b386c269-1eec-45a3-be73-6c3a3b51d8b0
-- Connect IQ Store rating shown on the Garmin pages: 4.3 out of 5, from 38 reviews (checked 16 Dec 2026).
+- Connect IQ Store rating shown on the Garmin pages: 4.3 out of 5, from 41 reviews (checked 21 Dec 2026).
 - Apple Watch, outside the EU: https://apps.apple.com/app/cold-dip/id6842515593 (the EU listing is still coming soon).
 - Amazfit (Zepp OS) pages show 4.2 from 37 reviews. No verified public HTTPS Zepp App Store listing URL as of 16 Dec 2026; the site explains how to search for Cold Dip inside the Zepp app.
 - Contact: lukasz.pszenny@gmail.com
@@ -60,6 +60,9 @@ Language versions of the site:
 - Ice bath / cold plunge app for Garmin: https://lukaszpszenny.github.io/ColdDip/ice-bath-app-garmin/
 - Aplikacja do morsowania na Garmin: https://lukaszpszenny.github.io/ColdDip/pl/aplikacja-do-morsowania-garmin/
 - Eisbaden-App für Garmin: https://lukaszpszenny.github.io/ColdDip/de/eisbaden-app-garmin/
+- Aplikácia na otužovanie pre Garmin: https://lukaszpszenny.github.io/ColdDip/sk/aplikacia-na-otuzovanie-garmin/
+- Aplikace na otužování pro Garmin: https://lukaszpszenny.github.io/ColdDip/cs/aplikace-na-otuzovani-garmin/
+- kzl.io/code auf Deutsch: https://lukaszpszenny.github.io/ColdDip/de/kzl-io-code.html
 - How to start ice swimming safely: https://lukaszpszenny.github.io/ColdDip/guides/how-to-start-cold-water-swimming.html
 - Jak bezpiecznie zacząć morsowanie: https://lukaszpszenny.github.io/ColdDip/pl/poradnik/jak-zaczac-morsowanie.html
 - Sicher mit dem Eisbaden anfangen: https://lukaszpszenny.github.io/ColdDip/de/ratgeber/sicher-mit-eisbaden-anfangen.html
@@ -68,6 +71,8 @@ Language versions of the site:
 - Record a dip as its own Garmin activity: https://lukaszpszenny.github.io/ColdDip/guides/cold-dip-garmin-activity.html
 - Morsowanie jako aktywność Garmin: https://lukaszpszenny.github.io/ColdDip/pl/poradnik/morsowanie-jako-aktywnosc-garmin.html
 - Eisbaden als eigene Garmin-Aktivität: https://lukaszpszenny.github.io/ColdDip/de/ratgeber/eisbaden-als-garmin-aktivitaet.html
+- Otužovanie ako aktivita Garmin: https://lukaszpszenny.github.io/ColdDip/sk/navod/otuzovanie-ako-aktivita-garmin.html
+- Otužování jako aktivita Garmin: https://lukaszpszenny.github.io/ColdDip/cs/navod/otuzovani-jako-aktivita-garmin.html
 - Garmin fēnix 8: https://lukaszpszenny.github.io/ColdDip/garmin/fenix-8/
 - Garmin Forerunner 265: https://lukaszpszenny.github.io/ColdDip/garmin/forerunner-265/
 - Garmin Instinct 3: https://lukaszpszenny.github.io/ColdDip/garmin/instinct-3/
