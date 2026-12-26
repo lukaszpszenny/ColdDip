@@ -21,7 +21,6 @@ A Cold Dip Pro továbbra is egyszeri feloldás 4,99 USD-ért, 7 ingyenes nap ut�
 • Időjárás a víznél, minden merüléshez elmentve: levegő hőmérséklete, hőérzet és szél.
 • Pro-kedvezmények: kedvezmény a fizetős Cold Dip számlapokra, és egy −50%-os kód egy barátnak.
 • Korai hozzáférés: az új funkciók először a Pro felhasználóihoz jutnak.
-• Küldd el a merüléseidet az online naplóba (hamarosan).
 
 ## Description
 
@@ -57,7 +56,6 @@ Már a Pro-ban:
 • Szezoncélok haladássávval és egy kis ünnepléssel, például 50 merülés vagy 200 perc
 • Szezonkártya: merülések, percek összesen, leghidegebb víz, leghosszabb merülés, leghosszabb sorozat és alkalmazkodás
 • Visszamelegedés időzítője kijövetel után: pulzus, emlékeztetők, és mennyi idő, amíg a pulzus újra a kiindulás közelében van. Korai hozzáférés a Pro-ban. Pulzusnapló, nem orvosi tanács
-• Küldd el a merüléseidet az online naplóba (hamarosan)
 • Pro-kedvezmények: kedvezmény a fizetős Cold Dip számlapokra, és egy −50%-os kód egy barátnak
 • Korai hozzáférés: az új funkciók először a Pro felhasználóihoz jutnak
 • Időjárás a víznél, minden merüléshez elmentve: levegő hőmérséklete, hőérzet és szél

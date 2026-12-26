@@ -21,7 +21,6 @@ Uutta Prossa:
 • Sää veden äärellä, tallennettuna joka käynnille: ilman lämpötila, tuntuma ja tuuli.
 • Pro-edut: alennus maksullisista Cold Dip -kellotauluista ja −50 %:n koodi kaverille.
 • Ennakkoon: uudet ominaisuudet tulevat ensin Prohon.
-• Käyntien lähetys verkkopäiväkirjaan (tulossa pian).
 
 ## Description
 
@@ -57,7 +56,6 @@ Uutta Prossa:
 • Kauden tavoitteet etenemispalkilla ja pienellä juhlalla, esimerkiksi 50 käyntiä tai 200 minuuttia
 • Kausikortti: käynnit, minuutit yhteensä, kylmin vesi, pisin käynti, pisin sarja ja sopeutuminen
 • Lämpenemisen ajastin nousun jälkeen: syke, muistutukset ja aika, kunnes syke on taas lähellä lähtöä. Ensin Prossa. Sykemerkintä, ei lääketieteellinen neuvo
-• Käyntien lähetys verkkopäiväkirjaan (tulossa pian)
 • Pro-edut: alennus maksullisista Cold Dip -kellotauluista ja −50 %:n koodi kaverille
 • Ennakkoon: uudet ominaisuudet tulevat ensin Prohon
 • Sää veden äärellä, tallennettuna joka käynnille: ilman lämpötila, tuntuma ja tuuli

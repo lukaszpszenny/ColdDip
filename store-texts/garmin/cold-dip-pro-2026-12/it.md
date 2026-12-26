@@ -21,7 +21,6 @@ Novità in Pro:
 • Meteo dell'ingresso, salvato ogni volta: temperatura dell'aria, percepita e vento.
 • Vantaggi Pro: uno sconto sui quadranti Cold Dip a pagamento e un codice −50% per un amico.
 • Accesso anticipato: le novità arrivano prima in Pro.
-• Invia i tuoi ingressi al diario online (presto).
 
 ## Description
 
@@ -57,7 +56,6 @@ Novità in Pro:
 • Obiettivi di stagione con una barra di avanzamento e un piccolo festeggiamento, per esempio 50 ingressi o 200 minuti
 • Una scheda di stagione: ingressi, minuti totali, acqua più fredda, ingresso più lungo, serie più lunga e adattamento
 • Un timer di riscaldamento dopo l'uscita, con battito, promemoria e il tempo per tornare vicino alla partenza. Accesso anticipato in Pro. Un registro del battito, non un consiglio medico
-• Invia i tuoi ingressi al diario online (presto)
 • Vantaggi Pro: uno sconto sui quadranti Cold Dip a pagamento e un codice −50% per un amico
 • Accesso anticipato: le novità arrivano prima in Pro
 • Meteo dell'ingresso, salvato ogni volta: temperatura dell'aria, percepita e vento

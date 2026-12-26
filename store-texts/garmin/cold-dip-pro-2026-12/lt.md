@@ -21,7 +21,6 @@ Nauja „Pro“:
 • Orai prie vandens, išsaugoti su kiekvienomis maudynėmis: oro temperatūra, jaučiama temperatūra ir vėjas.
 • „Pro“ privilegijos: nuolaida mokamiems „Cold Dip“ ciferblatams ir −50 % kodas draugui.
 • Ankstyva prieiga: naujovės pirmiausia pasiekia „Pro“.
-• Siųskite maudynes į internetinį dienoraštį (netrukus).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nauja „Pro“:
 • Sezono tikslai su eigos juosta ir nedideliu pasveikinimu, pavyzdžiui 50 maudynių arba 200 minučių
 • Sezono kortelė: maudynės, minutės iš viso, šalčiausias vanduo, ilgiausios maudynės, ilgiausia serija ir adaptacija
 • Šilimo laikmatis išlipus: pulsas, priminimai ir laikas, kol pulsas vėl arti pradžios. Ankstyva prieiga „Pro“. Pulso įrašas, ne medicinos patarimas
-• Siųskite maudynes į internetinį dienoraštį (netrukus)
 • „Pro“ privilegijos: nuolaida mokamiems „Cold Dip“ ciferblatams ir −50 % kodas draugui
 • Ankstyva prieiga: naujovės pirmiausia pasiekia „Pro“
 • Orai prie vandens, išsaugoti su kiekvienomis maudynėmis: oro temperatūra, jaučiama temperatūra ir vėjas

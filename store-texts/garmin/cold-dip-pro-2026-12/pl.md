@@ -21,7 +21,6 @@ Nowości w Pro:
 • Pogoda przy wodzie zapisana przy każdym wejściu: temperatura powietrza, odczuwalna i wiatr.
 • Dla właścicieli Pro: zniżka na płatne tarcze Cold Dip i kod −50% dla znajomego.
 • Wcześniejszy dostęp: nowości najpierw trafiają do Pro.
-• Wysyłka wejść do dziennika online (wkrótce).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nowości w Pro:
 • Cele sezonu z paskiem postępu i świętowaniem, na przykład 50 wejść albo 200 minut
 • Karta sezonu: wejścia, minuty łącznie, najzimniejsza woda, najdłuższe wejście, najdłuższa seria i adaptacja
 • Minutnik dogrzewania po wyjściu z wody: tętno, przypomnienia i czas, aż tętno wróci w okolice startu. Wcześniejszy dostęp w Pro. Zapis tętna, nie porada medyczna
-• Wysyłka wejść do dziennika online (wkrótce)
 • Dla właścicieli Pro: zniżka na płatne tarcze Cold Dip i kod −50% dla znajomego
 • Wcześniejszy dostęp: nowości najpierw trafiają do Pro
 • Pogoda przy wodzie zapisana przy każdym wejściu: temperatura powietrza, odczuwalna i wiatr

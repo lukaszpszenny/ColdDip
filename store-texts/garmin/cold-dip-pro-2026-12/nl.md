@@ -21,7 +21,6 @@ Nieuw in Pro:
 • Weer bij het water, bewaard bij elke dip: luchttemperatuur, gevoelstemperatuur en wind.
 • Voordelen van Pro: korting op betaalde Cold Dip-wijzerplaten en een code van −50% voor een vriend.
 • Vroege toegang: nieuwe functies komen eerst naar Pro.
-• Stuur je dips naar het online dagboek (binnenkort).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nieuw in Pro:
 • Seizoensdoelen met een voortgangsbalk en een kleine viering, bijvoorbeeld 50 dips of 200 minuten
 • Een seizoenskaart: dips, minuten totaal, koudste water, langste dip, langste reeks en aanpassing
 • Een opwarmtimer nadat je eruit bent, met hartslag, herinneringen en de tijd tot je hartslag weer bij de start is. Vroege toegang in Pro. Een hartslaglog, geen medisch advies
-• Stuur je dips naar het online dagboek (binnenkort)
 • Voordelen van Pro: korting op betaalde Cold Dip-wijzerplaten en een code van −50% voor een vriend
 • Vroege toegang: nieuwe functies komen eerst naar Pro
 • Weer bij het water, bewaard bij elke dip: luchttemperatuur, gevoelstemperatuur en wind

@@ -21,7 +21,6 @@ New in Pro:
 • Weather at the water, saved with each dip: air temperature, feels-like and wind.
 • Pro owner perks: a discount on paid Cold Dip watch faces, and a −50% code for a friend.
 • Early access: new features reach Pro first.
-• Send your dips to the online diary (coming soon).
 
 ## Description
 
@@ -57,7 +56,6 @@ New in Pro:
 • Season goals with a progress bar and a celebration, for example 50 dips or 200 minutes
 • A season summary card: dips, total minutes, coldest water, longest dip, longest streak and adaptation
 • A rewarming timer after you leave the water, with heart rate and reminders, and the time until heart rate is back near where you started. Early access for Pro. A record of heart rate, not medical advice
-• Send your dips to the online diary (coming soon)
 • Pro owner perks: a discount on paid Cold Dip watch faces, and a −50% code for a friend
 • Early access: new features reach Pro first
 • Weather at the water, saved with each dip: air temperature, feels-like and wind
