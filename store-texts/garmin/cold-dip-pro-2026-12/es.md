@@ -21,7 +21,6 @@ Novedades en Pro:
 • El tiempo del baño, guardado en cada uno: temperatura del aire, sensación térmica y viento.
 • Ventajas de Pro: descuento en esferas de pago de Cold Dip y un código del −50 % para un amigo.
 • Acceso anticipado: las novedades llegan primero a Pro.
-• Envía tus baños al diario en línea (próximamente).
 
 ## Description
 
@@ -57,7 +56,6 @@ Novedades en Pro:
 • Objetivos de temporada con barra de progreso y una celebración, por ejemplo 50 baños o 200 minutos
 • Una tarjeta de temporada: baños, minutos en total, agua más fría, baño más largo, racha más larga y adaptación
 • Un temporizador de recalentamiento al salir, con pulso, avisos y el tiempo hasta volver cerca del inicio. Acceso anticipado en Pro. Un registro del pulso, no un consejo médico
-• Envía tus baños al diario en línea (próximamente)
 • Ventajas de Pro: descuento en esferas de pago de Cold Dip y un código del −50 % para un amigo
 • Acceso anticipado: las novedades llegan primero a Pro
 • El tiempo del baño, guardado en cada uno: temperatura del aire, sensación térmica y viento

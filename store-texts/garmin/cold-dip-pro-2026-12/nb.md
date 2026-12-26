@@ -21,7 +21,6 @@ Nytt i Pro:
 • Vær ved vannet, lagret på hvert bad: lufttemperatur, følt temperatur og vind.
 • Fordeler for Pro: rabatt på betalte Cold Dip-urskiver og en kode med −50 % til en venn.
 • Tidlig tilgang: nye funksjoner kommer til Pro først.
-• Send badene til dagboken på nett (kommer snart).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nytt i Pro:
 • Sesongmål med fremdriftslinje og en liten feiring, for eksempel 50 bad eller 200 minutter
 • Et sesongkort: bad, minutter totalt, kaldeste vann, lengste bad, lengste serie og tilvenning
 • En oppvarmingstimer etter at du går opp, med puls, påminnelser og tiden til pulsen er nær starten igjen. Tidlig tilgang i Pro. En pulslogg, ikke medisinsk råd
-• Send badene til dagboken på nett (kommer snart)
 • Fordeler for Pro: rabatt på betalte Cold Dip-urskiver og en kode med −50 % til en venn
 • Tidlig tilgang: nye funksjoner kommer til Pro først
 • Vær ved vannet, lagret på hvert bad: lufttemperatur, følt temperatur og vind

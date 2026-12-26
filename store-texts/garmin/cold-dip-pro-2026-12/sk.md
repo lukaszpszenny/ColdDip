@@ -21,7 +21,6 @@ Novinky v Pro:
 • Počasie pri vode uložené pri každom vstupe: teplota vzduchu, pocitová teplota a vietor.
 • Výhody Pro: zľava na platené ciferníky Cold Dip a kód −50 % pre kamaráta.
 • Skorší prístup: novinky idú najprv do Pro.
-• Odoslanie vstupov do online denníka (čoskoro).
 
 ## Description
 
@@ -57,7 +56,6 @@ Novinky v Pro:
 • Ciele sezóny s ukazovateľom postupu a oslavou, napríklad 50 vstupov alebo 200 minút
 • Karta sezóny: vstupy, minúty spolu, najchladnejšia voda, najdlhší vstup, najdlhšia séria a adaptácia
 • Časovač zohriatia po výstupe: tep, pripomienky a čas, kým sa tep vráti blízko štartu. Skôr v Pro. Záznam tepu, nie lekárska rada
-• Odoslanie vstupov do online denníka (čoskoro)
 • Výhody Pro: zľava na platené ciferníky Cold Dip a kód −50 % pre kamaráta
 • Skorší prístup: novinky idú najprv do Pro
 • Počasie pri vode uložené pri každom vstupe: teplota vzduchu, pocitová teplota a vietor

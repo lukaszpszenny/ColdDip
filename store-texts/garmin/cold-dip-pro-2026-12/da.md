@@ -21,7 +21,6 @@ Nyt i Pro:
 • Vejret ved vandet, gemt ved hvert dyp: lufttemperatur, føles som og vind.
 • Fordele ved Pro: rabat på betalte Cold Dip-urskiver og en kode med −50 % til en ven.
 • Tidlig adgang: nye funktioner når Pro først.
-• Send dine dyp til dagbogen på nettet (kommer snart).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nyt i Pro:
 • Sæsonmål med en fremdriftslinje og en lille fejring, for eksempel 50 dyp eller 200 minutter
 • Et sæsonkort: dyp, minutter i alt, koldest vand, længste dyp, længste serie og tilvænning
 • En opvarmningstimer når du er kommet op, med puls, påmindelser og tiden, til pulsen er nær starten igen. Tidlig adgang i Pro. En pulslog, ikke medicinsk råd
-• Send dine dyp til dagbogen på nettet (kommer snart)
 • Fordele ved Pro: rabat på betalte Cold Dip-urskiver og en kode med −50 % til en ven
 • Tidlig adgang: nye funktioner når Pro først
 • Vejret ved vandet, gemt ved hvert dyp: lufttemperatur, føles som og vind

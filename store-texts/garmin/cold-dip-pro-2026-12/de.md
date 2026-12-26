@@ -21,7 +21,6 @@ Neu in Pro:
 • Wetter am Wasser, bei jedem Bad gespeichert: Lufttemperatur, Gefühlte Temperatur und Wind.
 • Vorteile für Pro: Rabatt auf kostenpflichtige Cold-Dip-Zifferblätter und ein Code mit −50 % für eine Freundin oder einen Freund.
 • Früher Zugriff: neue Funktionen kommen zuerst zu Pro.
-• Bäder ins Online-Tagebuch schicken (kommt bald).
 
 ## Description
 
@@ -57,7 +56,6 @@ Neu in Pro:
 • Saisonziele mit Fortschrittsbalken und einem kleinen Fest, zum Beispiel 50 Bäder oder 200 Minuten
 • Eine Saisonkarte: Bäder, Minuten insgesamt, kältestes Wasser, längstes Bad, längste Serie und Anpassung
 • Ein Aufwärm-Timer nach dem Ausstieg, mit Puls, Erinnerungen und der Zeit, bis der Puls wieder nahe am Start ist. Zuerst für Pro. Eine Pulsaufzeichnung, kein medizinischer Rat
-• Bäder ins Online-Tagebuch schicken (kommt bald)
 • Vorteile für Pro: Rabatt auf kostenpflichtige Cold-Dip-Zifferblätter und ein Code mit −50 % für eine Freundin oder einen Freund
 • Früher Zugriff: neue Funktionen kommen zuerst zu Pro
 • Wetter am Wasser, bei jedem Bad gespeichert: Lufttemperatur, Gefühlte Temperatur und Wind

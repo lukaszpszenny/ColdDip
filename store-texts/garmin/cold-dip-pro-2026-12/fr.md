@@ -21,7 +21,6 @@ Nouveautés dans Pro :
 • Météo au bord de l'eau, enregistrée à chaque bain : température de l'air, ressenti et vent.
 • Avantages Pro : une réduction sur les cadrans Cold Dip payants et un code −50 % pour un ami.
 • Accès en avant-première : les nouveautés arrivent d'abord dans Pro.
-• Envoie tes bains vers le journal en ligne (bientôt).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nouveautés dans Pro :
 • Objectifs de saison avec une barre de progression et une petite célébration, par exemple 50 bains ou 200 minutes
 • Une carte de saison : bains, minutes au total, eau la plus froide, bain le plus long, plus longue série et adaptation
 • Un minuteur de réchauffement après la sortie, avec pouls, rappels et le temps pour revenir près du départ. En avant-première dans Pro. Un relevé de pouls, pas un avis médical
-• Envoie tes bains vers le journal en ligne (bientôt)
 • Avantages Pro : une réduction sur les cadrans Cold Dip payants et un code −50 % pour un ami
 • Accès en avant-première : les nouveautés arrivent d'abord dans Pro
 • Météo au bord de l'eau, enregistrée à chaque bain : température de l'air, ressenti et vent

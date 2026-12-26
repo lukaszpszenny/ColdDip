@@ -25,7 +25,7 @@ It is made by Łukasz Pszenny, an ice swimmer from Bydgoszcz, Poland. It is not 
 - Saved in Garmin Connect as its own activity. Details appear in the Connect IQ section of the activity.
 - History of the last 30 sessions, a weekly minutes-in-water goal, and a simple season rank (just for fun).
 - Free to use for timing, heart rate and saving to Garmin Connect.
-- Optional Cold Dip Pro adds season stats, a longer history, extra modes (for example sauna or guided contrast) and a time hint from water temperature. The hint is a club rule of thumb, never a limit: the app never ends a session and never says a time is safe.
+- Optional Cold Dip Pro adds season stats, a longer history, extra modes (for example sauna or guided contrast), a time hint from water temperature, the adaptation curve, season goals, the season card, a rewarming timer and weather saved with each dip. The hint is a club rule of thumb, never a limit: the app never ends a session and never says a time is safe.
 - Works on 130+ Garmin watches (fēnix, Forerunner, Venu, Instinct and others).
 - Recording runs on the watch; the phone can stay in a bag. A phone is needed to install the app and to unlock Pro.
 

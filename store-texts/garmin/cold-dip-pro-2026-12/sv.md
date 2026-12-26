@@ -21,7 +21,6 @@ Nytt i Pro:
 • Väder vid vattnet, sparat vid varje dopp: lufttemperatur, känns som och vind.
 • Förmåner för Pro: rabatt på betalda Cold Dip-urtavlor och en kod med −50 % till en vän.
 • Tidig tillgång: nya funktioner når Pro först.
-• Skicka doppen till dagboken på nätet (kommer snart).
 
 ## Description
 
@@ -57,7 +56,6 @@ Nytt i Pro:
 • Säsongsmål med en förloppslinje och ett litet firande, till exempel 50 dopp eller 200 minuter
 • Ett säsongskort: dopp, minuter totalt, kallaste vattnet, längsta doppet, längsta sviten och anpassning
 • En uppvärmningstimer när du gått upp, med puls, påminnelser och tiden tills pulsen är nära starten igen. Tidig tillgång i Pro. En pulslogg, inget medicinskt råd
-• Skicka doppen till dagboken på nätet (kommer snart)
 • Förmåner för Pro: rabatt på betalda Cold Dip-urtavlor och en kod med −50 % till en vän
 • Tidig tillgång: nya funktioner når Pro först
 • Väder vid vattnet, sparat vid varje dopp: lufttemperatur, känns som och vind
